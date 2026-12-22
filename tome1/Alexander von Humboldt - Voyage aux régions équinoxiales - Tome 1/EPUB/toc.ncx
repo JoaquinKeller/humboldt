@@ -1,1 +1,89 @@
-<?xml version="1.0" encoding="utf-8"?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="fr"><head><meta name="dtb:uid" content="urn:uuid:8165fc76-5c0d-4c0f-b6e8-1fd10c4ea216"/><meta name="dtb:depth" content="2"/><meta name="dtb:totalPageCount" content="0"/><meta name="dtb:maxPageNumber" content="0"/></head><docTitle><text>Voyage aux régions équinoxiales du Nouveau Continent — Tome premier</text></docTitle><navMap><navPoint id="pt1" playOrder="1"><navLabel><text>Sommaire</text></navLabel><content src="sommaire.xhtml"/></navPoint><navPoint id="pt2" playOrder="2"><navLabel><text>Introduction</text></navLabel><content src="introduction.xhtml"/></navPoint><navPoint id="pt3" playOrder="3"><navLabel><text>Chapitre premier</text></navLabel><content src="chapitre1.xhtml"/><navPoint id="pt4" playOrder="4"><navLabel><text>La Corogne</text></navLabel><content src="chapitre1.xhtml#chapitre1-s20"/></navPoint><navPoint id="pt5" playOrder="5"><navLabel><text>Liste des instrumens de physique et d’astronomie</text></navLabel><content src="chapitre1.xhtml#chapitre1-s29"/></navPoint><navPoint id="pt6" playOrder="6"><navLabel><text>Départ du Pizarro</text></navLabel><content src="chapitre1.xhtml#chapitre1-s59"/></navPoint><navPoint id="pt7" playOrder="7"><navLabel><text>Les courans de l’Atlantique</text></navLabel><content src="chapitre1.xhtml#chapitre1-s66"/></navPoint><navPoint id="pt8" playOrder="8"><navLabel><text>Les îles Canaries</text></navLabel><content src="chapitre1.xhtml#chapitre1-s95"/></navPoint></navPoint><navPoint id="pt9" playOrder="9"><navLabel><text>Chapitre II</text></navLabel><content src="chapitre2.xhtml"/><navPoint id="pt10" playOrder="10"><navLabel><text>Le port de l’Orotava</text></navLabel><content src="chapitre2.xhtml#chapitre2-s32"/></navPoint><navPoint id="pt11" playOrder="11"><navLabel><text>Ascension du pic de Teyde</text></navLabel><content src="chapitre2.xhtml#chapitre2-s40"/></navPoint><navPoint id="pt12" playOrder="12"><navLabel><text>Le Piton et le cratère</text></navLabel><content src="chapitre2.xhtml#chapitre2-s56"/></navPoint><navPoint id="pt13" playOrder="13"><navLabel><text>La géologie de Ténériffe</text></navLabel><content src="chapitre2b.xhtml#chapitre2-s86"/></navPoint><navPoint id="pt14" playOrder="14"><navLabel><text>Les éruptions des îles Canaries</text></navLabel><content src="chapitre2b.xhtml#chapitre2-s137"/></navPoint><navPoint id="pt15" playOrder="15"><navLabel><text>Les cinq zones de végétation</text></navLabel><content src="chapitre2b.xhtml#chapitre2-s157"/></navPoint><navPoint id="pt16" playOrder="16"><navLabel><text>Les Guanches</text></navLabel><content src="chapitre2b.xhtml#chapitre2-s168"/></navPoint><navPoint id="pt17" playOrder="17"><navLabel><text>Population et commerce des Canaries</text></navLabel><content src="chapitre2b.xhtml#chapitre2-s180"/></navPoint></navPoint><navPoint id="pt18" playOrder="18"><navLabel><text>Table des matières et errata</text></navLabel><content src="errata.xhtml"/></navPoint><navPoint id="pt19" playOrder="19"><navLabel><text>Notes</text></navLabel><content src="notes.xhtml"/></navPoint></navMap></ncx>
+<?xml version="1.0" encoding="utf-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="fr">
+
+    <head>
+        <meta name="dtb:uid" content="urn:uuid:8165fc76-5c0d-4c0f-b6e8-1fd10c4ea216" />
+        <meta name="dtb:depth" content="2" />
+        <meta name="dtb:totalPageCount" content="0" />
+        <meta name="dtb:maxPageNumber" content="0" />
+    </head>
+    <docTitle><text>Voyage aux régions équinoxiales du Nouveau Continent — Tome premier</text></docTitle>
+    <navMap>
+        <navPoint id="pt1" playOrder="1">
+            <navLabel><text>Sommaire</text></navLabel>
+            <content src="sommaire.xhtml" />
+        </navPoint>
+        <navPoint id="pt2" playOrder="2">
+            <navLabel><text>Introduction</text></navLabel>
+            <content src="introduction.xhtml" />
+        </navPoint>
+        <navPoint id="pt3" playOrder="3">
+            <navLabel><text>Chapitre premier</text></navLabel>
+            <content src="chapitre1.xhtml" />
+            <navPoint id="pt4" playOrder="4">
+                <navLabel><text>La Corogne</text></navLabel>
+                <content src="chapitre1.xhtml#chapitre1-s20" />
+            </navPoint>
+            <navPoint id="pt5" playOrder="5">
+                <navLabel><text>Liste des instrumens de physique et d’astronomie</text></navLabel>
+                <content src="chapitre1.xhtml#chapitre1-s29" />
+            </navPoint>
+            <navPoint id="pt6" playOrder="6">
+                <navLabel><text>Départ du Pizarro</text></navLabel>
+                <content src="chapitre1.xhtml#chapitre1-s59" />
+            </navPoint>
+            <navPoint id="pt7" playOrder="7">
+                <navLabel><text>Les courans de l’Atlantique</text></navLabel>
+                <content src="chapitre1.xhtml#chapitre1-s66" />
+            </navPoint>
+            <navPoint id="pt8" playOrder="8">
+                <navLabel><text>Les îles Canaries</text></navLabel>
+                <content src="chapitre1.xhtml#chapitre1-s95" />
+            </navPoint>
+        </navPoint>
+        <navPoint id="pt9" playOrder="9">
+            <navLabel><text>Chapitre II</text></navLabel>
+            <content src="chapitre2.xhtml" />
+            <navPoint id="pt10" playOrder="10">
+                <navLabel><text>Le port de l’Orotava</text></navLabel>
+                <content src="chapitre2.xhtml#chapitre2-s32" />
+            </navPoint>
+            <navPoint id="pt11" playOrder="11">
+                <navLabel><text>Ascension du pic de Teyde</text></navLabel>
+                <content src="chapitre2.xhtml#chapitre2-s40" />
+            </navPoint>
+            <navPoint id="pt12" playOrder="12">
+                <navLabel><text>Le Piton et le cratère</text></navLabel>
+                <content src="chapitre2.xhtml#chapitre2-s56" />
+            </navPoint>
+            <navPoint id="pt13" playOrder="13">
+                <navLabel><text>La géologie de Ténériffe</text></navLabel>
+                <content src="chapitre2b.xhtml#chapitre2-s86" />
+            </navPoint>
+            <navPoint id="pt14" playOrder="14">
+                <navLabel><text>Les éruptions des îles Canaries</text></navLabel>
+                <content src="chapitre2b.xhtml#chapitre2-s137" />
+            </navPoint>
+            <navPoint id="pt15" playOrder="15">
+                <navLabel><text>Les cinq zones de végétation</text></navLabel>
+                <content src="chapitre2b.xhtml#chapitre2-s157" />
+            </navPoint>
+            <navPoint id="pt16" playOrder="16">
+                <navLabel><text>Les Guanches</text></navLabel>
+                <content src="chapitre2b.xhtml#chapitre2-s168" />
+            </navPoint>
+            <navPoint id="pt17" playOrder="17">
+                <navLabel><text>Population et commerce des Canaries</text></navLabel>
+                <content src="chapitre2b.xhtml#chapitre2-s180" />
+            </navPoint>
+        </navPoint>
+        <navPoint id="pt18" playOrder="18">
+            <navLabel><text>Table des matières et errata</text></navLabel>
+            <content src="errata.xhtml" />
+        </navPoint>
+        <navPoint id="pt19" playOrder="19">
+            <navLabel><text>Notes</text></navLabel>
+            <content src="notes.xhtml" />
+        </navPoint>
+    </navMap>
+</ncx>
