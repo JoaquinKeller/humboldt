@@ -1,0 +1,59 @@
+@page { margin: 5%; }
+body { margin: 0 4%; font-family: "Baskerville", "Georgia", serif; line-height: 1.48; widows: 2; orphans: 2; }
+p { margin: 0; text-align: justify; text-indent: 1.3em; hyphens: auto; -webkit-hyphens: auto; }
+h1, h2, h3, .center, .kicker, .sub, .colophon, .end, .pageview .origin, .credit { font-weight: normal; text-align: center; text-indent: 0; hyphens: none; -webkit-hyphens: none; }
+h1,h2,h3 { break-after: avoid; page-break-after: avoid; line-height: 1.22; }
+h1 { margin: 1.8em auto 1.1em; font-size: 1.6em; }
+h2 { font-size: 1.28em; margin: 1.6em 0 .75em; }
+h1 + p, h2 + p, h3 + p, .first, .sub + p { text-indent: 0; }
+a { color: inherit; text-decoration: none; }
+.kicker, .credit, .end { letter-spacing: .13em; text-transform: uppercase; font-size: .79em; }
+.kicker { margin-top: 2em; }
+.rule { width: 3.5em; margin: 1.45em auto; border: 0; border-top: 1px solid; }
+.sub { margin: -.5em 3% 1.7em; line-height: 1.4; font-style: italic; }
+.end { margin: 3.4em auto 1.5em; }
+.item { padding-left: 1.25em; text-indent:-1.25em; margin: .55em 0; text-align: left; }
+.title { max-width: 32em; margin: 2em auto; }
+.title h1 { font-size: 1.75em; margin: .9em auto; }
+.title h1 span { font-size: .71em; font-style: italic; margin: .3em 0; }
+.title .sub { margin: 1em auto; font-size: .96em; }
+.title p { margin: 1.1em auto; }
+.title .colophon { font-size: .83em; margin-top: 3em; }
+.title .names { font-size: 1.13em; }
+.printpage { font-size: .69em; line-height: 1; white-space: nowrap; padding: 0 .16em; font-family: sans-serif; font-variant-numeric: tabular-nums; color: #77736b; }
+sup { font-size: .7em; line-height: 0; }
+sup a { margin-left: .1em; color: #397472; font-weight: bold; font-family: sans-serif; }
+.notice a { text-decoration: underline; }
+.note { margin: 1.5em 0 .25em; }
+.note p { font-size: .94em; text-align: left; }
+.note p:first-child { text-indent: 0; }
+.back { text-decoration: underline; font-size: .89em; white-space: nowrap; margin-right: .4em; }
+.toc ol { list-style-type: none; margin: 0; padding: 0; }
+.toc li { margin: .94em 0; break-inside: avoid; page-break-inside: avoid; }
+.toc li li { margin: .45em 0 .45em 1.2em; font-size: .94em; }
+.toc li.branch { break-inside: auto; page-break-inside: auto; }
+.toc > ol > li > a { font-size: 1.06em; font-weight: bold; }
+.toc small { font-size: .89em; display: block; font-style: italic; font-weight: normal; }
+.toc .guide { font-size: .87em; text-indent: 0; text-align: left; padding-top: 1.2em; margin-top: 1.8em; border-top: 1px solid; }
+[hidden] { display: none; }
+img { max-width: 100%; }
+figure { margin: 1.25em auto; text-align: center; text-indent: 0; break-inside: avoid; page-break-inside: avoid; }
+figure img { width: auto; height: auto; max-width: 100%; max-height: 86vh; }
+.pageview, .cover { margin: 0; padding: 0; text-align: center; }
+.pageview img, .cover img { display: block; height: auto; width: auto; max-width: 100%; margin: 0 auto; max-height: 90vh; }
+.cover img { max-height: 99vh; }
+.pageview .origin { margin: .25em 0 .55em; font-size: .85em; text-decoration: underline; text-align:center; }
+.pageview img { max-height: 88vh; }
+.notice { font-size: .92em; text-indent: 0; text-align: left; margin: 1em 0; }
+.printed { font-style: italic; }
+.stat { margin-top: .8em; font-size: .95em; }
+table { margin: 1em auto; width: 100%; border-collapse: collapse; font-size: .9em; break-inside: auto; }
+th,td { border-bottom: 1px solid #999; padding: .3em; text-align: left; }
+th { font-weight: bold; }
+
+
+.subtitle { margin: .45em auto 1em; font-size: .95em; text-align: center; text-indent: 0; font-style: italic; }
+.word { margin: .25em 0; padding-left: 1.15em; text-indent: -1.15em; text-align: left; break-inside: avoid; }
+.retour { text-align:center; text-indent: 0; font-size: .87em; margin: 1.4em auto 1.7em; text-decoration: underline; }
+tr { break-inside: avoid; }
+#appendice-s20, #appendice-s140 { page-break-before: always; }
