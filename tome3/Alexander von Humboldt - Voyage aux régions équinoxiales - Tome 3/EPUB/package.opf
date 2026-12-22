@@ -1,1189 +1,1202 @@
-<?xml version="1.0" encoding="utf-8"?><package xmlns="http://www.idpf.org/2007/opf" xmlns:dc="http://purl.org/dc/elements/1.1/" unique-identifier="bookid" version="3.0" xml:lang="fr"><metadata><dc:identifier id="bookid">urn:uuid:549e2689-0c12-4eb5-a4e1-6b7ca3a3ad09</dc:identifier>
-<dc:title id="title">Voyage aux régions équinoxiales du Nouveau Continent — Tome troisième</dc:title>
-<dc:language>fr</dc:language>
-<dc:creator id="author">Alexandre de Humboldt</dc:creator>
-<meta refines="#author" property="file-as">Humboldt, Alexandre de</meta>
-<meta refines="#author" property="role" scheme="marc:relators">aut</meta>
-<dc:contributor id="contrib">Aimé Bonpland</dc:contributor>
-<meta refines="#contrib" property="file-as">Bonpland, Aimé</meta>
-<dc:date>1817</dc:date>
-<dc:publisher>Librairie grecque-latine-allemande</dc:publisher>
-<dc:source>Paris, 1817. Tome troisième. Exemplaire numérisé par la Bibliothèque nationale de France.</dc:source>
-<dc:description>Voyage fait en 1799, 1800, 1801, 1802, 1803 et 1804 par Al. de Humboldt et A. Bonpland, rédigé par Alexandre de Humboldt. Livre troisième. Voyage dans la Nouvelle-Andalousie, de Cumana à Caripe et à Cariaco. La caverne du Guacharo et les missions des Indiens Chaymas.</dc:description>
-<dc:subject>Voyages</dc:subject><dc:subject>Venezuela</dc:subject>
-<meta property="dcterms:modified">2026-12-17T11:04:31Z</meta>
-<meta name="cover" content="cover-image"/></metadata><manifest><item id="couverture" href="couverture.xhtml" media-type="application/xhtml+xml"/>
-<item id="titre" href="titre.xhtml" media-type="application/xhtml+xml"/>
-<item id="sommaire" href="sommaire.xhtml" media-type="application/xhtml+xml" properties="nav"/>
-<item id="chapitre6" href="chapitre6.xhtml" media-type="application/xhtml+xml"/>
-<item id="chapitre7" href="chapitre7.xhtml" media-type="application/xhtml+xml"/>
-<item id="chapitre8" href="chapitre8.xhtml" media-type="application/xhtml+xml"/>
-<item id="chapitre9" href="chapitre9.xhtml" media-type="application/xhtml+xml"/>
-<item id="appendice" href="appendice.xhtml" media-type="application/xhtml+xml"/>
-<item id="table" href="table.xhtml" media-type="application/xhtml+xml"/>
-<item id="errata" href="errata.xhtml" media-type="application/xhtml+xml"/>
-<item id="notes" href="notes.xhtml" media-type="application/xhtml+xml"/>
-<item id="table-originale" href="table-originale.xhtml" media-type="application/xhtml+xml"/>
-<item id="errata-originaux" href="errata-originaux.xhtml" media-type="application/xhtml+xml"/>
-<item id="s001" href="scans/s001.xhtml" media-type="application/xhtml+xml"/>
-<item id="s002" href="scans/s002.xhtml" media-type="application/xhtml+xml"/>
-<item id="s003" href="scans/s003.xhtml" media-type="application/xhtml+xml"/>
-<item id="s004" href="scans/s004.xhtml" media-type="application/xhtml+xml"/>
-<item id="s005" href="scans/s005.xhtml" media-type="application/xhtml+xml"/>
-<item id="s006" href="scans/s006.xhtml" media-type="application/xhtml+xml"/>
-<item id="s007" href="scans/s007.xhtml" media-type="application/xhtml+xml"/>
-<item id="s008" href="scans/s008.xhtml" media-type="application/xhtml+xml"/>
-<item id="s009" href="scans/s009.xhtml" media-type="application/xhtml+xml"/>
-<item id="s010" href="scans/s010.xhtml" media-type="application/xhtml+xml"/>
-<item id="s011" href="scans/s011.xhtml" media-type="application/xhtml+xml"/>
-<item id="s012" href="scans/s012.xhtml" media-type="application/xhtml+xml"/>
-<item id="s013" href="scans/s013.xhtml" media-type="application/xhtml+xml"/>
-<item id="s014" href="scans/s014.xhtml" media-type="application/xhtml+xml"/>
-<item id="s015" href="scans/s015.xhtml" media-type="application/xhtml+xml"/>
-<item id="s016" href="scans/s016.xhtml" media-type="application/xhtml+xml"/>
-<item id="s017" href="scans/s017.xhtml" media-type="application/xhtml+xml"/>
-<item id="s018" href="scans/s018.xhtml" media-type="application/xhtml+xml"/>
-<item id="s019" href="scans/s019.xhtml" media-type="application/xhtml+xml"/>
-<item id="s020" href="scans/s020.xhtml" media-type="application/xhtml+xml"/>
-<item id="s021" href="scans/s021.xhtml" media-type="application/xhtml+xml"/>
-<item id="s022" href="scans/s022.xhtml" media-type="application/xhtml+xml"/>
-<item id="s023" href="scans/s023.xhtml" media-type="application/xhtml+xml"/>
-<item id="s024" href="scans/s024.xhtml" media-type="application/xhtml+xml"/>
-<item id="s025" href="scans/s025.xhtml" media-type="application/xhtml+xml"/>
-<item id="s026" href="scans/s026.xhtml" media-type="application/xhtml+xml"/>
-<item id="s027" href="scans/s027.xhtml" media-type="application/xhtml+xml"/>
-<item id="s028" href="scans/s028.xhtml" media-type="application/xhtml+xml"/>
-<item id="s029" href="scans/s029.xhtml" media-type="application/xhtml+xml"/>
-<item id="s030" href="scans/s030.xhtml" media-type="application/xhtml+xml"/>
-<item id="s031" href="scans/s031.xhtml" media-type="application/xhtml+xml"/>
-<item id="s032" href="scans/s032.xhtml" media-type="application/xhtml+xml"/>
-<item id="s033" href="scans/s033.xhtml" media-type="application/xhtml+xml"/>
-<item id="s034" href="scans/s034.xhtml" media-type="application/xhtml+xml"/>
-<item id="s035" href="scans/s035.xhtml" media-type="application/xhtml+xml"/>
-<item id="s036" href="scans/s036.xhtml" media-type="application/xhtml+xml"/>
-<item id="s037" href="scans/s037.xhtml" media-type="application/xhtml+xml"/>
-<item id="s038" href="scans/s038.xhtml" media-type="application/xhtml+xml"/>
-<item id="s039" href="scans/s039.xhtml" media-type="application/xhtml+xml"/>
-<item id="s040" href="scans/s040.xhtml" media-type="application/xhtml+xml"/>
-<item id="s041" href="scans/s041.xhtml" media-type="application/xhtml+xml"/>
-<item id="s042" href="scans/s042.xhtml" media-type="application/xhtml+xml"/>
-<item id="s043" href="scans/s043.xhtml" media-type="application/xhtml+xml"/>
-<item id="s044" href="scans/s044.xhtml" media-type="application/xhtml+xml"/>
-<item id="s045" href="scans/s045.xhtml" media-type="application/xhtml+xml"/>
-<item id="s046" href="scans/s046.xhtml" media-type="application/xhtml+xml"/>
-<item id="s047" href="scans/s047.xhtml" media-type="application/xhtml+xml"/>
-<item id="s048" href="scans/s048.xhtml" media-type="application/xhtml+xml"/>
-<item id="s049" href="scans/s049.xhtml" media-type="application/xhtml+xml"/>
-<item id="s050" href="scans/s050.xhtml" media-type="application/xhtml+xml"/>
-<item id="s051" href="scans/s051.xhtml" media-type="application/xhtml+xml"/>
-<item id="s052" href="scans/s052.xhtml" media-type="application/xhtml+xml"/>
-<item id="s053" href="scans/s053.xhtml" media-type="application/xhtml+xml"/>
-<item id="s054" href="scans/s054.xhtml" media-type="application/xhtml+xml"/>
-<item id="s055" href="scans/s055.xhtml" media-type="application/xhtml+xml"/>
-<item id="s056" href="scans/s056.xhtml" media-type="application/xhtml+xml"/>
-<item id="s057" href="scans/s057.xhtml" media-type="application/xhtml+xml"/>
-<item id="s058" href="scans/s058.xhtml" media-type="application/xhtml+xml"/>
-<item id="s059" href="scans/s059.xhtml" media-type="application/xhtml+xml"/>
-<item id="s060" href="scans/s060.xhtml" media-type="application/xhtml+xml"/>
-<item id="s061" href="scans/s061.xhtml" media-type="application/xhtml+xml"/>
-<item id="s062" href="scans/s062.xhtml" media-type="application/xhtml+xml"/>
-<item id="s063" href="scans/s063.xhtml" media-type="application/xhtml+xml"/>
-<item id="s064" href="scans/s064.xhtml" media-type="application/xhtml+xml"/>
-<item id="s065" href="scans/s065.xhtml" media-type="application/xhtml+xml"/>
-<item id="s066" href="scans/s066.xhtml" media-type="application/xhtml+xml"/>
-<item id="s067" href="scans/s067.xhtml" media-type="application/xhtml+xml"/>
-<item id="s068" href="scans/s068.xhtml" media-type="application/xhtml+xml"/>
-<item id="s069" href="scans/s069.xhtml" media-type="application/xhtml+xml"/>
-<item id="s070" href="scans/s070.xhtml" media-type="application/xhtml+xml"/>
-<item id="s071" href="scans/s071.xhtml" media-type="application/xhtml+xml"/>
-<item id="s072" href="scans/s072.xhtml" media-type="application/xhtml+xml"/>
-<item id="s073" href="scans/s073.xhtml" media-type="application/xhtml+xml"/>
-<item id="s074" href="scans/s074.xhtml" media-type="application/xhtml+xml"/>
-<item id="s075" href="scans/s075.xhtml" media-type="application/xhtml+xml"/>
-<item id="s076" href="scans/s076.xhtml" media-type="application/xhtml+xml"/>
-<item id="s077" href="scans/s077.xhtml" media-type="application/xhtml+xml"/>
-<item id="s078" href="scans/s078.xhtml" media-type="application/xhtml+xml"/>
-<item id="s079" href="scans/s079.xhtml" media-type="application/xhtml+xml"/>
-<item id="s080" href="scans/s080.xhtml" media-type="application/xhtml+xml"/>
-<item id="s081" href="scans/s081.xhtml" media-type="application/xhtml+xml"/>
-<item id="s082" href="scans/s082.xhtml" media-type="application/xhtml+xml"/>
-<item id="s083" href="scans/s083.xhtml" media-type="application/xhtml+xml"/>
-<item id="s084" href="scans/s084.xhtml" media-type="application/xhtml+xml"/>
-<item id="s085" href="scans/s085.xhtml" media-type="application/xhtml+xml"/>
-<item id="s086" href="scans/s086.xhtml" media-type="application/xhtml+xml"/>
-<item id="s087" href="scans/s087.xhtml" media-type="application/xhtml+xml"/>
-<item id="s088" href="scans/s088.xhtml" media-type="application/xhtml+xml"/>
-<item id="s089" href="scans/s089.xhtml" media-type="application/xhtml+xml"/>
-<item id="s090" href="scans/s090.xhtml" media-type="application/xhtml+xml"/>
-<item id="s091" href="scans/s091.xhtml" media-type="application/xhtml+xml"/>
-<item id="s092" href="scans/s092.xhtml" media-type="application/xhtml+xml"/>
-<item id="s093" href="scans/s093.xhtml" media-type="application/xhtml+xml"/>
-<item id="s094" href="scans/s094.xhtml" media-type="application/xhtml+xml"/>
-<item id="s095" href="scans/s095.xhtml" media-type="application/xhtml+xml"/>
-<item id="s096" href="scans/s096.xhtml" media-type="application/xhtml+xml"/>
-<item id="s097" href="scans/s097.xhtml" media-type="application/xhtml+xml"/>
-<item id="s098" href="scans/s098.xhtml" media-type="application/xhtml+xml"/>
-<item id="s099" href="scans/s099.xhtml" media-type="application/xhtml+xml"/>
-<item id="s100" href="scans/s100.xhtml" media-type="application/xhtml+xml"/>
-<item id="s101" href="scans/s101.xhtml" media-type="application/xhtml+xml"/>
-<item id="s102" href="scans/s102.xhtml" media-type="application/xhtml+xml"/>
-<item id="s103" href="scans/s103.xhtml" media-type="application/xhtml+xml"/>
-<item id="s104" href="scans/s104.xhtml" media-type="application/xhtml+xml"/>
-<item id="s105" href="scans/s105.xhtml" media-type="application/xhtml+xml"/>
-<item id="s106" href="scans/s106.xhtml" media-type="application/xhtml+xml"/>
-<item id="s107" href="scans/s107.xhtml" media-type="application/xhtml+xml"/>
-<item id="s108" href="scans/s108.xhtml" media-type="application/xhtml+xml"/>
-<item id="s109" href="scans/s109.xhtml" media-type="application/xhtml+xml"/>
-<item id="s110" href="scans/s110.xhtml" media-type="application/xhtml+xml"/>
-<item id="s111" href="scans/s111.xhtml" media-type="application/xhtml+xml"/>
-<item id="s112" href="scans/s112.xhtml" media-type="application/xhtml+xml"/>
-<item id="s113" href="scans/s113.xhtml" media-type="application/xhtml+xml"/>
-<item id="s114" href="scans/s114.xhtml" media-type="application/xhtml+xml"/>
-<item id="s115" href="scans/s115.xhtml" media-type="application/xhtml+xml"/>
-<item id="s116" href="scans/s116.xhtml" media-type="application/xhtml+xml"/>
-<item id="s117" href="scans/s117.xhtml" media-type="application/xhtml+xml"/>
-<item id="s118" href="scans/s118.xhtml" media-type="application/xhtml+xml"/>
-<item id="s119" href="scans/s119.xhtml" media-type="application/xhtml+xml"/>
-<item id="s120" href="scans/s120.xhtml" media-type="application/xhtml+xml"/>
-<item id="s121" href="scans/s121.xhtml" media-type="application/xhtml+xml"/>
-<item id="s122" href="scans/s122.xhtml" media-type="application/xhtml+xml"/>
-<item id="s123" href="scans/s123.xhtml" media-type="application/xhtml+xml"/>
-<item id="s124" href="scans/s124.xhtml" media-type="application/xhtml+xml"/>
-<item id="s125" href="scans/s125.xhtml" media-type="application/xhtml+xml"/>
-<item id="s126" href="scans/s126.xhtml" media-type="application/xhtml+xml"/>
-<item id="s127" href="scans/s127.xhtml" media-type="application/xhtml+xml"/>
-<item id="s128" href="scans/s128.xhtml" media-type="application/xhtml+xml"/>
-<item id="s129" href="scans/s129.xhtml" media-type="application/xhtml+xml"/>
-<item id="s130" href="scans/s130.xhtml" media-type="application/xhtml+xml"/>
-<item id="s131" href="scans/s131.xhtml" media-type="application/xhtml+xml"/>
-<item id="s132" href="scans/s132.xhtml" media-type="application/xhtml+xml"/>
-<item id="s133" href="scans/s133.xhtml" media-type="application/xhtml+xml"/>
-<item id="s134" href="scans/s134.xhtml" media-type="application/xhtml+xml"/>
-<item id="s135" href="scans/s135.xhtml" media-type="application/xhtml+xml"/>
-<item id="s136" href="scans/s136.xhtml" media-type="application/xhtml+xml"/>
-<item id="s137" href="scans/s137.xhtml" media-type="application/xhtml+xml"/>
-<item id="s138" href="scans/s138.xhtml" media-type="application/xhtml+xml"/>
-<item id="s139" href="scans/s139.xhtml" media-type="application/xhtml+xml"/>
-<item id="s140" href="scans/s140.xhtml" media-type="application/xhtml+xml"/>
-<item id="s141" href="scans/s141.xhtml" media-type="application/xhtml+xml"/>
-<item id="s142" href="scans/s142.xhtml" media-type="application/xhtml+xml"/>
-<item id="s143" href="scans/s143.xhtml" media-type="application/xhtml+xml"/>
-<item id="s144" href="scans/s144.xhtml" media-type="application/xhtml+xml"/>
-<item id="s145" href="scans/s145.xhtml" media-type="application/xhtml+xml"/>
-<item id="s146" href="scans/s146.xhtml" media-type="application/xhtml+xml"/>
-<item id="s147" href="scans/s147.xhtml" media-type="application/xhtml+xml"/>
-<item id="s148" href="scans/s148.xhtml" media-type="application/xhtml+xml"/>
-<item id="s149" href="scans/s149.xhtml" media-type="application/xhtml+xml"/>
-<item id="s150" href="scans/s150.xhtml" media-type="application/xhtml+xml"/>
-<item id="s151" href="scans/s151.xhtml" media-type="application/xhtml+xml"/>
-<item id="s152" href="scans/s152.xhtml" media-type="application/xhtml+xml"/>
-<item id="s153" href="scans/s153.xhtml" media-type="application/xhtml+xml"/>
-<item id="s154" href="scans/s154.xhtml" media-type="application/xhtml+xml"/>
-<item id="s155" href="scans/s155.xhtml" media-type="application/xhtml+xml"/>
-<item id="s156" href="scans/s156.xhtml" media-type="application/xhtml+xml"/>
-<item id="s157" href="scans/s157.xhtml" media-type="application/xhtml+xml"/>
-<item id="s158" href="scans/s158.xhtml" media-type="application/xhtml+xml"/>
-<item id="s159" href="scans/s159.xhtml" media-type="application/xhtml+xml"/>
-<item id="s160" href="scans/s160.xhtml" media-type="application/xhtml+xml"/>
-<item id="s161" href="scans/s161.xhtml" media-type="application/xhtml+xml"/>
-<item id="s162" href="scans/s162.xhtml" media-type="application/xhtml+xml"/>
-<item id="s163" href="scans/s163.xhtml" media-type="application/xhtml+xml"/>
-<item id="s164" href="scans/s164.xhtml" media-type="application/xhtml+xml"/>
-<item id="s165" href="scans/s165.xhtml" media-type="application/xhtml+xml"/>
-<item id="s166" href="scans/s166.xhtml" media-type="application/xhtml+xml"/>
-<item id="s167" href="scans/s167.xhtml" media-type="application/xhtml+xml"/>
-<item id="s168" href="scans/s168.xhtml" media-type="application/xhtml+xml"/>
-<item id="s169" href="scans/s169.xhtml" media-type="application/xhtml+xml"/>
-<item id="s170" href="scans/s170.xhtml" media-type="application/xhtml+xml"/>
-<item id="s171" href="scans/s171.xhtml" media-type="application/xhtml+xml"/>
-<item id="s172" href="scans/s172.xhtml" media-type="application/xhtml+xml"/>
-<item id="s173" href="scans/s173.xhtml" media-type="application/xhtml+xml"/>
-<item id="s174" href="scans/s174.xhtml" media-type="application/xhtml+xml"/>
-<item id="s175" href="scans/s175.xhtml" media-type="application/xhtml+xml"/>
-<item id="s176" href="scans/s176.xhtml" media-type="application/xhtml+xml"/>
-<item id="s177" href="scans/s177.xhtml" media-type="application/xhtml+xml"/>
-<item id="s178" href="scans/s178.xhtml" media-type="application/xhtml+xml"/>
-<item id="s179" href="scans/s179.xhtml" media-type="application/xhtml+xml"/>
-<item id="s180" href="scans/s180.xhtml" media-type="application/xhtml+xml"/>
-<item id="s181" href="scans/s181.xhtml" media-type="application/xhtml+xml"/>
-<item id="s182" href="scans/s182.xhtml" media-type="application/xhtml+xml"/>
-<item id="s183" href="scans/s183.xhtml" media-type="application/xhtml+xml"/>
-<item id="s184" href="scans/s184.xhtml" media-type="application/xhtml+xml"/>
-<item id="s185" href="scans/s185.xhtml" media-type="application/xhtml+xml"/>
-<item id="s186" href="scans/s186.xhtml" media-type="application/xhtml+xml"/>
-<item id="s187" href="scans/s187.xhtml" media-type="application/xhtml+xml"/>
-<item id="s188" href="scans/s188.xhtml" media-type="application/xhtml+xml"/>
-<item id="s189" href="scans/s189.xhtml" media-type="application/xhtml+xml"/>
-<item id="s190" href="scans/s190.xhtml" media-type="application/xhtml+xml"/>
-<item id="s191" href="scans/s191.xhtml" media-type="application/xhtml+xml"/>
-<item id="s192" href="scans/s192.xhtml" media-type="application/xhtml+xml"/>
-<item id="s193" href="scans/s193.xhtml" media-type="application/xhtml+xml"/>
-<item id="s194" href="scans/s194.xhtml" media-type="application/xhtml+xml"/>
-<item id="s195" href="scans/s195.xhtml" media-type="application/xhtml+xml"/>
-<item id="s196" href="scans/s196.xhtml" media-type="application/xhtml+xml"/>
-<item id="s197" href="scans/s197.xhtml" media-type="application/xhtml+xml"/>
-<item id="s198" href="scans/s198.xhtml" media-type="application/xhtml+xml"/>
-<item id="s199" href="scans/s199.xhtml" media-type="application/xhtml+xml"/>
-<item id="s200" href="scans/s200.xhtml" media-type="application/xhtml+xml"/>
-<item id="s201" href="scans/s201.xhtml" media-type="application/xhtml+xml"/>
-<item id="s202" href="scans/s202.xhtml" media-type="application/xhtml+xml"/>
-<item id="s203" href="scans/s203.xhtml" media-type="application/xhtml+xml"/>
-<item id="s204" href="scans/s204.xhtml" media-type="application/xhtml+xml"/>
-<item id="s205" href="scans/s205.xhtml" media-type="application/xhtml+xml"/>
-<item id="s206" href="scans/s206.xhtml" media-type="application/xhtml+xml"/>
-<item id="s207" href="scans/s207.xhtml" media-type="application/xhtml+xml"/>
-<item id="s208" href="scans/s208.xhtml" media-type="application/xhtml+xml"/>
-<item id="s209" href="scans/s209.xhtml" media-type="application/xhtml+xml"/>
-<item id="s210" href="scans/s210.xhtml" media-type="application/xhtml+xml"/>
-<item id="s211" href="scans/s211.xhtml" media-type="application/xhtml+xml"/>
-<item id="s212" href="scans/s212.xhtml" media-type="application/xhtml+xml"/>
-<item id="s213" href="scans/s213.xhtml" media-type="application/xhtml+xml"/>
-<item id="s214" href="scans/s214.xhtml" media-type="application/xhtml+xml"/>
-<item id="s215" href="scans/s215.xhtml" media-type="application/xhtml+xml"/>
-<item id="s216" href="scans/s216.xhtml" media-type="application/xhtml+xml"/>
-<item id="s217" href="scans/s217.xhtml" media-type="application/xhtml+xml"/>
-<item id="s218" href="scans/s218.xhtml" media-type="application/xhtml+xml"/>
-<item id="s219" href="scans/s219.xhtml" media-type="application/xhtml+xml"/>
-<item id="s220" href="scans/s220.xhtml" media-type="application/xhtml+xml"/>
-<item id="s221" href="scans/s221.xhtml" media-type="application/xhtml+xml"/>
-<item id="s222" href="scans/s222.xhtml" media-type="application/xhtml+xml"/>
-<item id="s223" href="scans/s223.xhtml" media-type="application/xhtml+xml"/>
-<item id="s224" href="scans/s224.xhtml" media-type="application/xhtml+xml"/>
-<item id="s225" href="scans/s225.xhtml" media-type="application/xhtml+xml"/>
-<item id="s226" href="scans/s226.xhtml" media-type="application/xhtml+xml"/>
-<item id="s227" href="scans/s227.xhtml" media-type="application/xhtml+xml"/>
-<item id="s228" href="scans/s228.xhtml" media-type="application/xhtml+xml"/>
-<item id="s229" href="scans/s229.xhtml" media-type="application/xhtml+xml"/>
-<item id="s230" href="scans/s230.xhtml" media-type="application/xhtml+xml"/>
-<item id="s231" href="scans/s231.xhtml" media-type="application/xhtml+xml"/>
-<item id="s232" href="scans/s232.xhtml" media-type="application/xhtml+xml"/>
-<item id="s233" href="scans/s233.xhtml" media-type="application/xhtml+xml"/>
-<item id="s234" href="scans/s234.xhtml" media-type="application/xhtml+xml"/>
-<item id="s235" href="scans/s235.xhtml" media-type="application/xhtml+xml"/>
-<item id="s236" href="scans/s236.xhtml" media-type="application/xhtml+xml"/>
-<item id="s237" href="scans/s237.xhtml" media-type="application/xhtml+xml"/>
-<item id="s238" href="scans/s238.xhtml" media-type="application/xhtml+xml"/>
-<item id="s239" href="scans/s239.xhtml" media-type="application/xhtml+xml"/>
-<item id="s240" href="scans/s240.xhtml" media-type="application/xhtml+xml"/>
-<item id="s241" href="scans/s241.xhtml" media-type="application/xhtml+xml"/>
-<item id="s242" href="scans/s242.xhtml" media-type="application/xhtml+xml"/>
-<item id="s243" href="scans/s243.xhtml" media-type="application/xhtml+xml"/>
-<item id="s244" href="scans/s244.xhtml" media-type="application/xhtml+xml"/>
-<item id="s245" href="scans/s245.xhtml" media-type="application/xhtml+xml"/>
-<item id="s246" href="scans/s246.xhtml" media-type="application/xhtml+xml"/>
-<item id="s247" href="scans/s247.xhtml" media-type="application/xhtml+xml"/>
-<item id="s248" href="scans/s248.xhtml" media-type="application/xhtml+xml"/>
-<item id="s249" href="scans/s249.xhtml" media-type="application/xhtml+xml"/>
-<item id="s250" href="scans/s250.xhtml" media-type="application/xhtml+xml"/>
-<item id="s251" href="scans/s251.xhtml" media-type="application/xhtml+xml"/>
-<item id="s252" href="scans/s252.xhtml" media-type="application/xhtml+xml"/>
-<item id="s253" href="scans/s253.xhtml" media-type="application/xhtml+xml"/>
-<item id="s254" href="scans/s254.xhtml" media-type="application/xhtml+xml"/>
-<item id="s255" href="scans/s255.xhtml" media-type="application/xhtml+xml"/>
-<item id="s256" href="scans/s256.xhtml" media-type="application/xhtml+xml"/>
-<item id="s257" href="scans/s257.xhtml" media-type="application/xhtml+xml"/>
-<item id="s258" href="scans/s258.xhtml" media-type="application/xhtml+xml"/>
-<item id="s259" href="scans/s259.xhtml" media-type="application/xhtml+xml"/>
-<item id="s260" href="scans/s260.xhtml" media-type="application/xhtml+xml"/>
-<item id="s261" href="scans/s261.xhtml" media-type="application/xhtml+xml"/>
-<item id="s262" href="scans/s262.xhtml" media-type="application/xhtml+xml"/>
-<item id="s263" href="scans/s263.xhtml" media-type="application/xhtml+xml"/>
-<item id="s264" href="scans/s264.xhtml" media-type="application/xhtml+xml"/>
-<item id="s265" href="scans/s265.xhtml" media-type="application/xhtml+xml"/>
-<item id="s266" href="scans/s266.xhtml" media-type="application/xhtml+xml"/>
-<item id="s267" href="scans/s267.xhtml" media-type="application/xhtml+xml"/>
-<item id="s268" href="scans/s268.xhtml" media-type="application/xhtml+xml"/>
-<item id="s269" href="scans/s269.xhtml" media-type="application/xhtml+xml"/>
-<item id="s270" href="scans/s270.xhtml" media-type="application/xhtml+xml"/>
-<item id="s271" href="scans/s271.xhtml" media-type="application/xhtml+xml"/>
-<item id="s272" href="scans/s272.xhtml" media-type="application/xhtml+xml"/>
-<item id="s273" href="scans/s273.xhtml" media-type="application/xhtml+xml"/>
-<item id="s274" href="scans/s274.xhtml" media-type="application/xhtml+xml"/>
-<item id="s275" href="scans/s275.xhtml" media-type="application/xhtml+xml"/>
-<item id="s276" href="scans/s276.xhtml" media-type="application/xhtml+xml"/>
-<item id="s277" href="scans/s277.xhtml" media-type="application/xhtml+xml"/>
-<item id="s278" href="scans/s278.xhtml" media-type="application/xhtml+xml"/>
-<item id="s279" href="scans/s279.xhtml" media-type="application/xhtml+xml"/>
-<item id="s280" href="scans/s280.xhtml" media-type="application/xhtml+xml"/>
-<item id="s281" href="scans/s281.xhtml" media-type="application/xhtml+xml"/>
-<item id="s282" href="scans/s282.xhtml" media-type="application/xhtml+xml"/>
-<item id="s283" href="scans/s283.xhtml" media-type="application/xhtml+xml"/>
-<item id="s284" href="scans/s284.xhtml" media-type="application/xhtml+xml"/>
-<item id="s285" href="scans/s285.xhtml" media-type="application/xhtml+xml"/>
-<item id="s286" href="scans/s286.xhtml" media-type="application/xhtml+xml"/>
-<item id="s287" href="scans/s287.xhtml" media-type="application/xhtml+xml"/>
-<item id="s288" href="scans/s288.xhtml" media-type="application/xhtml+xml"/>
-<item id="s289" href="scans/s289.xhtml" media-type="application/xhtml+xml"/>
-<item id="s290" href="scans/s290.xhtml" media-type="application/xhtml+xml"/>
-<item id="s291" href="scans/s291.xhtml" media-type="application/xhtml+xml"/>
-<item id="s292" href="scans/s292.xhtml" media-type="application/xhtml+xml"/>
-<item id="s293" href="scans/s293.xhtml" media-type="application/xhtml+xml"/>
-<item id="s294" href="scans/s294.xhtml" media-type="application/xhtml+xml"/>
-<item id="s295" href="scans/s295.xhtml" media-type="application/xhtml+xml"/>
-<item id="s296" href="scans/s296.xhtml" media-type="application/xhtml+xml"/>
-<item id="s297" href="scans/s297.xhtml" media-type="application/xhtml+xml"/>
-<item id="s298" href="scans/s298.xhtml" media-type="application/xhtml+xml"/>
-<item id="s299" href="scans/s299.xhtml" media-type="application/xhtml+xml"/>
-<item id="s300" href="scans/s300.xhtml" media-type="application/xhtml+xml"/>
-<item id="s301" href="scans/s301.xhtml" media-type="application/xhtml+xml"/>
-<item id="s302" href="scans/s302.xhtml" media-type="application/xhtml+xml"/>
-<item id="s303" href="scans/s303.xhtml" media-type="application/xhtml+xml"/>
-<item id="s304" href="scans/s304.xhtml" media-type="application/xhtml+xml"/>
-<item id="s305" href="scans/s305.xhtml" media-type="application/xhtml+xml"/>
-<item id="s306" href="scans/s306.xhtml" media-type="application/xhtml+xml"/>
-<item id="s307" href="scans/s307.xhtml" media-type="application/xhtml+xml"/>
-<item id="s308" href="scans/s308.xhtml" media-type="application/xhtml+xml"/>
-<item id="s309" href="scans/s309.xhtml" media-type="application/xhtml+xml"/>
-<item id="s310" href="scans/s310.xhtml" media-type="application/xhtml+xml"/>
-<item id="s311" href="scans/s311.xhtml" media-type="application/xhtml+xml"/>
-<item id="s312" href="scans/s312.xhtml" media-type="application/xhtml+xml"/>
-<item id="s313" href="scans/s313.xhtml" media-type="application/xhtml+xml"/>
-<item id="s314" href="scans/s314.xhtml" media-type="application/xhtml+xml"/>
-<item id="s315" href="scans/s315.xhtml" media-type="application/xhtml+xml"/>
-<item id="s316" href="scans/s316.xhtml" media-type="application/xhtml+xml"/>
-<item id="s317" href="scans/s317.xhtml" media-type="application/xhtml+xml"/>
-<item id="s318" href="scans/s318.xhtml" media-type="application/xhtml+xml"/>
-<item id="s319" href="scans/s319.xhtml" media-type="application/xhtml+xml"/>
-<item id="s320" href="scans/s320.xhtml" media-type="application/xhtml+xml"/>
-<item id="s321" href="scans/s321.xhtml" media-type="application/xhtml+xml"/>
-<item id="s322" href="scans/s322.xhtml" media-type="application/xhtml+xml"/>
-<item id="s323" href="scans/s323.xhtml" media-type="application/xhtml+xml"/>
-<item id="s324" href="scans/s324.xhtml" media-type="application/xhtml+xml"/>
-<item id="s325" href="scans/s325.xhtml" media-type="application/xhtml+xml"/>
-<item id="s326" href="scans/s326.xhtml" media-type="application/xhtml+xml"/>
-<item id="s327" href="scans/s327.xhtml" media-type="application/xhtml+xml"/>
-<item id="s328" href="scans/s328.xhtml" media-type="application/xhtml+xml"/>
-<item id="s329" href="scans/s329.xhtml" media-type="application/xhtml+xml"/>
-<item id="s330" href="scans/s330.xhtml" media-type="application/xhtml+xml"/>
-<item id="s331" href="scans/s331.xhtml" media-type="application/xhtml+xml"/>
-<item id="s332" href="scans/s332.xhtml" media-type="application/xhtml+xml"/>
-<item id="s333" href="scans/s333.xhtml" media-type="application/xhtml+xml"/>
-<item id="s334" href="scans/s334.xhtml" media-type="application/xhtml+xml"/>
-<item id="s335" href="scans/s335.xhtml" media-type="application/xhtml+xml"/>
-<item id="s336" href="scans/s336.xhtml" media-type="application/xhtml+xml"/>
-<item id="s337" href="scans/s337.xhtml" media-type="application/xhtml+xml"/>
-<item id="s338" href="scans/s338.xhtml" media-type="application/xhtml+xml"/>
-<item id="s339" href="scans/s339.xhtml" media-type="application/xhtml+xml"/>
-<item id="s340" href="scans/s340.xhtml" media-type="application/xhtml+xml"/>
-<item id="s341" href="scans/s341.xhtml" media-type="application/xhtml+xml"/>
-<item id="s342" href="scans/s342.xhtml" media-type="application/xhtml+xml"/>
-<item id="s343" href="scans/s343.xhtml" media-type="application/xhtml+xml"/>
-<item id="s344" href="scans/s344.xhtml" media-type="application/xhtml+xml"/>
-<item id="s345" href="scans/s345.xhtml" media-type="application/xhtml+xml"/>
-<item id="s346" href="scans/s346.xhtml" media-type="application/xhtml+xml"/>
-<item id="s347" href="scans/s347.xhtml" media-type="application/xhtml+xml"/>
-<item id="s348" href="scans/s348.xhtml" media-type="application/xhtml+xml"/>
-<item id="s349" href="scans/s349.xhtml" media-type="application/xhtml+xml"/>
-<item id="s350" href="scans/s350.xhtml" media-type="application/xhtml+xml"/>
-<item id="s351" href="scans/s351.xhtml" media-type="application/xhtml+xml"/>
-<item id="s352" href="scans/s352.xhtml" media-type="application/xhtml+xml"/>
-<item id="s353" href="scans/s353.xhtml" media-type="application/xhtml+xml"/>
-<item id="s354" href="scans/s354.xhtml" media-type="application/xhtml+xml"/>
-<item id="s355" href="scans/s355.xhtml" media-type="application/xhtml+xml"/>
-<item id="s356" href="scans/s356.xhtml" media-type="application/xhtml+xml"/>
-<item id="s357" href="scans/s357.xhtml" media-type="application/xhtml+xml"/>
-<item id="s358" href="scans/s358.xhtml" media-type="application/xhtml+xml"/>
-<item id="s359" href="scans/s359.xhtml" media-type="application/xhtml+xml"/>
-<item id="s360" href="scans/s360.xhtml" media-type="application/xhtml+xml"/>
-<item id="s361" href="scans/s361.xhtml" media-type="application/xhtml+xml"/>
-<item id="s362" href="scans/s362.xhtml" media-type="application/xhtml+xml"/>
-<item id="s363" href="scans/s363.xhtml" media-type="application/xhtml+xml"/>
-<item id="s364" href="scans/s364.xhtml" media-type="application/xhtml+xml"/>
-<item id="s365" href="scans/s365.xhtml" media-type="application/xhtml+xml"/>
-<item id="s366" href="scans/s366.xhtml" media-type="application/xhtml+xml"/>
-<item id="s367" href="scans/s367.xhtml" media-type="application/xhtml+xml"/>
-<item id="s368" href="scans/s368.xhtml" media-type="application/xhtml+xml"/>
-<item id="s369" href="scans/s369.xhtml" media-type="application/xhtml+xml"/>
-<item id="s370" href="scans/s370.xhtml" media-type="application/xhtml+xml"/>
-<item id="s371" href="scans/s371.xhtml" media-type="application/xhtml+xml"/>
-<item id="s372" href="scans/s372.xhtml" media-type="application/xhtml+xml"/>
-<item id="s373" href="scans/s373.xhtml" media-type="application/xhtml+xml"/>
-<item id="s374" href="scans/s374.xhtml" media-type="application/xhtml+xml"/>
-<item id="s375" href="scans/s375.xhtml" media-type="application/xhtml+xml"/>
-<item id="s376" href="scans/s376.xhtml" media-type="application/xhtml+xml"/>
-<item id="s377" href="scans/s377.xhtml" media-type="application/xhtml+xml"/>
-<item id="s378" href="scans/s378.xhtml" media-type="application/xhtml+xml"/>
-<item id="s379" href="scans/s379.xhtml" media-type="application/xhtml+xml"/>
-<item id="s380" href="scans/s380.xhtml" media-type="application/xhtml+xml"/>
-<item id="s381" href="scans/s381.xhtml" media-type="application/xhtml+xml"/>
-<item id="book" href="book.css" media-type="text/css"/>
-<item id="toc" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
-<item id="cover-image" href="images/cover.jpg" media-type="image/jpeg" properties="cover-image"/>
-<item id="pic-contents" href="images/contents.jpg" media-type="image/jpeg"/>
-<item id="pic-errata" href="images/errata.jpg" media-type="image/jpeg"/>
-<item id="pic-page001" href="images/page001.png" media-type="image/png"/>
-<item id="pic-page002" href="images/page002.png" media-type="image/png"/>
-<item id="pic-page003" href="images/page003.png" media-type="image/png"/>
-<item id="pic-page004" href="images/page004.png" media-type="image/png"/>
-<item id="pic-page005" href="images/page005.png" media-type="image/png"/>
-<item id="pic-page006" href="images/page006.png" media-type="image/png"/>
-<item id="pic-page007" href="images/page007.png" media-type="image/png"/>
-<item id="pic-page008" href="images/page008.png" media-type="image/png"/>
-<item id="pic-page009" href="images/page009.png" media-type="image/png"/>
-<item id="pic-page010" href="images/page010.png" media-type="image/png"/>
-<item id="pic-page011" href="images/page011.png" media-type="image/png"/>
-<item id="pic-page012" href="images/page012.png" media-type="image/png"/>
-<item id="pic-page013" href="images/page013.png" media-type="image/png"/>
-<item id="pic-page014" href="images/page014.png" media-type="image/png"/>
-<item id="pic-page015" href="images/page015.png" media-type="image/png"/>
-<item id="pic-page016" href="images/page016.png" media-type="image/png"/>
-<item id="pic-page017" href="images/page017.png" media-type="image/png"/>
-<item id="pic-page018" href="images/page018.png" media-type="image/png"/>
-<item id="pic-page019" href="images/page019.png" media-type="image/png"/>
-<item id="pic-page020" href="images/page020.png" media-type="image/png"/>
-<item id="pic-page021" href="images/page021.png" media-type="image/png"/>
-<item id="pic-page022" href="images/page022.png" media-type="image/png"/>
-<item id="pic-page023" href="images/page023.png" media-type="image/png"/>
-<item id="pic-page024" href="images/page024.png" media-type="image/png"/>
-<item id="pic-page025" href="images/page025.png" media-type="image/png"/>
-<item id="pic-page026" href="images/page026.png" media-type="image/png"/>
-<item id="pic-page027" href="images/page027.png" media-type="image/png"/>
-<item id="pic-page028" href="images/page028.png" media-type="image/png"/>
-<item id="pic-page029" href="images/page029.png" media-type="image/png"/>
-<item id="pic-page030" href="images/page030.png" media-type="image/png"/>
-<item id="pic-page031" href="images/page031.png" media-type="image/png"/>
-<item id="pic-page032" href="images/page032.png" media-type="image/png"/>
-<item id="pic-page033" href="images/page033.png" media-type="image/png"/>
-<item id="pic-page034" href="images/page034.png" media-type="image/png"/>
-<item id="pic-page035" href="images/page035.png" media-type="image/png"/>
-<item id="pic-page036" href="images/page036.png" media-type="image/png"/>
-<item id="pic-page037" href="images/page037.png" media-type="image/png"/>
-<item id="pic-page038" href="images/page038.png" media-type="image/png"/>
-<item id="pic-page039" href="images/page039.png" media-type="image/png"/>
-<item id="pic-page040" href="images/page040.png" media-type="image/png"/>
-<item id="pic-page041" href="images/page041.png" media-type="image/png"/>
-<item id="pic-page042" href="images/page042.png" media-type="image/png"/>
-<item id="pic-page043" href="images/page043.png" media-type="image/png"/>
-<item id="pic-page044" href="images/page044.png" media-type="image/png"/>
-<item id="pic-page045" href="images/page045.png" media-type="image/png"/>
-<item id="pic-page046" href="images/page046.png" media-type="image/png"/>
-<item id="pic-page047" href="images/page047.png" media-type="image/png"/>
-<item id="pic-page048" href="images/page048.png" media-type="image/png"/>
-<item id="pic-page049" href="images/page049.png" media-type="image/png"/>
-<item id="pic-page050" href="images/page050.png" media-type="image/png"/>
-<item id="pic-page051" href="images/page051.png" media-type="image/png"/>
-<item id="pic-page052" href="images/page052.png" media-type="image/png"/>
-<item id="pic-page053" href="images/page053.png" media-type="image/png"/>
-<item id="pic-page054" href="images/page054.png" media-type="image/png"/>
-<item id="pic-page055" href="images/page055.png" media-type="image/png"/>
-<item id="pic-page056" href="images/page056.png" media-type="image/png"/>
-<item id="pic-page057" href="images/page057.png" media-type="image/png"/>
-<item id="pic-page058" href="images/page058.png" media-type="image/png"/>
-<item id="pic-page059" href="images/page059.png" media-type="image/png"/>
-<item id="pic-page060" href="images/page060.png" media-type="image/png"/>
-<item id="pic-page061" href="images/page061.png" media-type="image/png"/>
-<item id="pic-page062" href="images/page062.png" media-type="image/png"/>
-<item id="pic-page063" href="images/page063.png" media-type="image/png"/>
-<item id="pic-page064" href="images/page064.png" media-type="image/png"/>
-<item id="pic-page065" href="images/page065.png" media-type="image/png"/>
-<item id="pic-page066" href="images/page066.png" media-type="image/png"/>
-<item id="pic-page067" href="images/page067.png" media-type="image/png"/>
-<item id="pic-page068" href="images/page068.png" media-type="image/png"/>
-<item id="pic-page069" href="images/page069.png" media-type="image/png"/>
-<item id="pic-page070" href="images/page070.png" media-type="image/png"/>
-<item id="pic-page071" href="images/page071.png" media-type="image/png"/>
-<item id="pic-page072" href="images/page072.png" media-type="image/png"/>
-<item id="pic-page073" href="images/page073.png" media-type="image/png"/>
-<item id="pic-page074" href="images/page074.png" media-type="image/png"/>
-<item id="pic-page075" href="images/page075.png" media-type="image/png"/>
-<item id="pic-page076" href="images/page076.png" media-type="image/png"/>
-<item id="pic-page077" href="images/page077.png" media-type="image/png"/>
-<item id="pic-page078" href="images/page078.png" media-type="image/png"/>
-<item id="pic-page079" href="images/page079.png" media-type="image/png"/>
-<item id="pic-page080" href="images/page080.png" media-type="image/png"/>
-<item id="pic-page081" href="images/page081.png" media-type="image/png"/>
-<item id="pic-page082" href="images/page082.png" media-type="image/png"/>
-<item id="pic-page083" href="images/page083.png" media-type="image/png"/>
-<item id="pic-page084" href="images/page084.png" media-type="image/png"/>
-<item id="pic-page085" href="images/page085.png" media-type="image/png"/>
-<item id="pic-page086" href="images/page086.png" media-type="image/png"/>
-<item id="pic-page087" href="images/page087.png" media-type="image/png"/>
-<item id="pic-page088" href="images/page088.png" media-type="image/png"/>
-<item id="pic-page089" href="images/page089.png" media-type="image/png"/>
-<item id="pic-page090" href="images/page090.png" media-type="image/png"/>
-<item id="pic-page091" href="images/page091.png" media-type="image/png"/>
-<item id="pic-page092" href="images/page092.png" media-type="image/png"/>
-<item id="pic-page093" href="images/page093.png" media-type="image/png"/>
-<item id="pic-page094" href="images/page094.png" media-type="image/png"/>
-<item id="pic-page095" href="images/page095.png" media-type="image/png"/>
-<item id="pic-page096" href="images/page096.png" media-type="image/png"/>
-<item id="pic-page097" href="images/page097.png" media-type="image/png"/>
-<item id="pic-page098" href="images/page098.png" media-type="image/png"/>
-<item id="pic-page099" href="images/page099.png" media-type="image/png"/>
-<item id="pic-page100" href="images/page100.png" media-type="image/png"/>
-<item id="pic-page101" href="images/page101.png" media-type="image/png"/>
-<item id="pic-page102" href="images/page102.png" media-type="image/png"/>
-<item id="pic-page103" href="images/page103.png" media-type="image/png"/>
-<item id="pic-page104" href="images/page104.png" media-type="image/png"/>
-<item id="pic-page105" href="images/page105.png" media-type="image/png"/>
-<item id="pic-page106" href="images/page106.png" media-type="image/png"/>
-<item id="pic-page107" href="images/page107.png" media-type="image/png"/>
-<item id="pic-page108" href="images/page108.png" media-type="image/png"/>
-<item id="pic-page109" href="images/page109.png" media-type="image/png"/>
-<item id="pic-page110" href="images/page110.png" media-type="image/png"/>
-<item id="pic-page111" href="images/page111.png" media-type="image/png"/>
-<item id="pic-page112" href="images/page112.png" media-type="image/png"/>
-<item id="pic-page113" href="images/page113.png" media-type="image/png"/>
-<item id="pic-page114" href="images/page114.png" media-type="image/png"/>
-<item id="pic-page115" href="images/page115.png" media-type="image/png"/>
-<item id="pic-page116" href="images/page116.png" media-type="image/png"/>
-<item id="pic-page117" href="images/page117.png" media-type="image/png"/>
-<item id="pic-page118" href="images/page118.png" media-type="image/png"/>
-<item id="pic-page119" href="images/page119.png" media-type="image/png"/>
-<item id="pic-page120" href="images/page120.png" media-type="image/png"/>
-<item id="pic-page121" href="images/page121.png" media-type="image/png"/>
-<item id="pic-page122" href="images/page122.png" media-type="image/png"/>
-<item id="pic-page123" href="images/page123.png" media-type="image/png"/>
-<item id="pic-page124" href="images/page124.png" media-type="image/png"/>
-<item id="pic-page125" href="images/page125.png" media-type="image/png"/>
-<item id="pic-page126" href="images/page126.png" media-type="image/png"/>
-<item id="pic-page127" href="images/page127.png" media-type="image/png"/>
-<item id="pic-page128" href="images/page128.png" media-type="image/png"/>
-<item id="pic-page129" href="images/page129.png" media-type="image/png"/>
-<item id="pic-page130" href="images/page130.png" media-type="image/png"/>
-<item id="pic-page131" href="images/page131.png" media-type="image/png"/>
-<item id="pic-page132" href="images/page132.png" media-type="image/png"/>
-<item id="pic-page133" href="images/page133.png" media-type="image/png"/>
-<item id="pic-page134" href="images/page134.png" media-type="image/png"/>
-<item id="pic-page135" href="images/page135.png" media-type="image/png"/>
-<item id="pic-page136" href="images/page136.png" media-type="image/png"/>
-<item id="pic-page137" href="images/page137.png" media-type="image/png"/>
-<item id="pic-page138" href="images/page138.png" media-type="image/png"/>
-<item id="pic-page139" href="images/page139.png" media-type="image/png"/>
-<item id="pic-page140" href="images/page140.png" media-type="image/png"/>
-<item id="pic-page141" href="images/page141.png" media-type="image/png"/>
-<item id="pic-page142" href="images/page142.png" media-type="image/png"/>
-<item id="pic-page143" href="images/page143.png" media-type="image/png"/>
-<item id="pic-page144" href="images/page144.png" media-type="image/png"/>
-<item id="pic-page145" href="images/page145.png" media-type="image/png"/>
-<item id="pic-page146" href="images/page146.png" media-type="image/png"/>
-<item id="pic-page147" href="images/page147.png" media-type="image/png"/>
-<item id="pic-page148" href="images/page148.png" media-type="image/png"/>
-<item id="pic-page149" href="images/page149.png" media-type="image/png"/>
-<item id="pic-page150" href="images/page150.png" media-type="image/png"/>
-<item id="pic-page151" href="images/page151.png" media-type="image/png"/>
-<item id="pic-page152" href="images/page152.png" media-type="image/png"/>
-<item id="pic-page153" href="images/page153.png" media-type="image/png"/>
-<item id="pic-page154" href="images/page154.png" media-type="image/png"/>
-<item id="pic-page155" href="images/page155.png" media-type="image/png"/>
-<item id="pic-page156" href="images/page156.png" media-type="image/png"/>
-<item id="pic-page157" href="images/page157.png" media-type="image/png"/>
-<item id="pic-page158" href="images/page158.png" media-type="image/png"/>
-<item id="pic-page159" href="images/page159.png" media-type="image/png"/>
-<item id="pic-page160" href="images/page160.png" media-type="image/png"/>
-<item id="pic-page161" href="images/page161.png" media-type="image/png"/>
-<item id="pic-page162" href="images/page162.png" media-type="image/png"/>
-<item id="pic-page163" href="images/page163.png" media-type="image/png"/>
-<item id="pic-page164" href="images/page164.png" media-type="image/png"/>
-<item id="pic-page165" href="images/page165.png" media-type="image/png"/>
-<item id="pic-page166" href="images/page166.png" media-type="image/png"/>
-<item id="pic-page167" href="images/page167.png" media-type="image/png"/>
-<item id="pic-page168" href="images/page168.png" media-type="image/png"/>
-<item id="pic-page169" href="images/page169.png" media-type="image/png"/>
-<item id="pic-page170" href="images/page170.png" media-type="image/png"/>
-<item id="pic-page171" href="images/page171.png" media-type="image/png"/>
-<item id="pic-page172" href="images/page172.png" media-type="image/png"/>
-<item id="pic-page173" href="images/page173.png" media-type="image/png"/>
-<item id="pic-page174" href="images/page174.png" media-type="image/png"/>
-<item id="pic-page175" href="images/page175.png" media-type="image/png"/>
-<item id="pic-page176" href="images/page176.png" media-type="image/png"/>
-<item id="pic-page177" href="images/page177.png" media-type="image/png"/>
-<item id="pic-page178" href="images/page178.png" media-type="image/png"/>
-<item id="pic-page179" href="images/page179.png" media-type="image/png"/>
-<item id="pic-page180" href="images/page180.png" media-type="image/png"/>
-<item id="pic-page181" href="images/page181.png" media-type="image/png"/>
-<item id="pic-page182" href="images/page182.png" media-type="image/png"/>
-<item id="pic-page183" href="images/page183.png" media-type="image/png"/>
-<item id="pic-page184" href="images/page184.png" media-type="image/png"/>
-<item id="pic-page185" href="images/page185.png" media-type="image/png"/>
-<item id="pic-page186" href="images/page186.png" media-type="image/png"/>
-<item id="pic-page187" href="images/page187.png" media-type="image/png"/>
-<item id="pic-page188" href="images/page188.png" media-type="image/png"/>
-<item id="pic-page189" href="images/page189.png" media-type="image/png"/>
-<item id="pic-page190" href="images/page190.png" media-type="image/png"/>
-<item id="pic-page191" href="images/page191.png" media-type="image/png"/>
-<item id="pic-page192" href="images/page192.png" media-type="image/png"/>
-<item id="pic-page193" href="images/page193.png" media-type="image/png"/>
-<item id="pic-page194" href="images/page194.png" media-type="image/png"/>
-<item id="pic-page195" href="images/page195.png" media-type="image/png"/>
-<item id="pic-page196" href="images/page196.png" media-type="image/png"/>
-<item id="pic-page197" href="images/page197.png" media-type="image/png"/>
-<item id="pic-page198" href="images/page198.png" media-type="image/png"/>
-<item id="pic-page199" href="images/page199.png" media-type="image/png"/>
-<item id="pic-page200" href="images/page200.png" media-type="image/png"/>
-<item id="pic-page201" href="images/page201.png" media-type="image/png"/>
-<item id="pic-page202" href="images/page202.png" media-type="image/png"/>
-<item id="pic-page203" href="images/page203.png" media-type="image/png"/>
-<item id="pic-page204" href="images/page204.png" media-type="image/png"/>
-<item id="pic-page205" href="images/page205.png" media-type="image/png"/>
-<item id="pic-page206" href="images/page206.png" media-type="image/png"/>
-<item id="pic-page207" href="images/page207.png" media-type="image/png"/>
-<item id="pic-page208" href="images/page208.png" media-type="image/png"/>
-<item id="pic-page209" href="images/page209.png" media-type="image/png"/>
-<item id="pic-page210" href="images/page210.png" media-type="image/png"/>
-<item id="pic-page211" href="images/page211.png" media-type="image/png"/>
-<item id="pic-page212" href="images/page212.png" media-type="image/png"/>
-<item id="pic-page213" href="images/page213.png" media-type="image/png"/>
-<item id="pic-page214" href="images/page214.png" media-type="image/png"/>
-<item id="pic-page215" href="images/page215.png" media-type="image/png"/>
-<item id="pic-page216" href="images/page216.png" media-type="image/png"/>
-<item id="pic-page217" href="images/page217.png" media-type="image/png"/>
-<item id="pic-page218" href="images/page218.png" media-type="image/png"/>
-<item id="pic-page219" href="images/page219.png" media-type="image/png"/>
-<item id="pic-page220" href="images/page220.png" media-type="image/png"/>
-<item id="pic-page221" href="images/page221.png" media-type="image/png"/>
-<item id="pic-page222" href="images/page222.png" media-type="image/png"/>
-<item id="pic-page223" href="images/page223.png" media-type="image/png"/>
-<item id="pic-page224" href="images/page224.png" media-type="image/png"/>
-<item id="pic-page225" href="images/page225.png" media-type="image/png"/>
-<item id="pic-page226" href="images/page226.png" media-type="image/png"/>
-<item id="pic-page227" href="images/page227.png" media-type="image/png"/>
-<item id="pic-page228" href="images/page228.png" media-type="image/png"/>
-<item id="pic-page229" href="images/page229.png" media-type="image/png"/>
-<item id="pic-page230" href="images/page230.png" media-type="image/png"/>
-<item id="pic-page231" href="images/page231.png" media-type="image/png"/>
-<item id="pic-page232" href="images/page232.png" media-type="image/png"/>
-<item id="pic-page233" href="images/page233.png" media-type="image/png"/>
-<item id="pic-page234" href="images/page234.png" media-type="image/png"/>
-<item id="pic-page235" href="images/page235.png" media-type="image/png"/>
-<item id="pic-page236" href="images/page236.png" media-type="image/png"/>
-<item id="pic-page237" href="images/page237.png" media-type="image/png"/>
-<item id="pic-page238" href="images/page238.png" media-type="image/png"/>
-<item id="pic-page239" href="images/page239.png" media-type="image/png"/>
-<item id="pic-page240" href="images/page240.png" media-type="image/png"/>
-<item id="pic-page241" href="images/page241.png" media-type="image/png"/>
-<item id="pic-page242" href="images/page242.png" media-type="image/png"/>
-<item id="pic-page243" href="images/page243.png" media-type="image/png"/>
-<item id="pic-page244" href="images/page244.png" media-type="image/png"/>
-<item id="pic-page245" href="images/page245.png" media-type="image/png"/>
-<item id="pic-page246" href="images/page246.png" media-type="image/png"/>
-<item id="pic-page247" href="images/page247.png" media-type="image/png"/>
-<item id="pic-page248" href="images/page248.png" media-type="image/png"/>
-<item id="pic-page249" href="images/page249.png" media-type="image/png"/>
-<item id="pic-page250" href="images/page250.png" media-type="image/png"/>
-<item id="pic-page251" href="images/page251.png" media-type="image/png"/>
-<item id="pic-page252" href="images/page252.png" media-type="image/png"/>
-<item id="pic-page253" href="images/page253.png" media-type="image/png"/>
-<item id="pic-page254" href="images/page254.png" media-type="image/png"/>
-<item id="pic-page255" href="images/page255.png" media-type="image/png"/>
-<item id="pic-page256" href="images/page256.png" media-type="image/png"/>
-<item id="pic-page257" href="images/page257.png" media-type="image/png"/>
-<item id="pic-page258" href="images/page258.png" media-type="image/png"/>
-<item id="pic-page259" href="images/page259.png" media-type="image/png"/>
-<item id="pic-page260" href="images/page260.png" media-type="image/png"/>
-<item id="pic-page261" href="images/page261.png" media-type="image/png"/>
-<item id="pic-page262" href="images/page262.png" media-type="image/png"/>
-<item id="pic-page263" href="images/page263.png" media-type="image/png"/>
-<item id="pic-page264" href="images/page264.png" media-type="image/png"/>
-<item id="pic-page265" href="images/page265.png" media-type="image/png"/>
-<item id="pic-page266" href="images/page266.png" media-type="image/png"/>
-<item id="pic-page267" href="images/page267.png" media-type="image/png"/>
-<item id="pic-page268" href="images/page268.png" media-type="image/png"/>
-<item id="pic-page269" href="images/page269.png" media-type="image/png"/>
-<item id="pic-page270" href="images/page270.png" media-type="image/png"/>
-<item id="pic-page271" href="images/page271.png" media-type="image/png"/>
-<item id="pic-page272" href="images/page272.png" media-type="image/png"/>
-<item id="pic-page273" href="images/page273.png" media-type="image/png"/>
-<item id="pic-page274" href="images/page274.png" media-type="image/png"/>
-<item id="pic-page275" href="images/page275.png" media-type="image/png"/>
-<item id="pic-page276" href="images/page276.png" media-type="image/png"/>
-<item id="pic-page277" href="images/page277.png" media-type="image/png"/>
-<item id="pic-page278" href="images/page278.png" media-type="image/png"/>
-<item id="pic-page279" href="images/page279.png" media-type="image/png"/>
-<item id="pic-page280" href="images/page280.png" media-type="image/png"/>
-<item id="pic-page281" href="images/page281.png" media-type="image/png"/>
-<item id="pic-page282" href="images/page282.png" media-type="image/png"/>
-<item id="pic-page283" href="images/page283.png" media-type="image/png"/>
-<item id="pic-page284" href="images/page284.png" media-type="image/png"/>
-<item id="pic-page285" href="images/page285.png" media-type="image/png"/>
-<item id="pic-page286" href="images/page286.png" media-type="image/png"/>
-<item id="pic-page287" href="images/page287.png" media-type="image/png"/>
-<item id="pic-page288" href="images/page288.png" media-type="image/png"/>
-<item id="pic-page289" href="images/page289.png" media-type="image/png"/>
-<item id="pic-page290" href="images/page290.png" media-type="image/png"/>
-<item id="pic-page291" href="images/page291.png" media-type="image/png"/>
-<item id="pic-page292" href="images/page292.png" media-type="image/png"/>
-<item id="pic-page293" href="images/page293.png" media-type="image/png"/>
-<item id="pic-page294" href="images/page294.png" media-type="image/png"/>
-<item id="pic-page295" href="images/page295.png" media-type="image/png"/>
-<item id="pic-page296" href="images/page296.png" media-type="image/png"/>
-<item id="pic-page297" href="images/page297.png" media-type="image/png"/>
-<item id="pic-page298" href="images/page298.png" media-type="image/png"/>
-<item id="pic-page299" href="images/page299.png" media-type="image/png"/>
-<item id="pic-page300" href="images/page300.png" media-type="image/png"/>
-<item id="pic-page301" href="images/page301.png" media-type="image/png"/>
-<item id="pic-page302" href="images/page302.png" media-type="image/png"/>
-<item id="pic-page303" href="images/page303.png" media-type="image/png"/>
-<item id="pic-page304" href="images/page304.png" media-type="image/png"/>
-<item id="pic-page305" href="images/page305.png" media-type="image/png"/>
-<item id="pic-page306" href="images/page306.png" media-type="image/png"/>
-<item id="pic-page307" href="images/page307.png" media-type="image/png"/>
-<item id="pic-page308" href="images/page308.png" media-type="image/png"/>
-<item id="pic-page309" href="images/page309.png" media-type="image/png"/>
-<item id="pic-page310" href="images/page310.png" media-type="image/png"/>
-<item id="pic-page311" href="images/page311.png" media-type="image/png"/>
-<item id="pic-page312" href="images/page312.png" media-type="image/png"/>
-<item id="pic-page313" href="images/page313.png" media-type="image/png"/>
-<item id="pic-page314" href="images/page314.png" media-type="image/png"/>
-<item id="pic-page315" href="images/page315.png" media-type="image/png"/>
-<item id="pic-page316" href="images/page316.png" media-type="image/png"/>
-<item id="pic-page317" href="images/page317.png" media-type="image/png"/>
-<item id="pic-page318" href="images/page318.png" media-type="image/png"/>
-<item id="pic-page319" href="images/page319.png" media-type="image/png"/>
-<item id="pic-page320" href="images/page320.png" media-type="image/png"/>
-<item id="pic-page321" href="images/page321.png" media-type="image/png"/>
-<item id="pic-page322" href="images/page322.png" media-type="image/png"/>
-<item id="pic-page323" href="images/page323.png" media-type="image/png"/>
-<item id="pic-page324" href="images/page324.png" media-type="image/png"/>
-<item id="pic-page325" href="images/page325.png" media-type="image/png"/>
-<item id="pic-page326" href="images/page326.png" media-type="image/png"/>
-<item id="pic-page327" href="images/page327.png" media-type="image/png"/>
-<item id="pic-page328" href="images/page328.png" media-type="image/png"/>
-<item id="pic-page329" href="images/page329.png" media-type="image/png"/>
-<item id="pic-page330" href="images/page330.png" media-type="image/png"/>
-<item id="pic-page331" href="images/page331.png" media-type="image/png"/>
-<item id="pic-page332" href="images/page332.png" media-type="image/png"/>
-<item id="pic-page333" href="images/page333.png" media-type="image/png"/>
-<item id="pic-page334" href="images/page334.png" media-type="image/png"/>
-<item id="pic-page335" href="images/page335.png" media-type="image/png"/>
-<item id="pic-page336" href="images/page336.png" media-type="image/png"/>
-<item id="pic-page337" href="images/page337.png" media-type="image/png"/>
-<item id="pic-page338" href="images/page338.png" media-type="image/png"/>
-<item id="pic-page339" href="images/page339.png" media-type="image/png"/>
-<item id="pic-page340" href="images/page340.png" media-type="image/png"/>
-<item id="pic-page341" href="images/page341.png" media-type="image/png"/>
-<item id="pic-page342" href="images/page342.png" media-type="image/png"/>
-<item id="pic-page343" href="images/page343.png" media-type="image/png"/>
-<item id="pic-page344" href="images/page344.png" media-type="image/png"/>
-<item id="pic-page345" href="images/page345.png" media-type="image/png"/>
-<item id="pic-page346" href="images/page346.png" media-type="image/png"/>
-<item id="pic-page347" href="images/page347.png" media-type="image/png"/>
-<item id="pic-page348" href="images/page348.png" media-type="image/png"/>
-<item id="pic-page349" href="images/page349.png" media-type="image/png"/>
-<item id="pic-page350" href="images/page350.png" media-type="image/png"/>
-<item id="pic-page351" href="images/page351.png" media-type="image/png"/>
-<item id="pic-page352" href="images/page352.png" media-type="image/png"/>
-<item id="pic-page353" href="images/page353.png" media-type="image/png"/>
-<item id="pic-page354" href="images/page354.png" media-type="image/png"/>
-<item id="pic-page355" href="images/page355.png" media-type="image/png"/>
-<item id="pic-page356" href="images/page356.png" media-type="image/png"/>
-<item id="pic-page357" href="images/page357.png" media-type="image/png"/>
-<item id="pic-page358" href="images/page358.png" media-type="image/png"/>
-<item id="pic-page359" href="images/page359.png" media-type="image/png"/>
-<item id="pic-page360" href="images/page360.png" media-type="image/png"/>
-<item id="pic-page361" href="images/page361.png" media-type="image/png"/>
-<item id="pic-page362" href="images/page362.png" media-type="image/png"/>
-<item id="pic-page363" href="images/page363.png" media-type="image/png"/>
-<item id="pic-page364" href="images/page364.png" media-type="image/png"/>
-<item id="pic-page365" href="images/page365.png" media-type="image/png"/>
-<item id="pic-page366" href="images/page366.png" media-type="image/png"/>
-<item id="pic-page367" href="images/page367.png" media-type="image/png"/>
-<item id="pic-page368" href="images/page368.png" media-type="image/png"/>
-<item id="pic-page369" href="images/page369.png" media-type="image/png"/>
-<item id="pic-page370" href="images/page370.png" media-type="image/png"/>
-<item id="pic-page371" href="images/page371.png" media-type="image/png"/>
-<item id="pic-page372" href="images/page372.png" media-type="image/png"/>
-<item id="pic-page373" href="images/page373.png" media-type="image/png"/>
-<item id="pic-page374" href="images/page374.png" media-type="image/png"/>
-<item id="pic-page375" href="images/page375.png" media-type="image/png"/>
-<item id="pic-page376" href="images/page376.png" media-type="image/png"/>
-<item id="pic-page377" href="images/page377.png" media-type="image/png"/>
-<item id="pic-page378" href="images/page378.png" media-type="image/png"/>
-<item id="pic-page379" href="images/page379.png" media-type="image/png"/>
-<item id="pic-page380" href="images/page380.png" media-type="image/png"/>
-<item id="pic-page381" href="images/page381.png" media-type="image/png"/>
-</manifest><spine toc="toc"><itemref idref="couverture"/>
-<itemref idref="titre"/>
-<itemref idref="sommaire"/>
-<itemref idref="chapitre6"/>
-<itemref idref="chapitre7"/>
-<itemref idref="chapitre8"/>
-<itemref idref="chapitre9"/>
-<itemref idref="appendice"/>
-<itemref idref="table"/>
-<itemref idref="errata"/>
-<itemref idref="notes"/>
-<itemref idref="table-originale" linear="no"/>
-<itemref idref="errata-originaux" linear="no"/>
-<itemref idref="s001" linear="no"/>
-<itemref idref="s002" linear="no"/>
-<itemref idref="s003" linear="no"/>
-<itemref idref="s004" linear="no"/>
-<itemref idref="s005" linear="no"/>
-<itemref idref="s006" linear="no"/>
-<itemref idref="s007" linear="no"/>
-<itemref idref="s008" linear="no"/>
-<itemref idref="s009" linear="no"/>
-<itemref idref="s010" linear="no"/>
-<itemref idref="s011" linear="no"/>
-<itemref idref="s012" linear="no"/>
-<itemref idref="s013" linear="no"/>
-<itemref idref="s014" linear="no"/>
-<itemref idref="s015" linear="no"/>
-<itemref idref="s016" linear="no"/>
-<itemref idref="s017" linear="no"/>
-<itemref idref="s018" linear="no"/>
-<itemref idref="s019" linear="no"/>
-<itemref idref="s020" linear="no"/>
-<itemref idref="s021" linear="no"/>
-<itemref idref="s022" linear="no"/>
-<itemref idref="s023" linear="no"/>
-<itemref idref="s024" linear="no"/>
-<itemref idref="s025" linear="no"/>
-<itemref idref="s026" linear="no"/>
-<itemref idref="s027" linear="no"/>
-<itemref idref="s028" linear="no"/>
-<itemref idref="s029" linear="no"/>
-<itemref idref="s030" linear="no"/>
-<itemref idref="s031" linear="no"/>
-<itemref idref="s032" linear="no"/>
-<itemref idref="s033" linear="no"/>
-<itemref idref="s034" linear="no"/>
-<itemref idref="s035" linear="no"/>
-<itemref idref="s036" linear="no"/>
-<itemref idref="s037" linear="no"/>
-<itemref idref="s038" linear="no"/>
-<itemref idref="s039" linear="no"/>
-<itemref idref="s040" linear="no"/>
-<itemref idref="s041" linear="no"/>
-<itemref idref="s042" linear="no"/>
-<itemref idref="s043" linear="no"/>
-<itemref idref="s044" linear="no"/>
-<itemref idref="s045" linear="no"/>
-<itemref idref="s046" linear="no"/>
-<itemref idref="s047" linear="no"/>
-<itemref idref="s048" linear="no"/>
-<itemref idref="s049" linear="no"/>
-<itemref idref="s050" linear="no"/>
-<itemref idref="s051" linear="no"/>
-<itemref idref="s052" linear="no"/>
-<itemref idref="s053" linear="no"/>
-<itemref idref="s054" linear="no"/>
-<itemref idref="s055" linear="no"/>
-<itemref idref="s056" linear="no"/>
-<itemref idref="s057" linear="no"/>
-<itemref idref="s058" linear="no"/>
-<itemref idref="s059" linear="no"/>
-<itemref idref="s060" linear="no"/>
-<itemref idref="s061" linear="no"/>
-<itemref idref="s062" linear="no"/>
-<itemref idref="s063" linear="no"/>
-<itemref idref="s064" linear="no"/>
-<itemref idref="s065" linear="no"/>
-<itemref idref="s066" linear="no"/>
-<itemref idref="s067" linear="no"/>
-<itemref idref="s068" linear="no"/>
-<itemref idref="s069" linear="no"/>
-<itemref idref="s070" linear="no"/>
-<itemref idref="s071" linear="no"/>
-<itemref idref="s072" linear="no"/>
-<itemref idref="s073" linear="no"/>
-<itemref idref="s074" linear="no"/>
-<itemref idref="s075" linear="no"/>
-<itemref idref="s076" linear="no"/>
-<itemref idref="s077" linear="no"/>
-<itemref idref="s078" linear="no"/>
-<itemref idref="s079" linear="no"/>
-<itemref idref="s080" linear="no"/>
-<itemref idref="s081" linear="no"/>
-<itemref idref="s082" linear="no"/>
-<itemref idref="s083" linear="no"/>
-<itemref idref="s084" linear="no"/>
-<itemref idref="s085" linear="no"/>
-<itemref idref="s086" linear="no"/>
-<itemref idref="s087" linear="no"/>
-<itemref idref="s088" linear="no"/>
-<itemref idref="s089" linear="no"/>
-<itemref idref="s090" linear="no"/>
-<itemref idref="s091" linear="no"/>
-<itemref idref="s092" linear="no"/>
-<itemref idref="s093" linear="no"/>
-<itemref idref="s094" linear="no"/>
-<itemref idref="s095" linear="no"/>
-<itemref idref="s096" linear="no"/>
-<itemref idref="s097" linear="no"/>
-<itemref idref="s098" linear="no"/>
-<itemref idref="s099" linear="no"/>
-<itemref idref="s100" linear="no"/>
-<itemref idref="s101" linear="no"/>
-<itemref idref="s102" linear="no"/>
-<itemref idref="s103" linear="no"/>
-<itemref idref="s104" linear="no"/>
-<itemref idref="s105" linear="no"/>
-<itemref idref="s106" linear="no"/>
-<itemref idref="s107" linear="no"/>
-<itemref idref="s108" linear="no"/>
-<itemref idref="s109" linear="no"/>
-<itemref idref="s110" linear="no"/>
-<itemref idref="s111" linear="no"/>
-<itemref idref="s112" linear="no"/>
-<itemref idref="s113" linear="no"/>
-<itemref idref="s114" linear="no"/>
-<itemref idref="s115" linear="no"/>
-<itemref idref="s116" linear="no"/>
-<itemref idref="s117" linear="no"/>
-<itemref idref="s118" linear="no"/>
-<itemref idref="s119" linear="no"/>
-<itemref idref="s120" linear="no"/>
-<itemref idref="s121" linear="no"/>
-<itemref idref="s122" linear="no"/>
-<itemref idref="s123" linear="no"/>
-<itemref idref="s124" linear="no"/>
-<itemref idref="s125" linear="no"/>
-<itemref idref="s126" linear="no"/>
-<itemref idref="s127" linear="no"/>
-<itemref idref="s128" linear="no"/>
-<itemref idref="s129" linear="no"/>
-<itemref idref="s130" linear="no"/>
-<itemref idref="s131" linear="no"/>
-<itemref idref="s132" linear="no"/>
-<itemref idref="s133" linear="no"/>
-<itemref idref="s134" linear="no"/>
-<itemref idref="s135" linear="no"/>
-<itemref idref="s136" linear="no"/>
-<itemref idref="s137" linear="no"/>
-<itemref idref="s138" linear="no"/>
-<itemref idref="s139" linear="no"/>
-<itemref idref="s140" linear="no"/>
-<itemref idref="s141" linear="no"/>
-<itemref idref="s142" linear="no"/>
-<itemref idref="s143" linear="no"/>
-<itemref idref="s144" linear="no"/>
-<itemref idref="s145" linear="no"/>
-<itemref idref="s146" linear="no"/>
-<itemref idref="s147" linear="no"/>
-<itemref idref="s148" linear="no"/>
-<itemref idref="s149" linear="no"/>
-<itemref idref="s150" linear="no"/>
-<itemref idref="s151" linear="no"/>
-<itemref idref="s152" linear="no"/>
-<itemref idref="s153" linear="no"/>
-<itemref idref="s154" linear="no"/>
-<itemref idref="s155" linear="no"/>
-<itemref idref="s156" linear="no"/>
-<itemref idref="s157" linear="no"/>
-<itemref idref="s158" linear="no"/>
-<itemref idref="s159" linear="no"/>
-<itemref idref="s160" linear="no"/>
-<itemref idref="s161" linear="no"/>
-<itemref idref="s162" linear="no"/>
-<itemref idref="s163" linear="no"/>
-<itemref idref="s164" linear="no"/>
-<itemref idref="s165" linear="no"/>
-<itemref idref="s166" linear="no"/>
-<itemref idref="s167" linear="no"/>
-<itemref idref="s168" linear="no"/>
-<itemref idref="s169" linear="no"/>
-<itemref idref="s170" linear="no"/>
-<itemref idref="s171" linear="no"/>
-<itemref idref="s172" linear="no"/>
-<itemref idref="s173" linear="no"/>
-<itemref idref="s174" linear="no"/>
-<itemref idref="s175" linear="no"/>
-<itemref idref="s176" linear="no"/>
-<itemref idref="s177" linear="no"/>
-<itemref idref="s178" linear="no"/>
-<itemref idref="s179" linear="no"/>
-<itemref idref="s180" linear="no"/>
-<itemref idref="s181" linear="no"/>
-<itemref idref="s182" linear="no"/>
-<itemref idref="s183" linear="no"/>
-<itemref idref="s184" linear="no"/>
-<itemref idref="s185" linear="no"/>
-<itemref idref="s186" linear="no"/>
-<itemref idref="s187" linear="no"/>
-<itemref idref="s188" linear="no"/>
-<itemref idref="s189" linear="no"/>
-<itemref idref="s190" linear="no"/>
-<itemref idref="s191" linear="no"/>
-<itemref idref="s192" linear="no"/>
-<itemref idref="s193" linear="no"/>
-<itemref idref="s194" linear="no"/>
-<itemref idref="s195" linear="no"/>
-<itemref idref="s196" linear="no"/>
-<itemref idref="s197" linear="no"/>
-<itemref idref="s198" linear="no"/>
-<itemref idref="s199" linear="no"/>
-<itemref idref="s200" linear="no"/>
-<itemref idref="s201" linear="no"/>
-<itemref idref="s202" linear="no"/>
-<itemref idref="s203" linear="no"/>
-<itemref idref="s204" linear="no"/>
-<itemref idref="s205" linear="no"/>
-<itemref idref="s206" linear="no"/>
-<itemref idref="s207" linear="no"/>
-<itemref idref="s208" linear="no"/>
-<itemref idref="s209" linear="no"/>
-<itemref idref="s210" linear="no"/>
-<itemref idref="s211" linear="no"/>
-<itemref idref="s212" linear="no"/>
-<itemref idref="s213" linear="no"/>
-<itemref idref="s214" linear="no"/>
-<itemref idref="s215" linear="no"/>
-<itemref idref="s216" linear="no"/>
-<itemref idref="s217" linear="no"/>
-<itemref idref="s218" linear="no"/>
-<itemref idref="s219" linear="no"/>
-<itemref idref="s220" linear="no"/>
-<itemref idref="s221" linear="no"/>
-<itemref idref="s222" linear="no"/>
-<itemref idref="s223" linear="no"/>
-<itemref idref="s224" linear="no"/>
-<itemref idref="s225" linear="no"/>
-<itemref idref="s226" linear="no"/>
-<itemref idref="s227" linear="no"/>
-<itemref idref="s228" linear="no"/>
-<itemref idref="s229" linear="no"/>
-<itemref idref="s230" linear="no"/>
-<itemref idref="s231" linear="no"/>
-<itemref idref="s232" linear="no"/>
-<itemref idref="s233" linear="no"/>
-<itemref idref="s234" linear="no"/>
-<itemref idref="s235" linear="no"/>
-<itemref idref="s236" linear="no"/>
-<itemref idref="s237" linear="no"/>
-<itemref idref="s238" linear="no"/>
-<itemref idref="s239" linear="no"/>
-<itemref idref="s240" linear="no"/>
-<itemref idref="s241" linear="no"/>
-<itemref idref="s242" linear="no"/>
-<itemref idref="s243" linear="no"/>
-<itemref idref="s244" linear="no"/>
-<itemref idref="s245" linear="no"/>
-<itemref idref="s246" linear="no"/>
-<itemref idref="s247" linear="no"/>
-<itemref idref="s248" linear="no"/>
-<itemref idref="s249" linear="no"/>
-<itemref idref="s250" linear="no"/>
-<itemref idref="s251" linear="no"/>
-<itemref idref="s252" linear="no"/>
-<itemref idref="s253" linear="no"/>
-<itemref idref="s254" linear="no"/>
-<itemref idref="s255" linear="no"/>
-<itemref idref="s256" linear="no"/>
-<itemref idref="s257" linear="no"/>
-<itemref idref="s258" linear="no"/>
-<itemref idref="s259" linear="no"/>
-<itemref idref="s260" linear="no"/>
-<itemref idref="s261" linear="no"/>
-<itemref idref="s262" linear="no"/>
-<itemref idref="s263" linear="no"/>
-<itemref idref="s264" linear="no"/>
-<itemref idref="s265" linear="no"/>
-<itemref idref="s266" linear="no"/>
-<itemref idref="s267" linear="no"/>
-<itemref idref="s268" linear="no"/>
-<itemref idref="s269" linear="no"/>
-<itemref idref="s270" linear="no"/>
-<itemref idref="s271" linear="no"/>
-<itemref idref="s272" linear="no"/>
-<itemref idref="s273" linear="no"/>
-<itemref idref="s274" linear="no"/>
-<itemref idref="s275" linear="no"/>
-<itemref idref="s276" linear="no"/>
-<itemref idref="s277" linear="no"/>
-<itemref idref="s278" linear="no"/>
-<itemref idref="s279" linear="no"/>
-<itemref idref="s280" linear="no"/>
-<itemref idref="s281" linear="no"/>
-<itemref idref="s282" linear="no"/>
-<itemref idref="s283" linear="no"/>
-<itemref idref="s284" linear="no"/>
-<itemref idref="s285" linear="no"/>
-<itemref idref="s286" linear="no"/>
-<itemref idref="s287" linear="no"/>
-<itemref idref="s288" linear="no"/>
-<itemref idref="s289" linear="no"/>
-<itemref idref="s290" linear="no"/>
-<itemref idref="s291" linear="no"/>
-<itemref idref="s292" linear="no"/>
-<itemref idref="s293" linear="no"/>
-<itemref idref="s294" linear="no"/>
-<itemref idref="s295" linear="no"/>
-<itemref idref="s296" linear="no"/>
-<itemref idref="s297" linear="no"/>
-<itemref idref="s298" linear="no"/>
-<itemref idref="s299" linear="no"/>
-<itemref idref="s300" linear="no"/>
-<itemref idref="s301" linear="no"/>
-<itemref idref="s302" linear="no"/>
-<itemref idref="s303" linear="no"/>
-<itemref idref="s304" linear="no"/>
-<itemref idref="s305" linear="no"/>
-<itemref idref="s306" linear="no"/>
-<itemref idref="s307" linear="no"/>
-<itemref idref="s308" linear="no"/>
-<itemref idref="s309" linear="no"/>
-<itemref idref="s310" linear="no"/>
-<itemref idref="s311" linear="no"/>
-<itemref idref="s312" linear="no"/>
-<itemref idref="s313" linear="no"/>
-<itemref idref="s314" linear="no"/>
-<itemref idref="s315" linear="no"/>
-<itemref idref="s316" linear="no"/>
-<itemref idref="s317" linear="no"/>
-<itemref idref="s318" linear="no"/>
-<itemref idref="s319" linear="no"/>
-<itemref idref="s320" linear="no"/>
-<itemref idref="s321" linear="no"/>
-<itemref idref="s322" linear="no"/>
-<itemref idref="s323" linear="no"/>
-<itemref idref="s324" linear="no"/>
-<itemref idref="s325" linear="no"/>
-<itemref idref="s326" linear="no"/>
-<itemref idref="s327" linear="no"/>
-<itemref idref="s328" linear="no"/>
-<itemref idref="s329" linear="no"/>
-<itemref idref="s330" linear="no"/>
-<itemref idref="s331" linear="no"/>
-<itemref idref="s332" linear="no"/>
-<itemref idref="s333" linear="no"/>
-<itemref idref="s334" linear="no"/>
-<itemref idref="s335" linear="no"/>
-<itemref idref="s336" linear="no"/>
-<itemref idref="s337" linear="no"/>
-<itemref idref="s338" linear="no"/>
-<itemref idref="s339" linear="no"/>
-<itemref idref="s340" linear="no"/>
-<itemref idref="s341" linear="no"/>
-<itemref idref="s342" linear="no"/>
-<itemref idref="s343" linear="no"/>
-<itemref idref="s344" linear="no"/>
-<itemref idref="s345" linear="no"/>
-<itemref idref="s346" linear="no"/>
-<itemref idref="s347" linear="no"/>
-<itemref idref="s348" linear="no"/>
-<itemref idref="s349" linear="no"/>
-<itemref idref="s350" linear="no"/>
-<itemref idref="s351" linear="no"/>
-<itemref idref="s352" linear="no"/>
-<itemref idref="s353" linear="no"/>
-<itemref idref="s354" linear="no"/>
-<itemref idref="s355" linear="no"/>
-<itemref idref="s356" linear="no"/>
-<itemref idref="s357" linear="no"/>
-<itemref idref="s358" linear="no"/>
-<itemref idref="s359" linear="no"/>
-<itemref idref="s360" linear="no"/>
-<itemref idref="s361" linear="no"/>
-<itemref idref="s362" linear="no"/>
-<itemref idref="s363" linear="no"/>
-<itemref idref="s364" linear="no"/>
-<itemref idref="s365" linear="no"/>
-<itemref idref="s366" linear="no"/>
-<itemref idref="s367" linear="no"/>
-<itemref idref="s368" linear="no"/>
-<itemref idref="s369" linear="no"/>
-<itemref idref="s370" linear="no"/>
-<itemref idref="s371" linear="no"/>
-<itemref idref="s372" linear="no"/>
-<itemref idref="s373" linear="no"/>
-<itemref idref="s374" linear="no"/>
-<itemref idref="s375" linear="no"/>
-<itemref idref="s376" linear="no"/>
-<itemref idref="s377" linear="no"/>
-<itemref idref="s378" linear="no"/>
-<itemref idref="s379" linear="no"/>
-<itemref idref="s380" linear="no"/>
-<itemref idref="s381" linear="no"/>
-</spine></package>
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" xmlns:dc="http://purl.org/dc/elements/1.1/" unique-identifier="bookid"
+    version="3.0" xml:lang="fr">
+    <metadata>
+        <dc:identifier id="bookid">urn:uuid:549e2689-0c12-4eb5-a4e1-6b7ca3a3ad09</dc:identifier>
+        <dc:title id="title">Voyage aux régions équinoxiales du Nouveau Continent — Tome troisième</dc:title>
+        <dc:language>fr</dc:language>
+        <dc:creator id="author">Alexandre de Humboldt</dc:creator>
+        <meta refines="#author" property="file-as">Humboldt, Alexandre de</meta>
+        <meta refines="#author" property="role" scheme="marc:relators">aut</meta>
+        <dc:contributor id="contrib">Aimé Bonpland</dc:contributor>
+        <meta refines="#contrib" property="file-as">Bonpland, Aimé</meta>
+        <dc:date>1817</dc:date>
+        <dc:publisher>Librairie grecque-latine-allemande</dc:publisher>
+        <dc:source>Paris, 1817. Tome troisième. Exemplaire numérisé par la Bibliothèque nationale de France.</dc:source>
+        <dc:description>Voyage fait en 1799, 1800, 1801, 1802, 1803 et 1804 par Al. de Humboldt et A. Bonpland, rédigé
+            par Alexandre de Humboldt. Livre troisième. Voyage dans la Nouvelle-Andalousie, de Cumana à Caripe et à
+            Cariaco. La caverne du Guacharo et les missions des Indiens Chaymas.</dc:description>
+        <dc:subject>Voyages</dc:subject>
+        <dc:subject>Venezuela</dc:subject>
+        <meta property="dcterms:modified">2026-12-17T11:04:31Z</meta>
+        <meta name="cover" content="cover-image" />
+    </metadata>
+    <manifest>
+        <item id="couverture" href="couverture.xhtml" media-type="application/xhtml+xml" />
+        <item id="titre" href="titre.xhtml" media-type="application/xhtml+xml" />
+        <item id="sommaire" href="sommaire.xhtml" media-type="application/xhtml+xml" properties="nav" />
+        <item id="chapitre6" href="chapitre6.xhtml" media-type="application/xhtml+xml" />
+        <item id="chapitre7" href="chapitre7.xhtml" media-type="application/xhtml+xml" />
+        <item id="chapitre8" href="chapitre8.xhtml" media-type="application/xhtml+xml" />
+        <item id="chapitre9" href="chapitre9.xhtml" media-type="application/xhtml+xml" />
+        <item id="appendice" href="appendice.xhtml" media-type="application/xhtml+xml" />
+        <item id="table" href="table.xhtml" media-type="application/xhtml+xml" />
+        <item id="errata" href="errata.xhtml" media-type="application/xhtml+xml" />
+        <item id="notes" href="notes.xhtml" media-type="application/xhtml+xml" />
+        <item id="table-originale" href="table-originale.xhtml" media-type="application/xhtml+xml" />
+        <item id="errata-originaux" href="errata-originaux.xhtml" media-type="application/xhtml+xml" />
+        <item id="s001" href="scans/s001.xhtml" media-type="application/xhtml+xml" />
+        <item id="s002" href="scans/s002.xhtml" media-type="application/xhtml+xml" />
+        <item id="s003" href="scans/s003.xhtml" media-type="application/xhtml+xml" />
+        <item id="s004" href="scans/s004.xhtml" media-type="application/xhtml+xml" />
+        <item id="s005" href="scans/s005.xhtml" media-type="application/xhtml+xml" />
+        <item id="s006" href="scans/s006.xhtml" media-type="application/xhtml+xml" />
+        <item id="s007" href="scans/s007.xhtml" media-type="application/xhtml+xml" />
+        <item id="s008" href="scans/s008.xhtml" media-type="application/xhtml+xml" />
+        <item id="s009" href="scans/s009.xhtml" media-type="application/xhtml+xml" />
+        <item id="s010" href="scans/s010.xhtml" media-type="application/xhtml+xml" />
+        <item id="s011" href="scans/s011.xhtml" media-type="application/xhtml+xml" />
+        <item id="s012" href="scans/s012.xhtml" media-type="application/xhtml+xml" />
+        <item id="s013" href="scans/s013.xhtml" media-type="application/xhtml+xml" />
+        <item id="s014" href="scans/s014.xhtml" media-type="application/xhtml+xml" />
+        <item id="s015" href="scans/s015.xhtml" media-type="application/xhtml+xml" />
+        <item id="s016" href="scans/s016.xhtml" media-type="application/xhtml+xml" />
+        <item id="s017" href="scans/s017.xhtml" media-type="application/xhtml+xml" />
+        <item id="s018" href="scans/s018.xhtml" media-type="application/xhtml+xml" />
+        <item id="s019" href="scans/s019.xhtml" media-type="application/xhtml+xml" />
+        <item id="s020" href="scans/s020.xhtml" media-type="application/xhtml+xml" />
+        <item id="s021" href="scans/s021.xhtml" media-type="application/xhtml+xml" />
+        <item id="s022" href="scans/s022.xhtml" media-type="application/xhtml+xml" />
+        <item id="s023" href="scans/s023.xhtml" media-type="application/xhtml+xml" />
+        <item id="s024" href="scans/s024.xhtml" media-type="application/xhtml+xml" />
+        <item id="s025" href="scans/s025.xhtml" media-type="application/xhtml+xml" />
+        <item id="s026" href="scans/s026.xhtml" media-type="application/xhtml+xml" />
+        <item id="s027" href="scans/s027.xhtml" media-type="application/xhtml+xml" />
+        <item id="s028" href="scans/s028.xhtml" media-type="application/xhtml+xml" />
+        <item id="s029" href="scans/s029.xhtml" media-type="application/xhtml+xml" />
+        <item id="s030" href="scans/s030.xhtml" media-type="application/xhtml+xml" />
+        <item id="s031" href="scans/s031.xhtml" media-type="application/xhtml+xml" />
+        <item id="s032" href="scans/s032.xhtml" media-type="application/xhtml+xml" />
+        <item id="s033" href="scans/s033.xhtml" media-type="application/xhtml+xml" />
+        <item id="s034" href="scans/s034.xhtml" media-type="application/xhtml+xml" />
+        <item id="s035" href="scans/s035.xhtml" media-type="application/xhtml+xml" />
+        <item id="s036" href="scans/s036.xhtml" media-type="application/xhtml+xml" />
+        <item id="s037" href="scans/s037.xhtml" media-type="application/xhtml+xml" />
+        <item id="s038" href="scans/s038.xhtml" media-type="application/xhtml+xml" />
+        <item id="s039" href="scans/s039.xhtml" media-type="application/xhtml+xml" />
+        <item id="s040" href="scans/s040.xhtml" media-type="application/xhtml+xml" />
+        <item id="s041" href="scans/s041.xhtml" media-type="application/xhtml+xml" />
+        <item id="s042" href="scans/s042.xhtml" media-type="application/xhtml+xml" />
+        <item id="s043" href="scans/s043.xhtml" media-type="application/xhtml+xml" />
+        <item id="s044" href="scans/s044.xhtml" media-type="application/xhtml+xml" />
+        <item id="s045" href="scans/s045.xhtml" media-type="application/xhtml+xml" />
+        <item id="s046" href="scans/s046.xhtml" media-type="application/xhtml+xml" />
+        <item id="s047" href="scans/s047.xhtml" media-type="application/xhtml+xml" />
+        <item id="s048" href="scans/s048.xhtml" media-type="application/xhtml+xml" />
+        <item id="s049" href="scans/s049.xhtml" media-type="application/xhtml+xml" />
+        <item id="s050" href="scans/s050.xhtml" media-type="application/xhtml+xml" />
+        <item id="s051" href="scans/s051.xhtml" media-type="application/xhtml+xml" />
+        <item id="s052" href="scans/s052.xhtml" media-type="application/xhtml+xml" />
+        <item id="s053" href="scans/s053.xhtml" media-type="application/xhtml+xml" />
+        <item id="s054" href="scans/s054.xhtml" media-type="application/xhtml+xml" />
+        <item id="s055" href="scans/s055.xhtml" media-type="application/xhtml+xml" />
+        <item id="s056" href="scans/s056.xhtml" media-type="application/xhtml+xml" />
+        <item id="s057" href="scans/s057.xhtml" media-type="application/xhtml+xml" />
+        <item id="s058" href="scans/s058.xhtml" media-type="application/xhtml+xml" />
+        <item id="s059" href="scans/s059.xhtml" media-type="application/xhtml+xml" />
+        <item id="s060" href="scans/s060.xhtml" media-type="application/xhtml+xml" />
+        <item id="s061" href="scans/s061.xhtml" media-type="application/xhtml+xml" />
+        <item id="s062" href="scans/s062.xhtml" media-type="application/xhtml+xml" />
+        <item id="s063" href="scans/s063.xhtml" media-type="application/xhtml+xml" />
+        <item id="s064" href="scans/s064.xhtml" media-type="application/xhtml+xml" />
+        <item id="s065" href="scans/s065.xhtml" media-type="application/xhtml+xml" />
+        <item id="s066" href="scans/s066.xhtml" media-type="application/xhtml+xml" />
+        <item id="s067" href="scans/s067.xhtml" media-type="application/xhtml+xml" />
+        <item id="s068" href="scans/s068.xhtml" media-type="application/xhtml+xml" />
+        <item id="s069" href="scans/s069.xhtml" media-type="application/xhtml+xml" />
+        <item id="s070" href="scans/s070.xhtml" media-type="application/xhtml+xml" />
+        <item id="s071" href="scans/s071.xhtml" media-type="application/xhtml+xml" />
+        <item id="s072" href="scans/s072.xhtml" media-type="application/xhtml+xml" />
+        <item id="s073" href="scans/s073.xhtml" media-type="application/xhtml+xml" />
+        <item id="s074" href="scans/s074.xhtml" media-type="application/xhtml+xml" />
+        <item id="s075" href="scans/s075.xhtml" media-type="application/xhtml+xml" />
+        <item id="s076" href="scans/s076.xhtml" media-type="application/xhtml+xml" />
+        <item id="s077" href="scans/s077.xhtml" media-type="application/xhtml+xml" />
+        <item id="s078" href="scans/s078.xhtml" media-type="application/xhtml+xml" />
+        <item id="s079" href="scans/s079.xhtml" media-type="application/xhtml+xml" />
+        <item id="s080" href="scans/s080.xhtml" media-type="application/xhtml+xml" />
+        <item id="s081" href="scans/s081.xhtml" media-type="application/xhtml+xml" />
+        <item id="s082" href="scans/s082.xhtml" media-type="application/xhtml+xml" />
+        <item id="s083" href="scans/s083.xhtml" media-type="application/xhtml+xml" />
+        <item id="s084" href="scans/s084.xhtml" media-type="application/xhtml+xml" />
+        <item id="s085" href="scans/s085.xhtml" media-type="application/xhtml+xml" />
+        <item id="s086" href="scans/s086.xhtml" media-type="application/xhtml+xml" />
+        <item id="s087" href="scans/s087.xhtml" media-type="application/xhtml+xml" />
+        <item id="s088" href="scans/s088.xhtml" media-type="application/xhtml+xml" />
+        <item id="s089" href="scans/s089.xhtml" media-type="application/xhtml+xml" />
+        <item id="s090" href="scans/s090.xhtml" media-type="application/xhtml+xml" />
+        <item id="s091" href="scans/s091.xhtml" media-type="application/xhtml+xml" />
+        <item id="s092" href="scans/s092.xhtml" media-type="application/xhtml+xml" />
+        <item id="s093" href="scans/s093.xhtml" media-type="application/xhtml+xml" />
+        <item id="s094" href="scans/s094.xhtml" media-type="application/xhtml+xml" />
+        <item id="s095" href="scans/s095.xhtml" media-type="application/xhtml+xml" />
+        <item id="s096" href="scans/s096.xhtml" media-type="application/xhtml+xml" />
+        <item id="s097" href="scans/s097.xhtml" media-type="application/xhtml+xml" />
+        <item id="s098" href="scans/s098.xhtml" media-type="application/xhtml+xml" />
+        <item id="s099" href="scans/s099.xhtml" media-type="application/xhtml+xml" />
+        <item id="s100" href="scans/s100.xhtml" media-type="application/xhtml+xml" />
+        <item id="s101" href="scans/s101.xhtml" media-type="application/xhtml+xml" />
+        <item id="s102" href="scans/s102.xhtml" media-type="application/xhtml+xml" />
+        <item id="s103" href="scans/s103.xhtml" media-type="application/xhtml+xml" />
+        <item id="s104" href="scans/s104.xhtml" media-type="application/xhtml+xml" />
+        <item id="s105" href="scans/s105.xhtml" media-type="application/xhtml+xml" />
+        <item id="s106" href="scans/s106.xhtml" media-type="application/xhtml+xml" />
+        <item id="s107" href="scans/s107.xhtml" media-type="application/xhtml+xml" />
+        <item id="s108" href="scans/s108.xhtml" media-type="application/xhtml+xml" />
+        <item id="s109" href="scans/s109.xhtml" media-type="application/xhtml+xml" />
+        <item id="s110" href="scans/s110.xhtml" media-type="application/xhtml+xml" />
+        <item id="s111" href="scans/s111.xhtml" media-type="application/xhtml+xml" />
+        <item id="s112" href="scans/s112.xhtml" media-type="application/xhtml+xml" />
+        <item id="s113" href="scans/s113.xhtml" media-type="application/xhtml+xml" />
+        <item id="s114" href="scans/s114.xhtml" media-type="application/xhtml+xml" />
+        <item id="s115" href="scans/s115.xhtml" media-type="application/xhtml+xml" />
+        <item id="s116" href="scans/s116.xhtml" media-type="application/xhtml+xml" />
+        <item id="s117" href="scans/s117.xhtml" media-type="application/xhtml+xml" />
+        <item id="s118" href="scans/s118.xhtml" media-type="application/xhtml+xml" />
+        <item id="s119" href="scans/s119.xhtml" media-type="application/xhtml+xml" />
+        <item id="s120" href="scans/s120.xhtml" media-type="application/xhtml+xml" />
+        <item id="s121" href="scans/s121.xhtml" media-type="application/xhtml+xml" />
+        <item id="s122" href="scans/s122.xhtml" media-type="application/xhtml+xml" />
+        <item id="s123" href="scans/s123.xhtml" media-type="application/xhtml+xml" />
+        <item id="s124" href="scans/s124.xhtml" media-type="application/xhtml+xml" />
+        <item id="s125" href="scans/s125.xhtml" media-type="application/xhtml+xml" />
+        <item id="s126" href="scans/s126.xhtml" media-type="application/xhtml+xml" />
+        <item id="s127" href="scans/s127.xhtml" media-type="application/xhtml+xml" />
+        <item id="s128" href="scans/s128.xhtml" media-type="application/xhtml+xml" />
+        <item id="s129" href="scans/s129.xhtml" media-type="application/xhtml+xml" />
+        <item id="s130" href="scans/s130.xhtml" media-type="application/xhtml+xml" />
+        <item id="s131" href="scans/s131.xhtml" media-type="application/xhtml+xml" />
+        <item id="s132" href="scans/s132.xhtml" media-type="application/xhtml+xml" />
+        <item id="s133" href="scans/s133.xhtml" media-type="application/xhtml+xml" />
+        <item id="s134" href="scans/s134.xhtml" media-type="application/xhtml+xml" />
+        <item id="s135" href="scans/s135.xhtml" media-type="application/xhtml+xml" />
+        <item id="s136" href="scans/s136.xhtml" media-type="application/xhtml+xml" />
+        <item id="s137" href="scans/s137.xhtml" media-type="application/xhtml+xml" />
+        <item id="s138" href="scans/s138.xhtml" media-type="application/xhtml+xml" />
+        <item id="s139" href="scans/s139.xhtml" media-type="application/xhtml+xml" />
+        <item id="s140" href="scans/s140.xhtml" media-type="application/xhtml+xml" />
+        <item id="s141" href="scans/s141.xhtml" media-type="application/xhtml+xml" />
+        <item id="s142" href="scans/s142.xhtml" media-type="application/xhtml+xml" />
+        <item id="s143" href="scans/s143.xhtml" media-type="application/xhtml+xml" />
+        <item id="s144" href="scans/s144.xhtml" media-type="application/xhtml+xml" />
+        <item id="s145" href="scans/s145.xhtml" media-type="application/xhtml+xml" />
+        <item id="s146" href="scans/s146.xhtml" media-type="application/xhtml+xml" />
+        <item id="s147" href="scans/s147.xhtml" media-type="application/xhtml+xml" />
+        <item id="s148" href="scans/s148.xhtml" media-type="application/xhtml+xml" />
+        <item id="s149" href="scans/s149.xhtml" media-type="application/xhtml+xml" />
+        <item id="s150" href="scans/s150.xhtml" media-type="application/xhtml+xml" />
+        <item id="s151" href="scans/s151.xhtml" media-type="application/xhtml+xml" />
+        <item id="s152" href="scans/s152.xhtml" media-type="application/xhtml+xml" />
+        <item id="s153" href="scans/s153.xhtml" media-type="application/xhtml+xml" />
+        <item id="s154" href="scans/s154.xhtml" media-type="application/xhtml+xml" />
+        <item id="s155" href="scans/s155.xhtml" media-type="application/xhtml+xml" />
+        <item id="s156" href="scans/s156.xhtml" media-type="application/xhtml+xml" />
+        <item id="s157" href="scans/s157.xhtml" media-type="application/xhtml+xml" />
+        <item id="s158" href="scans/s158.xhtml" media-type="application/xhtml+xml" />
+        <item id="s159" href="scans/s159.xhtml" media-type="application/xhtml+xml" />
+        <item id="s160" href="scans/s160.xhtml" media-type="application/xhtml+xml" />
+        <item id="s161" href="scans/s161.xhtml" media-type="application/xhtml+xml" />
+        <item id="s162" href="scans/s162.xhtml" media-type="application/xhtml+xml" />
+        <item id="s163" href="scans/s163.xhtml" media-type="application/xhtml+xml" />
+        <item id="s164" href="scans/s164.xhtml" media-type="application/xhtml+xml" />
+        <item id="s165" href="scans/s165.xhtml" media-type="application/xhtml+xml" />
+        <item id="s166" href="scans/s166.xhtml" media-type="application/xhtml+xml" />
+        <item id="s167" href="scans/s167.xhtml" media-type="application/xhtml+xml" />
+        <item id="s168" href="scans/s168.xhtml" media-type="application/xhtml+xml" />
+        <item id="s169" href="scans/s169.xhtml" media-type="application/xhtml+xml" />
+        <item id="s170" href="scans/s170.xhtml" media-type="application/xhtml+xml" />
+        <item id="s171" href="scans/s171.xhtml" media-type="application/xhtml+xml" />
+        <item id="s172" href="scans/s172.xhtml" media-type="application/xhtml+xml" />
+        <item id="s173" href="scans/s173.xhtml" media-type="application/xhtml+xml" />
+        <item id="s174" href="scans/s174.xhtml" media-type="application/xhtml+xml" />
+        <item id="s175" href="scans/s175.xhtml" media-type="application/xhtml+xml" />
+        <item id="s176" href="scans/s176.xhtml" media-type="application/xhtml+xml" />
+        <item id="s177" href="scans/s177.xhtml" media-type="application/xhtml+xml" />
+        <item id="s178" href="scans/s178.xhtml" media-type="application/xhtml+xml" />
+        <item id="s179" href="scans/s179.xhtml" media-type="application/xhtml+xml" />
+        <item id="s180" href="scans/s180.xhtml" media-type="application/xhtml+xml" />
+        <item id="s181" href="scans/s181.xhtml" media-type="application/xhtml+xml" />
+        <item id="s182" href="scans/s182.xhtml" media-type="application/xhtml+xml" />
+        <item id="s183" href="scans/s183.xhtml" media-type="application/xhtml+xml" />
+        <item id="s184" href="scans/s184.xhtml" media-type="application/xhtml+xml" />
+        <item id="s185" href="scans/s185.xhtml" media-type="application/xhtml+xml" />
+        <item id="s186" href="scans/s186.xhtml" media-type="application/xhtml+xml" />
+        <item id="s187" href="scans/s187.xhtml" media-type="application/xhtml+xml" />
+        <item id="s188" href="scans/s188.xhtml" media-type="application/xhtml+xml" />
+        <item id="s189" href="scans/s189.xhtml" media-type="application/xhtml+xml" />
+        <item id="s190" href="scans/s190.xhtml" media-type="application/xhtml+xml" />
+        <item id="s191" href="scans/s191.xhtml" media-type="application/xhtml+xml" />
+        <item id="s192" href="scans/s192.xhtml" media-type="application/xhtml+xml" />
+        <item id="s193" href="scans/s193.xhtml" media-type="application/xhtml+xml" />
+        <item id="s194" href="scans/s194.xhtml" media-type="application/xhtml+xml" />
+        <item id="s195" href="scans/s195.xhtml" media-type="application/xhtml+xml" />
+        <item id="s196" href="scans/s196.xhtml" media-type="application/xhtml+xml" />
+        <item id="s197" href="scans/s197.xhtml" media-type="application/xhtml+xml" />
+        <item id="s198" href="scans/s198.xhtml" media-type="application/xhtml+xml" />
+        <item id="s199" href="scans/s199.xhtml" media-type="application/xhtml+xml" />
+        <item id="s200" href="scans/s200.xhtml" media-type="application/xhtml+xml" />
+        <item id="s201" href="scans/s201.xhtml" media-type="application/xhtml+xml" />
+        <item id="s202" href="scans/s202.xhtml" media-type="application/xhtml+xml" />
+        <item id="s203" href="scans/s203.xhtml" media-type="application/xhtml+xml" />
+        <item id="s204" href="scans/s204.xhtml" media-type="application/xhtml+xml" />
+        <item id="s205" href="scans/s205.xhtml" media-type="application/xhtml+xml" />
+        <item id="s206" href="scans/s206.xhtml" media-type="application/xhtml+xml" />
+        <item id="s207" href="scans/s207.xhtml" media-type="application/xhtml+xml" />
+        <item id="s208" href="scans/s208.xhtml" media-type="application/xhtml+xml" />
+        <item id="s209" href="scans/s209.xhtml" media-type="application/xhtml+xml" />
+        <item id="s210" href="scans/s210.xhtml" media-type="application/xhtml+xml" />
+        <item id="s211" href="scans/s211.xhtml" media-type="application/xhtml+xml" />
+        <item id="s212" href="scans/s212.xhtml" media-type="application/xhtml+xml" />
+        <item id="s213" href="scans/s213.xhtml" media-type="application/xhtml+xml" />
+        <item id="s214" href="scans/s214.xhtml" media-type="application/xhtml+xml" />
+        <item id="s215" href="scans/s215.xhtml" media-type="application/xhtml+xml" />
+        <item id="s216" href="scans/s216.xhtml" media-type="application/xhtml+xml" />
+        <item id="s217" href="scans/s217.xhtml" media-type="application/xhtml+xml" />
+        <item id="s218" href="scans/s218.xhtml" media-type="application/xhtml+xml" />
+        <item id="s219" href="scans/s219.xhtml" media-type="application/xhtml+xml" />
+        <item id="s220" href="scans/s220.xhtml" media-type="application/xhtml+xml" />
+        <item id="s221" href="scans/s221.xhtml" media-type="application/xhtml+xml" />
+        <item id="s222" href="scans/s222.xhtml" media-type="application/xhtml+xml" />
+        <item id="s223" href="scans/s223.xhtml" media-type="application/xhtml+xml" />
+        <item id="s224" href="scans/s224.xhtml" media-type="application/xhtml+xml" />
+        <item id="s225" href="scans/s225.xhtml" media-type="application/xhtml+xml" />
+        <item id="s226" href="scans/s226.xhtml" media-type="application/xhtml+xml" />
+        <item id="s227" href="scans/s227.xhtml" media-type="application/xhtml+xml" />
+        <item id="s228" href="scans/s228.xhtml" media-type="application/xhtml+xml" />
+        <item id="s229" href="scans/s229.xhtml" media-type="application/xhtml+xml" />
+        <item id="s230" href="scans/s230.xhtml" media-type="application/xhtml+xml" />
+        <item id="s231" href="scans/s231.xhtml" media-type="application/xhtml+xml" />
+        <item id="s232" href="scans/s232.xhtml" media-type="application/xhtml+xml" />
+        <item id="s233" href="scans/s233.xhtml" media-type="application/xhtml+xml" />
+        <item id="s234" href="scans/s234.xhtml" media-type="application/xhtml+xml" />
+        <item id="s235" href="scans/s235.xhtml" media-type="application/xhtml+xml" />
+        <item id="s236" href="scans/s236.xhtml" media-type="application/xhtml+xml" />
+        <item id="s237" href="scans/s237.xhtml" media-type="application/xhtml+xml" />
+        <item id="s238" href="scans/s238.xhtml" media-type="application/xhtml+xml" />
+        <item id="s239" href="scans/s239.xhtml" media-type="application/xhtml+xml" />
+        <item id="s240" href="scans/s240.xhtml" media-type="application/xhtml+xml" />
+        <item id="s241" href="scans/s241.xhtml" media-type="application/xhtml+xml" />
+        <item id="s242" href="scans/s242.xhtml" media-type="application/xhtml+xml" />
+        <item id="s243" href="scans/s243.xhtml" media-type="application/xhtml+xml" />
+        <item id="s244" href="scans/s244.xhtml" media-type="application/xhtml+xml" />
+        <item id="s245" href="scans/s245.xhtml" media-type="application/xhtml+xml" />
+        <item id="s246" href="scans/s246.xhtml" media-type="application/xhtml+xml" />
+        <item id="s247" href="scans/s247.xhtml" media-type="application/xhtml+xml" />
+        <item id="s248" href="scans/s248.xhtml" media-type="application/xhtml+xml" />
+        <item id="s249" href="scans/s249.xhtml" media-type="application/xhtml+xml" />
+        <item id="s250" href="scans/s250.xhtml" media-type="application/xhtml+xml" />
+        <item id="s251" href="scans/s251.xhtml" media-type="application/xhtml+xml" />
+        <item id="s252" href="scans/s252.xhtml" media-type="application/xhtml+xml" />
+        <item id="s253" href="scans/s253.xhtml" media-type="application/xhtml+xml" />
+        <item id="s254" href="scans/s254.xhtml" media-type="application/xhtml+xml" />
+        <item id="s255" href="scans/s255.xhtml" media-type="application/xhtml+xml" />
+        <item id="s256" href="scans/s256.xhtml" media-type="application/xhtml+xml" />
+        <item id="s257" href="scans/s257.xhtml" media-type="application/xhtml+xml" />
+        <item id="s258" href="scans/s258.xhtml" media-type="application/xhtml+xml" />
+        <item id="s259" href="scans/s259.xhtml" media-type="application/xhtml+xml" />
+        <item id="s260" href="scans/s260.xhtml" media-type="application/xhtml+xml" />
+        <item id="s261" href="scans/s261.xhtml" media-type="application/xhtml+xml" />
+        <item id="s262" href="scans/s262.xhtml" media-type="application/xhtml+xml" />
+        <item id="s263" href="scans/s263.xhtml" media-type="application/xhtml+xml" />
+        <item id="s264" href="scans/s264.xhtml" media-type="application/xhtml+xml" />
+        <item id="s265" href="scans/s265.xhtml" media-type="application/xhtml+xml" />
+        <item id="s266" href="scans/s266.xhtml" media-type="application/xhtml+xml" />
+        <item id="s267" href="scans/s267.xhtml" media-type="application/xhtml+xml" />
+        <item id="s268" href="scans/s268.xhtml" media-type="application/xhtml+xml" />
+        <item id="s269" href="scans/s269.xhtml" media-type="application/xhtml+xml" />
+        <item id="s270" href="scans/s270.xhtml" media-type="application/xhtml+xml" />
+        <item id="s271" href="scans/s271.xhtml" media-type="application/xhtml+xml" />
+        <item id="s272" href="scans/s272.xhtml" media-type="application/xhtml+xml" />
+        <item id="s273" href="scans/s273.xhtml" media-type="application/xhtml+xml" />
+        <item id="s274" href="scans/s274.xhtml" media-type="application/xhtml+xml" />
+        <item id="s275" href="scans/s275.xhtml" media-type="application/xhtml+xml" />
+        <item id="s276" href="scans/s276.xhtml" media-type="application/xhtml+xml" />
+        <item id="s277" href="scans/s277.xhtml" media-type="application/xhtml+xml" />
+        <item id="s278" href="scans/s278.xhtml" media-type="application/xhtml+xml" />
+        <item id="s279" href="scans/s279.xhtml" media-type="application/xhtml+xml" />
+        <item id="s280" href="scans/s280.xhtml" media-type="application/xhtml+xml" />
+        <item id="s281" href="scans/s281.xhtml" media-type="application/xhtml+xml" />
+        <item id="s282" href="scans/s282.xhtml" media-type="application/xhtml+xml" />
+        <item id="s283" href="scans/s283.xhtml" media-type="application/xhtml+xml" />
+        <item id="s284" href="scans/s284.xhtml" media-type="application/xhtml+xml" />
+        <item id="s285" href="scans/s285.xhtml" media-type="application/xhtml+xml" />
+        <item id="s286" href="scans/s286.xhtml" media-type="application/xhtml+xml" />
+        <item id="s287" href="scans/s287.xhtml" media-type="application/xhtml+xml" />
+        <item id="s288" href="scans/s288.xhtml" media-type="application/xhtml+xml" />
+        <item id="s289" href="scans/s289.xhtml" media-type="application/xhtml+xml" />
+        <item id="s290" href="scans/s290.xhtml" media-type="application/xhtml+xml" />
+        <item id="s291" href="scans/s291.xhtml" media-type="application/xhtml+xml" />
+        <item id="s292" href="scans/s292.xhtml" media-type="application/xhtml+xml" />
+        <item id="s293" href="scans/s293.xhtml" media-type="application/xhtml+xml" />
+        <item id="s294" href="scans/s294.xhtml" media-type="application/xhtml+xml" />
+        <item id="s295" href="scans/s295.xhtml" media-type="application/xhtml+xml" />
+        <item id="s296" href="scans/s296.xhtml" media-type="application/xhtml+xml" />
+        <item id="s297" href="scans/s297.xhtml" media-type="application/xhtml+xml" />
+        <item id="s298" href="scans/s298.xhtml" media-type="application/xhtml+xml" />
+        <item id="s299" href="scans/s299.xhtml" media-type="application/xhtml+xml" />
+        <item id="s300" href="scans/s300.xhtml" media-type="application/xhtml+xml" />
+        <item id="s301" href="scans/s301.xhtml" media-type="application/xhtml+xml" />
+        <item id="s302" href="scans/s302.xhtml" media-type="application/xhtml+xml" />
+        <item id="s303" href="scans/s303.xhtml" media-type="application/xhtml+xml" />
+        <item id="s304" href="scans/s304.xhtml" media-type="application/xhtml+xml" />
+        <item id="s305" href="scans/s305.xhtml" media-type="application/xhtml+xml" />
+        <item id="s306" href="scans/s306.xhtml" media-type="application/xhtml+xml" />
+        <item id="s307" href="scans/s307.xhtml" media-type="application/xhtml+xml" />
+        <item id="s308" href="scans/s308.xhtml" media-type="application/xhtml+xml" />
+        <item id="s309" href="scans/s309.xhtml" media-type="application/xhtml+xml" />
+        <item id="s310" href="scans/s310.xhtml" media-type="application/xhtml+xml" />
+        <item id="s311" href="scans/s311.xhtml" media-type="application/xhtml+xml" />
+        <item id="s312" href="scans/s312.xhtml" media-type="application/xhtml+xml" />
+        <item id="s313" href="scans/s313.xhtml" media-type="application/xhtml+xml" />
+        <item id="s314" href="scans/s314.xhtml" media-type="application/xhtml+xml" />
+        <item id="s315" href="scans/s315.xhtml" media-type="application/xhtml+xml" />
+        <item id="s316" href="scans/s316.xhtml" media-type="application/xhtml+xml" />
+        <item id="s317" href="scans/s317.xhtml" media-type="application/xhtml+xml" />
+        <item id="s318" href="scans/s318.xhtml" media-type="application/xhtml+xml" />
+        <item id="s319" href="scans/s319.xhtml" media-type="application/xhtml+xml" />
+        <item id="s320" href="scans/s320.xhtml" media-type="application/xhtml+xml" />
+        <item id="s321" href="scans/s321.xhtml" media-type="application/xhtml+xml" />
+        <item id="s322" href="scans/s322.xhtml" media-type="application/xhtml+xml" />
+        <item id="s323" href="scans/s323.xhtml" media-type="application/xhtml+xml" />
+        <item id="s324" href="scans/s324.xhtml" media-type="application/xhtml+xml" />
+        <item id="s325" href="scans/s325.xhtml" media-type="application/xhtml+xml" />
+        <item id="s326" href="scans/s326.xhtml" media-type="application/xhtml+xml" />
+        <item id="s327" href="scans/s327.xhtml" media-type="application/xhtml+xml" />
+        <item id="s328" href="scans/s328.xhtml" media-type="application/xhtml+xml" />
+        <item id="s329" href="scans/s329.xhtml" media-type="application/xhtml+xml" />
+        <item id="s330" href="scans/s330.xhtml" media-type="application/xhtml+xml" />
+        <item id="s331" href="scans/s331.xhtml" media-type="application/xhtml+xml" />
+        <item id="s332" href="scans/s332.xhtml" media-type="application/xhtml+xml" />
+        <item id="s333" href="scans/s333.xhtml" media-type="application/xhtml+xml" />
+        <item id="s334" href="scans/s334.xhtml" media-type="application/xhtml+xml" />
+        <item id="s335" href="scans/s335.xhtml" media-type="application/xhtml+xml" />
+        <item id="s336" href="scans/s336.xhtml" media-type="application/xhtml+xml" />
+        <item id="s337" href="scans/s337.xhtml" media-type="application/xhtml+xml" />
+        <item id="s338" href="scans/s338.xhtml" media-type="application/xhtml+xml" />
+        <item id="s339" href="scans/s339.xhtml" media-type="application/xhtml+xml" />
+        <item id="s340" href="scans/s340.xhtml" media-type="application/xhtml+xml" />
+        <item id="s341" href="scans/s341.xhtml" media-type="application/xhtml+xml" />
+        <item id="s342" href="scans/s342.xhtml" media-type="application/xhtml+xml" />
+        <item id="s343" href="scans/s343.xhtml" media-type="application/xhtml+xml" />
+        <item id="s344" href="scans/s344.xhtml" media-type="application/xhtml+xml" />
+        <item id="s345" href="scans/s345.xhtml" media-type="application/xhtml+xml" />
+        <item id="s346" href="scans/s346.xhtml" media-type="application/xhtml+xml" />
+        <item id="s347" href="scans/s347.xhtml" media-type="application/xhtml+xml" />
+        <item id="s348" href="scans/s348.xhtml" media-type="application/xhtml+xml" />
+        <item id="s349" href="scans/s349.xhtml" media-type="application/xhtml+xml" />
+        <item id="s350" href="scans/s350.xhtml" media-type="application/xhtml+xml" />
+        <item id="s351" href="scans/s351.xhtml" media-type="application/xhtml+xml" />
+        <item id="s352" href="scans/s352.xhtml" media-type="application/xhtml+xml" />
+        <item id="s353" href="scans/s353.xhtml" media-type="application/xhtml+xml" />
+        <item id="s354" href="scans/s354.xhtml" media-type="application/xhtml+xml" />
+        <item id="s355" href="scans/s355.xhtml" media-type="application/xhtml+xml" />
+        <item id="s356" href="scans/s356.xhtml" media-type="application/xhtml+xml" />
+        <item id="s357" href="scans/s357.xhtml" media-type="application/xhtml+xml" />
+        <item id="s358" href="scans/s358.xhtml" media-type="application/xhtml+xml" />
+        <item id="s359" href="scans/s359.xhtml" media-type="application/xhtml+xml" />
+        <item id="s360" href="scans/s360.xhtml" media-type="application/xhtml+xml" />
+        <item id="s361" href="scans/s361.xhtml" media-type="application/xhtml+xml" />
+        <item id="s362" href="scans/s362.xhtml" media-type="application/xhtml+xml" />
+        <item id="s363" href="scans/s363.xhtml" media-type="application/xhtml+xml" />
+        <item id="s364" href="scans/s364.xhtml" media-type="application/xhtml+xml" />
+        <item id="s365" href="scans/s365.xhtml" media-type="application/xhtml+xml" />
+        <item id="s366" href="scans/s366.xhtml" media-type="application/xhtml+xml" />
+        <item id="s367" href="scans/s367.xhtml" media-type="application/xhtml+xml" />
+        <item id="s368" href="scans/s368.xhtml" media-type="application/xhtml+xml" />
+        <item id="s369" href="scans/s369.xhtml" media-type="application/xhtml+xml" />
+        <item id="s370" href="scans/s370.xhtml" media-type="application/xhtml+xml" />
+        <item id="s371" href="scans/s371.xhtml" media-type="application/xhtml+xml" />
+        <item id="s372" href="scans/s372.xhtml" media-type="application/xhtml+xml" />
+        <item id="s373" href="scans/s373.xhtml" media-type="application/xhtml+xml" />
+        <item id="s374" href="scans/s374.xhtml" media-type="application/xhtml+xml" />
+        <item id="s375" href="scans/s375.xhtml" media-type="application/xhtml+xml" />
+        <item id="s376" href="scans/s376.xhtml" media-type="application/xhtml+xml" />
+        <item id="s377" href="scans/s377.xhtml" media-type="application/xhtml+xml" />
+        <item id="s378" href="scans/s378.xhtml" media-type="application/xhtml+xml" />
+        <item id="s379" href="scans/s379.xhtml" media-type="application/xhtml+xml" />
+        <item id="s380" href="scans/s380.xhtml" media-type="application/xhtml+xml" />
+        <item id="s381" href="scans/s381.xhtml" media-type="application/xhtml+xml" />
+        <item id="book" href="book.css" media-type="text/css" />
+        <item id="toc" href="toc.ncx" media-type="application/x-dtbncx+xml" />
+        <item id="cover-image" href="images/cover.jpg" media-type="image/jpeg" properties="cover-image" />
+        <item id="pic-contents" href="images/contents.jpg" media-type="image/jpeg" />
+        <item id="pic-errata" href="images/errata.jpg" media-type="image/jpeg" />
+        <item id="pic-page001" href="images/page001.png" media-type="image/png" />
+        <item id="pic-page002" href="images/page002.png" media-type="image/png" />
+        <item id="pic-page003" href="images/page003.png" media-type="image/png" />
+        <item id="pic-page004" href="images/page004.png" media-type="image/png" />
+        <item id="pic-page005" href="images/page005.png" media-type="image/png" />
+        <item id="pic-page006" href="images/page006.png" media-type="image/png" />
+        <item id="pic-page007" href="images/page007.png" media-type="image/png" />
+        <item id="pic-page008" href="images/page008.png" media-type="image/png" />
+        <item id="pic-page009" href="images/page009.png" media-type="image/png" />
+        <item id="pic-page010" href="images/page010.png" media-type="image/png" />
+        <item id="pic-page011" href="images/page011.png" media-type="image/png" />
+        <item id="pic-page012" href="images/page012.png" media-type="image/png" />
+        <item id="pic-page013" href="images/page013.png" media-type="image/png" />
+        <item id="pic-page014" href="images/page014.png" media-type="image/png" />
+        <item id="pic-page015" href="images/page015.png" media-type="image/png" />
+        <item id="pic-page016" href="images/page016.png" media-type="image/png" />
+        <item id="pic-page017" href="images/page017.png" media-type="image/png" />
+        <item id="pic-page018" href="images/page018.png" media-type="image/png" />
+        <item id="pic-page019" href="images/page019.png" media-type="image/png" />
+        <item id="pic-page020" href="images/page020.png" media-type="image/png" />
+        <item id="pic-page021" href="images/page021.png" media-type="image/png" />
+        <item id="pic-page022" href="images/page022.png" media-type="image/png" />
+        <item id="pic-page023" href="images/page023.png" media-type="image/png" />
+        <item id="pic-page024" href="images/page024.png" media-type="image/png" />
+        <item id="pic-page025" href="images/page025.png" media-type="image/png" />
+        <item id="pic-page026" href="images/page026.png" media-type="image/png" />
+        <item id="pic-page027" href="images/page027.png" media-type="image/png" />
+        <item id="pic-page028" href="images/page028.png" media-type="image/png" />
+        <item id="pic-page029" href="images/page029.png" media-type="image/png" />
+        <item id="pic-page030" href="images/page030.png" media-type="image/png" />
+        <item id="pic-page031" href="images/page031.png" media-type="image/png" />
+        <item id="pic-page032" href="images/page032.png" media-type="image/png" />
+        <item id="pic-page033" href="images/page033.png" media-type="image/png" />
+        <item id="pic-page034" href="images/page034.png" media-type="image/png" />
+        <item id="pic-page035" href="images/page035.png" media-type="image/png" />
+        <item id="pic-page036" href="images/page036.png" media-type="image/png" />
+        <item id="pic-page037" href="images/page037.png" media-type="image/png" />
+        <item id="pic-page038" href="images/page038.png" media-type="image/png" />
+        <item id="pic-page039" href="images/page039.png" media-type="image/png" />
+        <item id="pic-page040" href="images/page040.png" media-type="image/png" />
+        <item id="pic-page041" href="images/page041.png" media-type="image/png" />
+        <item id="pic-page042" href="images/page042.png" media-type="image/png" />
+        <item id="pic-page043" href="images/page043.png" media-type="image/png" />
+        <item id="pic-page044" href="images/page044.png" media-type="image/png" />
+        <item id="pic-page045" href="images/page045.png" media-type="image/png" />
+        <item id="pic-page046" href="images/page046.png" media-type="image/png" />
+        <item id="pic-page047" href="images/page047.png" media-type="image/png" />
+        <item id="pic-page048" href="images/page048.png" media-type="image/png" />
+        <item id="pic-page049" href="images/page049.png" media-type="image/png" />
+        <item id="pic-page050" href="images/page050.png" media-type="image/png" />
+        <item id="pic-page051" href="images/page051.png" media-type="image/png" />
+        <item id="pic-page052" href="images/page052.png" media-type="image/png" />
+        <item id="pic-page053" href="images/page053.png" media-type="image/png" />
+        <item id="pic-page054" href="images/page054.png" media-type="image/png" />
+        <item id="pic-page055" href="images/page055.png" media-type="image/png" />
+        <item id="pic-page056" href="images/page056.png" media-type="image/png" />
+        <item id="pic-page057" href="images/page057.png" media-type="image/png" />
+        <item id="pic-page058" href="images/page058.png" media-type="image/png" />
+        <item id="pic-page059" href="images/page059.png" media-type="image/png" />
+        <item id="pic-page060" href="images/page060.png" media-type="image/png" />
+        <item id="pic-page061" href="images/page061.png" media-type="image/png" />
+        <item id="pic-page062" href="images/page062.png" media-type="image/png" />
+        <item id="pic-page063" href="images/page063.png" media-type="image/png" />
+        <item id="pic-page064" href="images/page064.png" media-type="image/png" />
+        <item id="pic-page065" href="images/page065.png" media-type="image/png" />
+        <item id="pic-page066" href="images/page066.png" media-type="image/png" />
+        <item id="pic-page067" href="images/page067.png" media-type="image/png" />
+        <item id="pic-page068" href="images/page068.png" media-type="image/png" />
+        <item id="pic-page069" href="images/page069.png" media-type="image/png" />
+        <item id="pic-page070" href="images/page070.png" media-type="image/png" />
+        <item id="pic-page071" href="images/page071.png" media-type="image/png" />
+        <item id="pic-page072" href="images/page072.png" media-type="image/png" />
+        <item id="pic-page073" href="images/page073.png" media-type="image/png" />
+        <item id="pic-page074" href="images/page074.png" media-type="image/png" />
+        <item id="pic-page075" href="images/page075.png" media-type="image/png" />
+        <item id="pic-page076" href="images/page076.png" media-type="image/png" />
+        <item id="pic-page077" href="images/page077.png" media-type="image/png" />
+        <item id="pic-page078" href="images/page078.png" media-type="image/png" />
+        <item id="pic-page079" href="images/page079.png" media-type="image/png" />
+        <item id="pic-page080" href="images/page080.png" media-type="image/png" />
+        <item id="pic-page081" href="images/page081.png" media-type="image/png" />
+        <item id="pic-page082" href="images/page082.png" media-type="image/png" />
+        <item id="pic-page083" href="images/page083.png" media-type="image/png" />
+        <item id="pic-page084" href="images/page084.png" media-type="image/png" />
+        <item id="pic-page085" href="images/page085.png" media-type="image/png" />
+        <item id="pic-page086" href="images/page086.png" media-type="image/png" />
+        <item id="pic-page087" href="images/page087.png" media-type="image/png" />
+        <item id="pic-page088" href="images/page088.png" media-type="image/png" />
+        <item id="pic-page089" href="images/page089.png" media-type="image/png" />
+        <item id="pic-page090" href="images/page090.png" media-type="image/png" />
+        <item id="pic-page091" href="images/page091.png" media-type="image/png" />
+        <item id="pic-page092" href="images/page092.png" media-type="image/png" />
+        <item id="pic-page093" href="images/page093.png" media-type="image/png" />
+        <item id="pic-page094" href="images/page094.png" media-type="image/png" />
+        <item id="pic-page095" href="images/page095.png" media-type="image/png" />
+        <item id="pic-page096" href="images/page096.png" media-type="image/png" />
+        <item id="pic-page097" href="images/page097.png" media-type="image/png" />
+        <item id="pic-page098" href="images/page098.png" media-type="image/png" />
+        <item id="pic-page099" href="images/page099.png" media-type="image/png" />
+        <item id="pic-page100" href="images/page100.png" media-type="image/png" />
+        <item id="pic-page101" href="images/page101.png" media-type="image/png" />
+        <item id="pic-page102" href="images/page102.png" media-type="image/png" />
+        <item id="pic-page103" href="images/page103.png" media-type="image/png" />
+        <item id="pic-page104" href="images/page104.png" media-type="image/png" />
+        <item id="pic-page105" href="images/page105.png" media-type="image/png" />
+        <item id="pic-page106" href="images/page106.png" media-type="image/png" />
+        <item id="pic-page107" href="images/page107.png" media-type="image/png" />
+        <item id="pic-page108" href="images/page108.png" media-type="image/png" />
+        <item id="pic-page109" href="images/page109.png" media-type="image/png" />
+        <item id="pic-page110" href="images/page110.png" media-type="image/png" />
+        <item id="pic-page111" href="images/page111.png" media-type="image/png" />
+        <item id="pic-page112" href="images/page112.png" media-type="image/png" />
+        <item id="pic-page113" href="images/page113.png" media-type="image/png" />
+        <item id="pic-page114" href="images/page114.png" media-type="image/png" />
+        <item id="pic-page115" href="images/page115.png" media-type="image/png" />
+        <item id="pic-page116" href="images/page116.png" media-type="image/png" />
+        <item id="pic-page117" href="images/page117.png" media-type="image/png" />
+        <item id="pic-page118" href="images/page118.png" media-type="image/png" />
+        <item id="pic-page119" href="images/page119.png" media-type="image/png" />
+        <item id="pic-page120" href="images/page120.png" media-type="image/png" />
+        <item id="pic-page121" href="images/page121.png" media-type="image/png" />
+        <item id="pic-page122" href="images/page122.png" media-type="image/png" />
+        <item id="pic-page123" href="images/page123.png" media-type="image/png" />
+        <item id="pic-page124" href="images/page124.png" media-type="image/png" />
+        <item id="pic-page125" href="images/page125.png" media-type="image/png" />
+        <item id="pic-page126" href="images/page126.png" media-type="image/png" />
+        <item id="pic-page127" href="images/page127.png" media-type="image/png" />
+        <item id="pic-page128" href="images/page128.png" media-type="image/png" />
+        <item id="pic-page129" href="images/page129.png" media-type="image/png" />
+        <item id="pic-page130" href="images/page130.png" media-type="image/png" />
+        <item id="pic-page131" href="images/page131.png" media-type="image/png" />
+        <item id="pic-page132" href="images/page132.png" media-type="image/png" />
+        <item id="pic-page133" href="images/page133.png" media-type="image/png" />
+        <item id="pic-page134" href="images/page134.png" media-type="image/png" />
+        <item id="pic-page135" href="images/page135.png" media-type="image/png" />
+        <item id="pic-page136" href="images/page136.png" media-type="image/png" />
+        <item id="pic-page137" href="images/page137.png" media-type="image/png" />
+        <item id="pic-page138" href="images/page138.png" media-type="image/png" />
+        <item id="pic-page139" href="images/page139.png" media-type="image/png" />
+        <item id="pic-page140" href="images/page140.png" media-type="image/png" />
+        <item id="pic-page141" href="images/page141.png" media-type="image/png" />
+        <item id="pic-page142" href="images/page142.png" media-type="image/png" />
+        <item id="pic-page143" href="images/page143.png" media-type="image/png" />
+        <item id="pic-page144" href="images/page144.png" media-type="image/png" />
+        <item id="pic-page145" href="images/page145.png" media-type="image/png" />
+        <item id="pic-page146" href="images/page146.png" media-type="image/png" />
+        <item id="pic-page147" href="images/page147.png" media-type="image/png" />
+        <item id="pic-page148" href="images/page148.png" media-type="image/png" />
+        <item id="pic-page149" href="images/page149.png" media-type="image/png" />
+        <item id="pic-page150" href="images/page150.png" media-type="image/png" />
+        <item id="pic-page151" href="images/page151.png" media-type="image/png" />
+        <item id="pic-page152" href="images/page152.png" media-type="image/png" />
+        <item id="pic-page153" href="images/page153.png" media-type="image/png" />
+        <item id="pic-page154" href="images/page154.png" media-type="image/png" />
+        <item id="pic-page155" href="images/page155.png" media-type="image/png" />
+        <item id="pic-page156" href="images/page156.png" media-type="image/png" />
+        <item id="pic-page157" href="images/page157.png" media-type="image/png" />
+        <item id="pic-page158" href="images/page158.png" media-type="image/png" />
+        <item id="pic-page159" href="images/page159.png" media-type="image/png" />
+        <item id="pic-page160" href="images/page160.png" media-type="image/png" />
+        <item id="pic-page161" href="images/page161.png" media-type="image/png" />
+        <item id="pic-page162" href="images/page162.png" media-type="image/png" />
+        <item id="pic-page163" href="images/page163.png" media-type="image/png" />
+        <item id="pic-page164" href="images/page164.png" media-type="image/png" />
+        <item id="pic-page165" href="images/page165.png" media-type="image/png" />
+        <item id="pic-page166" href="images/page166.png" media-type="image/png" />
+        <item id="pic-page167" href="images/page167.png" media-type="image/png" />
+        <item id="pic-page168" href="images/page168.png" media-type="image/png" />
+        <item id="pic-page169" href="images/page169.png" media-type="image/png" />
+        <item id="pic-page170" href="images/page170.png" media-type="image/png" />
+        <item id="pic-page171" href="images/page171.png" media-type="image/png" />
+        <item id="pic-page172" href="images/page172.png" media-type="image/png" />
+        <item id="pic-page173" href="images/page173.png" media-type="image/png" />
+        <item id="pic-page174" href="images/page174.png" media-type="image/png" />
+        <item id="pic-page175" href="images/page175.png" media-type="image/png" />
+        <item id="pic-page176" href="images/page176.png" media-type="image/png" />
+        <item id="pic-page177" href="images/page177.png" media-type="image/png" />
+        <item id="pic-page178" href="images/page178.png" media-type="image/png" />
+        <item id="pic-page179" href="images/page179.png" media-type="image/png" />
+        <item id="pic-page180" href="images/page180.png" media-type="image/png" />
+        <item id="pic-page181" href="images/page181.png" media-type="image/png" />
+        <item id="pic-page182" href="images/page182.png" media-type="image/png" />
+        <item id="pic-page183" href="images/page183.png" media-type="image/png" />
+        <item id="pic-page184" href="images/page184.png" media-type="image/png" />
+        <item id="pic-page185" href="images/page185.png" media-type="image/png" />
+        <item id="pic-page186" href="images/page186.png" media-type="image/png" />
+        <item id="pic-page187" href="images/page187.png" media-type="image/png" />
+        <item id="pic-page188" href="images/page188.png" media-type="image/png" />
+        <item id="pic-page189" href="images/page189.png" media-type="image/png" />
+        <item id="pic-page190" href="images/page190.png" media-type="image/png" />
+        <item id="pic-page191" href="images/page191.png" media-type="image/png" />
+        <item id="pic-page192" href="images/page192.png" media-type="image/png" />
+        <item id="pic-page193" href="images/page193.png" media-type="image/png" />
+        <item id="pic-page194" href="images/page194.png" media-type="image/png" />
+        <item id="pic-page195" href="images/page195.png" media-type="image/png" />
+        <item id="pic-page196" href="images/page196.png" media-type="image/png" />
+        <item id="pic-page197" href="images/page197.png" media-type="image/png" />
+        <item id="pic-page198" href="images/page198.png" media-type="image/png" />
+        <item id="pic-page199" href="images/page199.png" media-type="image/png" />
+        <item id="pic-page200" href="images/page200.png" media-type="image/png" />
+        <item id="pic-page201" href="images/page201.png" media-type="image/png" />
+        <item id="pic-page202" href="images/page202.png" media-type="image/png" />
+        <item id="pic-page203" href="images/page203.png" media-type="image/png" />
+        <item id="pic-page204" href="images/page204.png" media-type="image/png" />
+        <item id="pic-page205" href="images/page205.png" media-type="image/png" />
+        <item id="pic-page206" href="images/page206.png" media-type="image/png" />
+        <item id="pic-page207" href="images/page207.png" media-type="image/png" />
+        <item id="pic-page208" href="images/page208.png" media-type="image/png" />
+        <item id="pic-page209" href="images/page209.png" media-type="image/png" />
+        <item id="pic-page210" href="images/page210.png" media-type="image/png" />
+        <item id="pic-page211" href="images/page211.png" media-type="image/png" />
+        <item id="pic-page212" href="images/page212.png" media-type="image/png" />
+        <item id="pic-page213" href="images/page213.png" media-type="image/png" />
+        <item id="pic-page214" href="images/page214.png" media-type="image/png" />
+        <item id="pic-page215" href="images/page215.png" media-type="image/png" />
+        <item id="pic-page216" href="images/page216.png" media-type="image/png" />
+        <item id="pic-page217" href="images/page217.png" media-type="image/png" />
+        <item id="pic-page218" href="images/page218.png" media-type="image/png" />
+        <item id="pic-page219" href="images/page219.png" media-type="image/png" />
+        <item id="pic-page220" href="images/page220.png" media-type="image/png" />
+        <item id="pic-page221" href="images/page221.png" media-type="image/png" />
+        <item id="pic-page222" href="images/page222.png" media-type="image/png" />
+        <item id="pic-page223" href="images/page223.png" media-type="image/png" />
+        <item id="pic-page224" href="images/page224.png" media-type="image/png" />
+        <item id="pic-page225" href="images/page225.png" media-type="image/png" />
+        <item id="pic-page226" href="images/page226.png" media-type="image/png" />
+        <item id="pic-page227" href="images/page227.png" media-type="image/png" />
+        <item id="pic-page228" href="images/page228.png" media-type="image/png" />
+        <item id="pic-page229" href="images/page229.png" media-type="image/png" />
+        <item id="pic-page230" href="images/page230.png" media-type="image/png" />
+        <item id="pic-page231" href="images/page231.png" media-type="image/png" />
+        <item id="pic-page232" href="images/page232.png" media-type="image/png" />
+        <item id="pic-page233" href="images/page233.png" media-type="image/png" />
+        <item id="pic-page234" href="images/page234.png" media-type="image/png" />
+        <item id="pic-page235" href="images/page235.png" media-type="image/png" />
+        <item id="pic-page236" href="images/page236.png" media-type="image/png" />
+        <item id="pic-page237" href="images/page237.png" media-type="image/png" />
+        <item id="pic-page238" href="images/page238.png" media-type="image/png" />
+        <item id="pic-page239" href="images/page239.png" media-type="image/png" />
+        <item id="pic-page240" href="images/page240.png" media-type="image/png" />
+        <item id="pic-page241" href="images/page241.png" media-type="image/png" />
+        <item id="pic-page242" href="images/page242.png" media-type="image/png" />
+        <item id="pic-page243" href="images/page243.png" media-type="image/png" />
+        <item id="pic-page244" href="images/page244.png" media-type="image/png" />
+        <item id="pic-page245" href="images/page245.png" media-type="image/png" />
+        <item id="pic-page246" href="images/page246.png" media-type="image/png" />
+        <item id="pic-page247" href="images/page247.png" media-type="image/png" />
+        <item id="pic-page248" href="images/page248.png" media-type="image/png" />
+        <item id="pic-page249" href="images/page249.png" media-type="image/png" />
+        <item id="pic-page250" href="images/page250.png" media-type="image/png" />
+        <item id="pic-page251" href="images/page251.png" media-type="image/png" />
+        <item id="pic-page252" href="images/page252.png" media-type="image/png" />
+        <item id="pic-page253" href="images/page253.png" media-type="image/png" />
+        <item id="pic-page254" href="images/page254.png" media-type="image/png" />
+        <item id="pic-page255" href="images/page255.png" media-type="image/png" />
+        <item id="pic-page256" href="images/page256.png" media-type="image/png" />
+        <item id="pic-page257" href="images/page257.png" media-type="image/png" />
+        <item id="pic-page258" href="images/page258.png" media-type="image/png" />
+        <item id="pic-page259" href="images/page259.png" media-type="image/png" />
+        <item id="pic-page260" href="images/page260.png" media-type="image/png" />
+        <item id="pic-page261" href="images/page261.png" media-type="image/png" />
+        <item id="pic-page262" href="images/page262.png" media-type="image/png" />
+        <item id="pic-page263" href="images/page263.png" media-type="image/png" />
+        <item id="pic-page264" href="images/page264.png" media-type="image/png" />
+        <item id="pic-page265" href="images/page265.png" media-type="image/png" />
+        <item id="pic-page266" href="images/page266.png" media-type="image/png" />
+        <item id="pic-page267" href="images/page267.png" media-type="image/png" />
+        <item id="pic-page268" href="images/page268.png" media-type="image/png" />
+        <item id="pic-page269" href="images/page269.png" media-type="image/png" />
+        <item id="pic-page270" href="images/page270.png" media-type="image/png" />
+        <item id="pic-page271" href="images/page271.png" media-type="image/png" />
+        <item id="pic-page272" href="images/page272.png" media-type="image/png" />
+        <item id="pic-page273" href="images/page273.png" media-type="image/png" />
+        <item id="pic-page274" href="images/page274.png" media-type="image/png" />
+        <item id="pic-page275" href="images/page275.png" media-type="image/png" />
+        <item id="pic-page276" href="images/page276.png" media-type="image/png" />
+        <item id="pic-page277" href="images/page277.png" media-type="image/png" />
+        <item id="pic-page278" href="images/page278.png" media-type="image/png" />
+        <item id="pic-page279" href="images/page279.png" media-type="image/png" />
+        <item id="pic-page280" href="images/page280.png" media-type="image/png" />
+        <item id="pic-page281" href="images/page281.png" media-type="image/png" />
+        <item id="pic-page282" href="images/page282.png" media-type="image/png" />
+        <item id="pic-page283" href="images/page283.png" media-type="image/png" />
+        <item id="pic-page284" href="images/page284.png" media-type="image/png" />
+        <item id="pic-page285" href="images/page285.png" media-type="image/png" />
+        <item id="pic-page286" href="images/page286.png" media-type="image/png" />
+        <item id="pic-page287" href="images/page287.png" media-type="image/png" />
+        <item id="pic-page288" href="images/page288.png" media-type="image/png" />
+        <item id="pic-page289" href="images/page289.png" media-type="image/png" />
+        <item id="pic-page290" href="images/page290.png" media-type="image/png" />
+        <item id="pic-page291" href="images/page291.png" media-type="image/png" />
+        <item id="pic-page292" href="images/page292.png" media-type="image/png" />
+        <item id="pic-page293" href="images/page293.png" media-type="image/png" />
+        <item id="pic-page294" href="images/page294.png" media-type="image/png" />
+        <item id="pic-page295" href="images/page295.png" media-type="image/png" />
+        <item id="pic-page296" href="images/page296.png" media-type="image/png" />
+        <item id="pic-page297" href="images/page297.png" media-type="image/png" />
+        <item id="pic-page298" href="images/page298.png" media-type="image/png" />
+        <item id="pic-page299" href="images/page299.png" media-type="image/png" />
+        <item id="pic-page300" href="images/page300.png" media-type="image/png" />
+        <item id="pic-page301" href="images/page301.png" media-type="image/png" />
+        <item id="pic-page302" href="images/page302.png" media-type="image/png" />
+        <item id="pic-page303" href="images/page303.png" media-type="image/png" />
+        <item id="pic-page304" href="images/page304.png" media-type="image/png" />
+        <item id="pic-page305" href="images/page305.png" media-type="image/png" />
+        <item id="pic-page306" href="images/page306.png" media-type="image/png" />
+        <item id="pic-page307" href="images/page307.png" media-type="image/png" />
+        <item id="pic-page308" href="images/page308.png" media-type="image/png" />
+        <item id="pic-page309" href="images/page309.png" media-type="image/png" />
+        <item id="pic-page310" href="images/page310.png" media-type="image/png" />
+        <item id="pic-page311" href="images/page311.png" media-type="image/png" />
+        <item id="pic-page312" href="images/page312.png" media-type="image/png" />
+        <item id="pic-page313" href="images/page313.png" media-type="image/png" />
+        <item id="pic-page314" href="images/page314.png" media-type="image/png" />
+        <item id="pic-page315" href="images/page315.png" media-type="image/png" />
+        <item id="pic-page316" href="images/page316.png" media-type="image/png" />
+        <item id="pic-page317" href="images/page317.png" media-type="image/png" />
+        <item id="pic-page318" href="images/page318.png" media-type="image/png" />
+        <item id="pic-page319" href="images/page319.png" media-type="image/png" />
+        <item id="pic-page320" href="images/page320.png" media-type="image/png" />
+        <item id="pic-page321" href="images/page321.png" media-type="image/png" />
+        <item id="pic-page322" href="images/page322.png" media-type="image/png" />
+        <item id="pic-page323" href="images/page323.png" media-type="image/png" />
+        <item id="pic-page324" href="images/page324.png" media-type="image/png" />
+        <item id="pic-page325" href="images/page325.png" media-type="image/png" />
+        <item id="pic-page326" href="images/page326.png" media-type="image/png" />
+        <item id="pic-page327" href="images/page327.png" media-type="image/png" />
+        <item id="pic-page328" href="images/page328.png" media-type="image/png" />
+        <item id="pic-page329" href="images/page329.png" media-type="image/png" />
+        <item id="pic-page330" href="images/page330.png" media-type="image/png" />
+        <item id="pic-page331" href="images/page331.png" media-type="image/png" />
+        <item id="pic-page332" href="images/page332.png" media-type="image/png" />
+        <item id="pic-page333" href="images/page333.png" media-type="image/png" />
+        <item id="pic-page334" href="images/page334.png" media-type="image/png" />
+        <item id="pic-page335" href="images/page335.png" media-type="image/png" />
+        <item id="pic-page336" href="images/page336.png" media-type="image/png" />
+        <item id="pic-page337" href="images/page337.png" media-type="image/png" />
+        <item id="pic-page338" href="images/page338.png" media-type="image/png" />
+        <item id="pic-page339" href="images/page339.png" media-type="image/png" />
+        <item id="pic-page340" href="images/page340.png" media-type="image/png" />
+        <item id="pic-page341" href="images/page341.png" media-type="image/png" />
+        <item id="pic-page342" href="images/page342.png" media-type="image/png" />
+        <item id="pic-page343" href="images/page343.png" media-type="image/png" />
+        <item id="pic-page344" href="images/page344.png" media-type="image/png" />
+        <item id="pic-page345" href="images/page345.png" media-type="image/png" />
+        <item id="pic-page346" href="images/page346.png" media-type="image/png" />
+        <item id="pic-page347" href="images/page347.png" media-type="image/png" />
+        <item id="pic-page348" href="images/page348.png" media-type="image/png" />
+        <item id="pic-page349" href="images/page349.png" media-type="image/png" />
+        <item id="pic-page350" href="images/page350.png" media-type="image/png" />
+        <item id="pic-page351" href="images/page351.png" media-type="image/png" />
+        <item id="pic-page352" href="images/page352.png" media-type="image/png" />
+        <item id="pic-page353" href="images/page353.png" media-type="image/png" />
+        <item id="pic-page354" href="images/page354.png" media-type="image/png" />
+        <item id="pic-page355" href="images/page355.png" media-type="image/png" />
+        <item id="pic-page356" href="images/page356.png" media-type="image/png" />
+        <item id="pic-page357" href="images/page357.png" media-type="image/png" />
+        <item id="pic-page358" href="images/page358.png" media-type="image/png" />
+        <item id="pic-page359" href="images/page359.png" media-type="image/png" />
+        <item id="pic-page360" href="images/page360.png" media-type="image/png" />
+        <item id="pic-page361" href="images/page361.png" media-type="image/png" />
+        <item id="pic-page362" href="images/page362.png" media-type="image/png" />
+        <item id="pic-page363" href="images/page363.png" media-type="image/png" />
+        <item id="pic-page364" href="images/page364.png" media-type="image/png" />
+        <item id="pic-page365" href="images/page365.png" media-type="image/png" />
+        <item id="pic-page366" href="images/page366.png" media-type="image/png" />
+        <item id="pic-page367" href="images/page367.png" media-type="image/png" />
+        <item id="pic-page368" href="images/page368.png" media-type="image/png" />
+        <item id="pic-page369" href="images/page369.png" media-type="image/png" />
+        <item id="pic-page370" href="images/page370.png" media-type="image/png" />
+        <item id="pic-page371" href="images/page371.png" media-type="image/png" />
+        <item id="pic-page372" href="images/page372.png" media-type="image/png" />
+        <item id="pic-page373" href="images/page373.png" media-type="image/png" />
+        <item id="pic-page374" href="images/page374.png" media-type="image/png" />
+        <item id="pic-page375" href="images/page375.png" media-type="image/png" />
+        <item id="pic-page376" href="images/page376.png" media-type="image/png" />
+        <item id="pic-page377" href="images/page377.png" media-type="image/png" />
+        <item id="pic-page378" href="images/page378.png" media-type="image/png" />
+        <item id="pic-page379" href="images/page379.png" media-type="image/png" />
+        <item id="pic-page380" href="images/page380.png" media-type="image/png" />
+        <item id="pic-page381" href="images/page381.png" media-type="image/png" />
+    </manifest>
+    <spine toc="toc">
+        <itemref idref="couverture" />
+        <itemref idref="titre" />
+        <itemref idref="sommaire" />
+        <itemref idref="chapitre6" />
+        <itemref idref="chapitre7" />
+        <itemref idref="chapitre8" />
+        <itemref idref="chapitre9" />
+        <itemref idref="appendice" />
+        <itemref idref="table" />
+        <itemref idref="errata" />
+        <itemref idref="notes" />
+        <itemref idref="table-originale" linear="no" />
+        <itemref idref="errata-originaux" linear="no" />
+        <itemref idref="s001" linear="no" />
+        <itemref idref="s002" linear="no" />
+        <itemref idref="s003" linear="no" />
+        <itemref idref="s004" linear="no" />
+        <itemref idref="s005" linear="no" />
+        <itemref idref="s006" linear="no" />
+        <itemref idref="s007" linear="no" />
+        <itemref idref="s008" linear="no" />
+        <itemref idref="s009" linear="no" />
+        <itemref idref="s010" linear="no" />
+        <itemref idref="s011" linear="no" />
+        <itemref idref="s012" linear="no" />
+        <itemref idref="s013" linear="no" />
+        <itemref idref="s014" linear="no" />
+        <itemref idref="s015" linear="no" />
+        <itemref idref="s016" linear="no" />
+        <itemref idref="s017" linear="no" />
+        <itemref idref="s018" linear="no" />
+        <itemref idref="s019" linear="no" />
+        <itemref idref="s020" linear="no" />
+        <itemref idref="s021" linear="no" />
+        <itemref idref="s022" linear="no" />
+        <itemref idref="s023" linear="no" />
+        <itemref idref="s024" linear="no" />
+        <itemref idref="s025" linear="no" />
+        <itemref idref="s026" linear="no" />
+        <itemref idref="s027" linear="no" />
+        <itemref idref="s028" linear="no" />
+        <itemref idref="s029" linear="no" />
+        <itemref idref="s030" linear="no" />
+        <itemref idref="s031" linear="no" />
+        <itemref idref="s032" linear="no" />
+        <itemref idref="s033" linear="no" />
+        <itemref idref="s034" linear="no" />
+        <itemref idref="s035" linear="no" />
+        <itemref idref="s036" linear="no" />
+        <itemref idref="s037" linear="no" />
+        <itemref idref="s038" linear="no" />
+        <itemref idref="s039" linear="no" />
+        <itemref idref="s040" linear="no" />
+        <itemref idref="s041" linear="no" />
+        <itemref idref="s042" linear="no" />
+        <itemref idref="s043" linear="no" />
+        <itemref idref="s044" linear="no" />
+        <itemref idref="s045" linear="no" />
+        <itemref idref="s046" linear="no" />
+        <itemref idref="s047" linear="no" />
+        <itemref idref="s048" linear="no" />
+        <itemref idref="s049" linear="no" />
+        <itemref idref="s050" linear="no" />
+        <itemref idref="s051" linear="no" />
+        <itemref idref="s052" linear="no" />
+        <itemref idref="s053" linear="no" />
+        <itemref idref="s054" linear="no" />
+        <itemref idref="s055" linear="no" />
+        <itemref idref="s056" linear="no" />
+        <itemref idref="s057" linear="no" />
+        <itemref idref="s058" linear="no" />
+        <itemref idref="s059" linear="no" />
+        <itemref idref="s060" linear="no" />
+        <itemref idref="s061" linear="no" />
+        <itemref idref="s062" linear="no" />
+        <itemref idref="s063" linear="no" />
+        <itemref idref="s064" linear="no" />
+        <itemref idref="s065" linear="no" />
+        <itemref idref="s066" linear="no" />
+        <itemref idref="s067" linear="no" />
+        <itemref idref="s068" linear="no" />
+        <itemref idref="s069" linear="no" />
+        <itemref idref="s070" linear="no" />
+        <itemref idref="s071" linear="no" />
+        <itemref idref="s072" linear="no" />
+        <itemref idref="s073" linear="no" />
+        <itemref idref="s074" linear="no" />
+        <itemref idref="s075" linear="no" />
+        <itemref idref="s076" linear="no" />
+        <itemref idref="s077" linear="no" />
+        <itemref idref="s078" linear="no" />
+        <itemref idref="s079" linear="no" />
+        <itemref idref="s080" linear="no" />
+        <itemref idref="s081" linear="no" />
+        <itemref idref="s082" linear="no" />
+        <itemref idref="s083" linear="no" />
+        <itemref idref="s084" linear="no" />
+        <itemref idref="s085" linear="no" />
+        <itemref idref="s086" linear="no" />
+        <itemref idref="s087" linear="no" />
+        <itemref idref="s088" linear="no" />
+        <itemref idref="s089" linear="no" />
+        <itemref idref="s090" linear="no" />
+        <itemref idref="s091" linear="no" />
+        <itemref idref="s092" linear="no" />
+        <itemref idref="s093" linear="no" />
+        <itemref idref="s094" linear="no" />
+        <itemref idref="s095" linear="no" />
+        <itemref idref="s096" linear="no" />
+        <itemref idref="s097" linear="no" />
+        <itemref idref="s098" linear="no" />
+        <itemref idref="s099" linear="no" />
+        <itemref idref="s100" linear="no" />
+        <itemref idref="s101" linear="no" />
+        <itemref idref="s102" linear="no" />
+        <itemref idref="s103" linear="no" />
+        <itemref idref="s104" linear="no" />
+        <itemref idref="s105" linear="no" />
+        <itemref idref="s106" linear="no" />
+        <itemref idref="s107" linear="no" />
+        <itemref idref="s108" linear="no" />
+        <itemref idref="s109" linear="no" />
+        <itemref idref="s110" linear="no" />
+        <itemref idref="s111" linear="no" />
+        <itemref idref="s112" linear="no" />
+        <itemref idref="s113" linear="no" />
+        <itemref idref="s114" linear="no" />
+        <itemref idref="s115" linear="no" />
+        <itemref idref="s116" linear="no" />
+        <itemref idref="s117" linear="no" />
+        <itemref idref="s118" linear="no" />
+        <itemref idref="s119" linear="no" />
+        <itemref idref="s120" linear="no" />
+        <itemref idref="s121" linear="no" />
+        <itemref idref="s122" linear="no" />
+        <itemref idref="s123" linear="no" />
+        <itemref idref="s124" linear="no" />
+        <itemref idref="s125" linear="no" />
+        <itemref idref="s126" linear="no" />
+        <itemref idref="s127" linear="no" />
+        <itemref idref="s128" linear="no" />
+        <itemref idref="s129" linear="no" />
+        <itemref idref="s130" linear="no" />
+        <itemref idref="s131" linear="no" />
+        <itemref idref="s132" linear="no" />
+        <itemref idref="s133" linear="no" />
+        <itemref idref="s134" linear="no" />
+        <itemref idref="s135" linear="no" />
+        <itemref idref="s136" linear="no" />
+        <itemref idref="s137" linear="no" />
+        <itemref idref="s138" linear="no" />
+        <itemref idref="s139" linear="no" />
+        <itemref idref="s140" linear="no" />
+        <itemref idref="s141" linear="no" />
+        <itemref idref="s142" linear="no" />
+        <itemref idref="s143" linear="no" />
+        <itemref idref="s144" linear="no" />
+        <itemref idref="s145" linear="no" />
+        <itemref idref="s146" linear="no" />
+        <itemref idref="s147" linear="no" />
+        <itemref idref="s148" linear="no" />
+        <itemref idref="s149" linear="no" />
+        <itemref idref="s150" linear="no" />
+        <itemref idref="s151" linear="no" />
+        <itemref idref="s152" linear="no" />
+        <itemref idref="s153" linear="no" />
+        <itemref idref="s154" linear="no" />
+        <itemref idref="s155" linear="no" />
+        <itemref idref="s156" linear="no" />
+        <itemref idref="s157" linear="no" />
+        <itemref idref="s158" linear="no" />
+        <itemref idref="s159" linear="no" />
+        <itemref idref="s160" linear="no" />
+        <itemref idref="s161" linear="no" />
+        <itemref idref="s162" linear="no" />
+        <itemref idref="s163" linear="no" />
+        <itemref idref="s164" linear="no" />
+        <itemref idref="s165" linear="no" />
+        <itemref idref="s166" linear="no" />
+        <itemref idref="s167" linear="no" />
+        <itemref idref="s168" linear="no" />
+        <itemref idref="s169" linear="no" />
+        <itemref idref="s170" linear="no" />
+        <itemref idref="s171" linear="no" />
+        <itemref idref="s172" linear="no" />
+        <itemref idref="s173" linear="no" />
+        <itemref idref="s174" linear="no" />
+        <itemref idref="s175" linear="no" />
+        <itemref idref="s176" linear="no" />
+        <itemref idref="s177" linear="no" />
+        <itemref idref="s178" linear="no" />
+        <itemref idref="s179" linear="no" />
+        <itemref idref="s180" linear="no" />
+        <itemref idref="s181" linear="no" />
+        <itemref idref="s182" linear="no" />
+        <itemref idref="s183" linear="no" />
+        <itemref idref="s184" linear="no" />
+        <itemref idref="s185" linear="no" />
+        <itemref idref="s186" linear="no" />
+        <itemref idref="s187" linear="no" />
+        <itemref idref="s188" linear="no" />
+        <itemref idref="s189" linear="no" />
+        <itemref idref="s190" linear="no" />
+        <itemref idref="s191" linear="no" />
+        <itemref idref="s192" linear="no" />
+        <itemref idref="s193" linear="no" />
+        <itemref idref="s194" linear="no" />
+        <itemref idref="s195" linear="no" />
+        <itemref idref="s196" linear="no" />
+        <itemref idref="s197" linear="no" />
+        <itemref idref="s198" linear="no" />
+        <itemref idref="s199" linear="no" />
+        <itemref idref="s200" linear="no" />
+        <itemref idref="s201" linear="no" />
+        <itemref idref="s202" linear="no" />
+        <itemref idref="s203" linear="no" />
+        <itemref idref="s204" linear="no" />
+        <itemref idref="s205" linear="no" />
+        <itemref idref="s206" linear="no" />
+        <itemref idref="s207" linear="no" />
+        <itemref idref="s208" linear="no" />
+        <itemref idref="s209" linear="no" />
+        <itemref idref="s210" linear="no" />
+        <itemref idref="s211" linear="no" />
+        <itemref idref="s212" linear="no" />
+        <itemref idref="s213" linear="no" />
+        <itemref idref="s214" linear="no" />
+        <itemref idref="s215" linear="no" />
+        <itemref idref="s216" linear="no" />
+        <itemref idref="s217" linear="no" />
+        <itemref idref="s218" linear="no" />
+        <itemref idref="s219" linear="no" />
+        <itemref idref="s220" linear="no" />
+        <itemref idref="s221" linear="no" />
+        <itemref idref="s222" linear="no" />
+        <itemref idref="s223" linear="no" />
+        <itemref idref="s224" linear="no" />
+        <itemref idref="s225" linear="no" />
+        <itemref idref="s226" linear="no" />
+        <itemref idref="s227" linear="no" />
+        <itemref idref="s228" linear="no" />
+        <itemref idref="s229" linear="no" />
+        <itemref idref="s230" linear="no" />
+        <itemref idref="s231" linear="no" />
+        <itemref idref="s232" linear="no" />
+        <itemref idref="s233" linear="no" />
+        <itemref idref="s234" linear="no" />
+        <itemref idref="s235" linear="no" />
+        <itemref idref="s236" linear="no" />
+        <itemref idref="s237" linear="no" />
+        <itemref idref="s238" linear="no" />
+        <itemref idref="s239" linear="no" />
+        <itemref idref="s240" linear="no" />
+        <itemref idref="s241" linear="no" />
+        <itemref idref="s242" linear="no" />
+        <itemref idref="s243" linear="no" />
+        <itemref idref="s244" linear="no" />
+        <itemref idref="s245" linear="no" />
+        <itemref idref="s246" linear="no" />
+        <itemref idref="s247" linear="no" />
+        <itemref idref="s248" linear="no" />
+        <itemref idref="s249" linear="no" />
+        <itemref idref="s250" linear="no" />
+        <itemref idref="s251" linear="no" />
+        <itemref idref="s252" linear="no" />
+        <itemref idref="s253" linear="no" />
+        <itemref idref="s254" linear="no" />
+        <itemref idref="s255" linear="no" />
+        <itemref idref="s256" linear="no" />
+        <itemref idref="s257" linear="no" />
+        <itemref idref="s258" linear="no" />
+        <itemref idref="s259" linear="no" />
+        <itemref idref="s260" linear="no" />
+        <itemref idref="s261" linear="no" />
+        <itemref idref="s262" linear="no" />
+        <itemref idref="s263" linear="no" />
+        <itemref idref="s264" linear="no" />
+        <itemref idref="s265" linear="no" />
+        <itemref idref="s266" linear="no" />
+        <itemref idref="s267" linear="no" />
+        <itemref idref="s268" linear="no" />
+        <itemref idref="s269" linear="no" />
+        <itemref idref="s270" linear="no" />
+        <itemref idref="s271" linear="no" />
+        <itemref idref="s272" linear="no" />
+        <itemref idref="s273" linear="no" />
+        <itemref idref="s274" linear="no" />
+        <itemref idref="s275" linear="no" />
+        <itemref idref="s276" linear="no" />
+        <itemref idref="s277" linear="no" />
+        <itemref idref="s278" linear="no" />
+        <itemref idref="s279" linear="no" />
+        <itemref idref="s280" linear="no" />
+        <itemref idref="s281" linear="no" />
+        <itemref idref="s282" linear="no" />
+        <itemref idref="s283" linear="no" />
+        <itemref idref="s284" linear="no" />
+        <itemref idref="s285" linear="no" />
+        <itemref idref="s286" linear="no" />
+        <itemref idref="s287" linear="no" />
+        <itemref idref="s288" linear="no" />
+        <itemref idref="s289" linear="no" />
+        <itemref idref="s290" linear="no" />
+        <itemref idref="s291" linear="no" />
+        <itemref idref="s292" linear="no" />
+        <itemref idref="s293" linear="no" />
+        <itemref idref="s294" linear="no" />
+        <itemref idref="s295" linear="no" />
+        <itemref idref="s296" linear="no" />
+        <itemref idref="s297" linear="no" />
+        <itemref idref="s298" linear="no" />
+        <itemref idref="s299" linear="no" />
+        <itemref idref="s300" linear="no" />
+        <itemref idref="s301" linear="no" />
+        <itemref idref="s302" linear="no" />
+        <itemref idref="s303" linear="no" />
+        <itemref idref="s304" linear="no" />
+        <itemref idref="s305" linear="no" />
+        <itemref idref="s306" linear="no" />
+        <itemref idref="s307" linear="no" />
+        <itemref idref="s308" linear="no" />
+        <itemref idref="s309" linear="no" />
+        <itemref idref="s310" linear="no" />
+        <itemref idref="s311" linear="no" />
+        <itemref idref="s312" linear="no" />
+        <itemref idref="s313" linear="no" />
+        <itemref idref="s314" linear="no" />
+        <itemref idref="s315" linear="no" />
+        <itemref idref="s316" linear="no" />
+        <itemref idref="s317" linear="no" />
+        <itemref idref="s318" linear="no" />
+        <itemref idref="s319" linear="no" />
+        <itemref idref="s320" linear="no" />
+        <itemref idref="s321" linear="no" />
+        <itemref idref="s322" linear="no" />
+        <itemref idref="s323" linear="no" />
+        <itemref idref="s324" linear="no" />
+        <itemref idref="s325" linear="no" />
+        <itemref idref="s326" linear="no" />
+        <itemref idref="s327" linear="no" />
+        <itemref idref="s328" linear="no" />
+        <itemref idref="s329" linear="no" />
+        <itemref idref="s330" linear="no" />
+        <itemref idref="s331" linear="no" />
+        <itemref idref="s332" linear="no" />
+        <itemref idref="s333" linear="no" />
+        <itemref idref="s334" linear="no" />
+        <itemref idref="s335" linear="no" />
+        <itemref idref="s336" linear="no" />
+        <itemref idref="s337" linear="no" />
+        <itemref idref="s338" linear="no" />
+        <itemref idref="s339" linear="no" />
+        <itemref idref="s340" linear="no" />
+        <itemref idref="s341" linear="no" />
+        <itemref idref="s342" linear="no" />
+        <itemref idref="s343" linear="no" />
+        <itemref idref="s344" linear="no" />
+        <itemref idref="s345" linear="no" />
+        <itemref idref="s346" linear="no" />
+        <itemref idref="s347" linear="no" />
+        <itemref idref="s348" linear="no" />
+        <itemref idref="s349" linear="no" />
+        <itemref idref="s350" linear="no" />
+        <itemref idref="s351" linear="no" />
+        <itemref idref="s352" linear="no" />
+        <itemref idref="s353" linear="no" />
+        <itemref idref="s354" linear="no" />
+        <itemref idref="s355" linear="no" />
+        <itemref idref="s356" linear="no" />
+        <itemref idref="s357" linear="no" />
+        <itemref idref="s358" linear="no" />
+        <itemref idref="s359" linear="no" />
+        <itemref idref="s360" linear="no" />
+        <itemref idref="s361" linear="no" />
+        <itemref idref="s362" linear="no" />
+        <itemref idref="s363" linear="no" />
+        <itemref idref="s364" linear="no" />
+        <itemref idref="s365" linear="no" />
+        <itemref idref="s366" linear="no" />
+        <itemref idref="s367" linear="no" />
+        <itemref idref="s368" linear="no" />
+        <itemref idref="s369" linear="no" />
+        <itemref idref="s370" linear="no" />
+        <itemref idref="s371" linear="no" />
+        <itemref idref="s372" linear="no" />
+        <itemref idref="s373" linear="no" />
+        <itemref idref="s374" linear="no" />
+        <itemref idref="s375" linear="no" />
+        <itemref idref="s376" linear="no" />
+        <itemref idref="s377" linear="no" />
+        <itemref idref="s378" linear="no" />
+        <itemref idref="s379" linear="no" />
+        <itemref idref="s380" linear="no" />
+        <itemref idref="s381" linear="no" />
+    </spine>
+</package>
