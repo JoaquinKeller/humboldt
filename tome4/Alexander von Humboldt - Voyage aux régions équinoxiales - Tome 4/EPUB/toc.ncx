@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="fr">
+    <head>
+        <meta name="dtb:uid" content="urn:uuid:dcd5f5ec-3746-412a-8fb4-22cd6b7cd655" />
+        <meta name="dtb:depth" content="2" />
+        <meta name="dtb:totalPageCount" content="0" />
+        <meta name="dtb:maxPageNumber" content="0" />
+    </head>
+    <docTitle><text>Voyage aux régions équinoxiales du Nouveau Continent — Tome quatrième</text></docTitle>
+    <navMap>
+        <navPoint id="pt1" playOrder="1">
+            <navLabel><text>Sommaire</text></navLabel>
+            <content src="sommaire.xhtml" />
+        </navPoint>
+        <navPoint id="pt2" playOrder="2">
+            <navLabel><text>Chapitre X</text></navLabel>
+            <content src="chapitre10.xhtml" />
+            <navPoint id="pt3" playOrder="3">
+                <navLabel><text>L’accident de M. Bonpland</text></navLabel>
+                <content src="chapitre10.xhtml#chapitre10-s1" />
+            </navPoint>
+            <navPoint id="pt4" playOrder="4">
+                <navLabel><text>L’éclipse de soleil du 28 octobre</text></navLabel>
+                <content src="chapitre10.xhtml#chapitre10-s3" />
+            </navPoint>
+            <navPoint id="pt5" playOrder="5">
+                <navLabel><text>La brume roussâtre à Cumana</text></navLabel>
+                <content src="chapitre10.xhtml#chapitre10-s5" />
+            </navPoint>
+            <navPoint id="pt6" playOrder="6">
+                <navLabel><text>Les secousses du 4 novembre</text></navLabel>
+                <content src="chapitre10.xhtml#chapitre10-s6" />
+            </navPoint>
+            <navPoint id="pt7" playOrder="7">
+                <navLabel><text>Phénomènes magnétiques</text></navLabel>
+                <content src="chapitre10.xhtml#chapitre10-s11" />
+            </navPoint>
+            <navPoint id="pt8" playOrder="8">
+                <navLabel><text>La lumière des étoiles australes</text></navLabel>
+                <content src="chapitre10.xhtml#chapitre10-s15" />
+            </navPoint>
+            <navPoint id="pt9" playOrder="9">
+                <navLabel><text>Les météores de la nuit du 11 au 12 novembre</text></navLabel>
+                <content src="chapitre10.xhtml#chapitre10-s17" />
+            </navPoint>
+            <navPoint id="pt10" playOrder="10">
+                <navLabel><text>La hauteur des bolides</text></navLabel>
+                <content src="chapitre10.xhtml#chapitre10-s22" />
+            </navPoint>
+            <navPoint id="pt11" playOrder="11">
+                <navLabel><text>L’origine des météores</text></navLabel>
+                <content src="chapitre10.xhtml#chapitre10-s25" />
+            </navPoint>
+        </navPoint>
+        <navPoint id="pt12" playOrder="12">
+            <navLabel><text>Chapitre XI</text></navLabel>
+            <content src="chapitre11.xhtml" />
+            <navPoint id="pt13" playOrder="13">
+                <navLabel><text>Les routes de Cumana à la Guayra</text></navLabel>
+                <content src="chapitre11.xhtml#chapitre11-s1" />
+            </navPoint>
+            <navPoint id="pt14" playOrder="14">
+                <navLabel><text>Les bords du Manzanares</text></navLabel>
+                <content src="chapitre11.xhtml#chapitre11-s5" />
+            </navPoint>
+            <navPoint id="pt15" playOrder="15">
+                <navLabel><text>Les îlots Caracas</text></navLabel>
+                <content src="chapitre11.xhtml#chapitre11-s9" />
+            </navPoint>
+            <navPoint id="pt16" playOrder="16">
+                <navLabel><text>Le port de Barcelone</text></navLabel>
+                <content src="chapitre11.xhtml#chapitre11-s12" />
+            </navPoint>
+            <navPoint id="pt17" playOrder="17">
+                <navLabel><text>La vue du Morro</text></navLabel>
+                <content src="chapitre11.xhtml#chapitre11-s14" />
+            </navPoint>
+            <navPoint id="pt18" playOrder="18">
+                <navLabel><text>Du Morro au cap Codera</text></navLabel>
+                <content src="chapitre11.xhtml#chapitre11-s16" />
+            </navPoint>
+            <navPoint id="pt19" playOrder="19">
+                <navLabel><text>Le bois de manglier à l’Higuerote</text></navLabel>
+                <content src="chapitre11.xhtml#chapitre11-s20" />
+            </navPoint>
+            <navPoint id="pt20" playOrder="20">
+                <navLabel><text>Arrivée à la Guayra</text></navLabel>
+                <content src="chapitre11.xhtml#chapitre11-s28" />
+            </navPoint>
+            <navPoint id="pt21" playOrder="21">
+                <navLabel><text>La température du littoral</text></navLabel>
+                <content src="chapitre11.xhtml#chapitre11-s31" />
+            </navPoint>
+            <navPoint id="pt22" playOrder="22">
+                <navLabel><text>La fièvre jaune</text></navLabel>
+                <content src="chapitre11.xhtml#chapitre11-s35" />
+            </navPoint>
+            <navPoint id="pt23" playOrder="23">
+                <navLabel><text>Le cap Blanc</text></navLabel>
+                <content src="chapitre11.xhtml#chapitre11-s47" />
+            </navPoint>
+            <navPoint id="pt24" playOrder="24">
+                <navLabel><text>Le chemin de la Guayra à Caracas</text></navLabel>
+                <content src="chapitre11.xhtml#chapitre11-s52" />
+            </navPoint>
+            <navPoint id="pt25" playOrder="25">
+                <navLabel><text>Le fort de la Cuchilla</text></navLabel>
+                <content src="chapitre11.xhtml#chapitre11-s56" />
+            </navPoint>
+            <navPoint id="pt26" playOrder="26">
+                <navLabel><text>La descente vers Caracas</text></navLabel>
+                <content src="chapitre11.xhtml#chapitre11-s59" />
+            </navPoint>
+        </navPoint>
+        <navPoint id="pt27" playOrder="27">
+            <navLabel><text>Chapitre XII</text></navLabel>
+            <content src="chapitre12.xhtml" />
+            <navPoint id="pt28" playOrder="28">
+                <navLabel><text>La capitainerie générale de Caracas</text></navLabel>
+                <content src="chapitre12.xhtml#chapitre12-s1" />
+            </navPoint>
+            <navPoint id="pt29" playOrder="29">
+                <navLabel><text>La population des provinces de Venezuela</text></navLabel>
+                <content src="chapitre12.xhtml#chapitre12-s5" />
+            </navPoint>
+            <navPoint id="pt30" playOrder="30">
+                <navLabel><text>L’esclavage</text></navLabel>
+                <content src="chapitre12.xhtml#chapitre12-s7" />
+            </navPoint>
+            <navPoint id="pt31" playOrder="31">
+                <navLabel><text>Les sept provinces de Venezuela</text></navLabel>
+                <content src="chapitre12.xhtml#chapitre12-s10" />
+            </navPoint>
+            <navPoint id="pt32" playOrder="32">
+                <navLabel><text>L’Audiencia de Caracas</text></navLabel>
+                <content src="chapitre12.xhtml#chapitre12-s15" />
+            </navPoint>
+            <navPoint id="pt33" playOrder="33">
+                <navLabel><text>La ville et la vallée de Caracas</text></navLabel>
+                <content src="chapitre12.xhtml#chapitre12-s16" />
+            </navPoint>
+            <navPoint id="pt34" playOrder="34">
+                <navLabel><text>Le climat</text></navLabel>
+                <content src="chapitre12.xhtml#chapitre12-s22" />
+            </navPoint>
+            <navPoint id="pt35" playOrder="35">
+                <navLabel><text>La température moyenne de Caracas</text></navLabel>
+                <content src="chapitre12.xhtml#chapitre12-s26" />
+            </navPoint>
+            <navPoint id="pt36" playOrder="36">
+                <navLabel><text>Les pluies</text></navLabel>
+                <content src="chapitre12.xhtml#chapitre12-s29" />
+            </navPoint>
+            <navPoint id="pt37" playOrder="37">
+                <navLabel><text>La santé des habitans</text></navLabel>
+                <content src="chapitre12.xhtml#chapitre12-s31" />
+            </navPoint>
+        </navPoint>
+        <navPoint id="pt38" playOrder="38">
+            <navLabel><text>Chapitre XIII</text></navLabel>
+            <content src="chapitre13.xhtml" />
+            <navPoint id="pt39" playOrder="39">
+                <navLabel><text>Caracas et la Havane</text></navLabel>
+                <content src="chapitre13.xhtml#chapitre13-s2" />
+            </navPoint>
+            <navPoint id="pt40" playOrder="40">
+                <navLabel><text>La société de Caracas</text></navLabel>
+                <content src="chapitre13.xhtml#chapitre13-s6" />
+            </navPoint>
+            <navPoint id="pt41" playOrder="41">
+                <navLabel><text>Les plantations de cafier</text></navLabel>
+                <content src="chapitre13.xhtml#chapitre13-s9" />
+            </navPoint>
+            <navPoint id="pt42" playOrder="42">
+                <navLabel><text>Préparatifs de l’ascension de la Silla</text></navLabel>
+                <content src="chapitre13.xhtml#chapitre13-s10" />
+            </navPoint>
+            <navPoint id="pt43" playOrder="43">
+                <navLabel><text>La montée depuis la Puerta</text></navLabel>
+                <content src="chapitre13.xhtml#chapitre13-s13" />
+            </navPoint>
+            <navPoint id="pt44" playOrder="44">
+                <navLabel><text>Les deux pics de la Silla</text></navLabel>
+                <content src="chapitre13.xhtml#chapitre13-s15" />
+            </navPoint>
+            <navPoint id="pt45" playOrder="45">
+                <navLabel><text>La végétation des montagnes</text></navLabel>
+                <content src="chapitre13.xhtml#chapitre13-s18" />
+            </navPoint>
+            <navPoint id="pt46" playOrder="46">
+                <navLabel><text>Le rosage des Andes</text></navLabel>
+                <content src="chapitre13.xhtml#chapitre13-s24" />
+            </navPoint>
+            <navPoint id="pt47" playOrder="47">
+                <navLabel><text>Dans la brume</text></navLabel>
+                <content src="chapitre13.xhtml#chapitre13-s30" />
+            </navPoint>
+            <navPoint id="pt48" playOrder="48">
+                <navLabel><text>Au sommet de la Silla</text></navLabel>
+                <content src="chapitre13.xhtml#chapitre13-s33" />
+            </navPoint>
+            <navPoint id="pt49" playOrder="49">
+                <navLabel><text>L’inclinaison de l’aiguille aimantée</text></navLabel>
+                <content src="chapitre13.xhtml#chapitre13-s41" />
+            </navPoint>
+            <navPoint id="pt50" playOrder="50">
+                <navLabel><text>La descente</text></navLabel>
+                <content src="chapitre13.xhtml#chapitre13-s45" />
+            </navPoint>
+            <navPoint id="pt51" playOrder="51">
+                <navLabel><text>Les mines de Venezuela</text></navLabel>
+                <content src="chapitre13.xhtml#chapitre13-s51" />
+            </navPoint>
+            <navPoint id="pt52" playOrder="52">
+                <navLabel><text>Le ravin de Tipe</text></navLabel>
+                <content src="chapitre13.xhtml#chapitre13-s55" />
+            </navPoint>
+        </navPoint>
+        <navPoint id="pt53" playOrder="53">
+            <navLabel><text>Notes du livre IV</text></navLabel>
+            <content src="appendice.xhtml" />
+            <navPoint id="pt54" playOrder="54">
+                <navLabel><text>Note A · L’éclipse de soleil</text></navLabel>
+                <content src="appendice.xhtml#note-A" />
+            </navPoint>
+            <navPoint id="pt55" playOrder="55">
+                <navLabel><text>Note B · La scintillation des étoiles</text></navLabel>
+                <content src="appendice.xhtml#note-B" />
+            </navPoint>
+            <navPoint id="pt56" playOrder="56">
+                <navLabel><text>Note C · La lumière des étoiles</text></navLabel>
+                <content src="appendice.xhtml#note-C" />
+            </navPoint>
+            <navPoint id="pt57" playOrder="57">
+                <navLabel><text>Note D · Le mirage</text></navLabel>
+                <content src="appendice.xhtml#note-D" />
+            </navPoint>
+            <navPoint id="pt58" playOrder="58">
+                <navLabel><text>Note E · Les températures moyennes</text></navLabel>
+                <content src="appendice.xhtml#note-E" />
+            </navPoint>
+            <navPoint id="pt59" playOrder="59">
+                <navLabel><text>Observations météorologiques à Caracas</text></navLabel>
+                <content src="appendice.xhtml#appendice-s34" />
+            </navPoint>
+        </navPoint>
+        <navPoint id="pt60" playOrder="60">
+            <navLabel><text>Supplément</text></navLabel>
+            <content src="supplement.xhtml" />
+        </navPoint>
+        <navPoint id="pt61" playOrder="61">
+            <navLabel><text>Errata</text></navLabel>
+            <content src="errata.xhtml" />
+        </navPoint>
+        <navPoint id="pt62" playOrder="62">
+            <navLabel><text>Table des matières de 1817</text></navLabel>
+            <content src="table.xhtml" />
+        </navPoint>
+        <navPoint id="pt63" playOrder="63">
+            <navLabel><text>Avis</text></navLabel>
+            <content src="avis.xhtml" />
+        </navPoint>
+        <navPoint id="pt64" playOrder="64">
+            <navLabel><text>Atlas géographique et physique</text></navLabel>
+            <content src="atlas.xhtml" />
+            <navPoint id="pt65" playOrder="65">
+                <navLabel><text>Pl. I · Les neiges perpétuelles</text></navLabel>
+                <content src="atlas.xhtml#atlas-h1" />
+            </navPoint>
+            <navPoint id="pt66" playOrder="66">
+                <navLabel><text>Pl. II · Les plantes du Pic de Ténériffe</text></navLabel>
+                <content src="atlas.xhtml#atlas-h2" />
+            </navPoint>
+            <navPoint id="pt67" playOrder="67">
+                <navLabel><text>Pl. XV · Le cours de l’Orénoque</text></navLabel>
+                <content src="atlas.xhtml#atlas-h3" />
+            </navPoint>
+            <navPoint id="pt68" playOrder="68">
+                <navLabel><text>Pl. XVI · L’Orénoque et le Rio Negro</text></navLabel>
+                <content src="atlas.xhtml#atlas-h4" />
+            </navPoint>
+            <navPoint id="pt69" playOrder="69">
+                <navLabel><text>Pl. XVIII · Les rivières entre l’Apure et le Meta</text></navLabel>
+                <content src="atlas.xhtml#atlas-h5" />
+            </navPoint>
+            <navPoint id="pt70" playOrder="70">
+                <navLabel><text>Pl. XIX · Le Rio Meta et la Nouvelle-Grenade</text></navLabel>
+                <content src="atlas.xhtml#atlas-h6" />
+            </navPoint>
+            <navPoint id="pt71" playOrder="71">
+                <navLabel><text>Pl. XX · Les missions du Rio Caura</text></navLabel>
+                <content src="atlas.xhtml#atlas-h7" />
+            </navPoint>
+            <navPoint id="pt72" playOrder="72">
+                <navLabel><text>Pl. XXVIII et XXIX · Le volcan de Jorullo</text></navLabel>
+                <content src="atlas.xhtml#atlas-h8" />
+            </navPoint>
+        </navPoint>
+        <navPoint id="pt73" playOrder="73">
+            <navLabel><text>Le Voyage dans l’Amérique espagnole</text></navLabel>
+            <content src="prospectus.xhtml" />
+            <navPoint id="pt74" playOrder="74">
+                <navLabel><text>Relation historique du Voyage</text></navLabel>
+                <content src="prospectus.xhtml#prospectus-h3" />
+            </navPoint>
+            <navPoint id="pt75" playOrder="75">
+                <navLabel><text>Atlas pittoresque</text></navLabel>
+                <content src="prospectus.xhtml#prospectus-h5" />
+            </navPoint>
+            <navPoint id="pt76" playOrder="76">
+                <navLabel><text>Zoologie et anatomie comparée</text></navLabel>
+                <content src="prospectus.xhtml#prospectus-h6" />
+            </navPoint>
+            <navPoint id="pt77" playOrder="77">
+                <navLabel><text>Essai politique sur la Nouvelle-Espagne</text></navLabel>
+                <content src="prospectus.xhtml#prospectus-h7" />
+            </navPoint>
+            <navPoint id="pt78" playOrder="78">
+                <navLabel><text>Observations astronomiques</text></navLabel>
+                <content src="prospectus.xhtml#prospectus-h8" />
+            </navPoint>
+            <navPoint id="pt79" playOrder="79">
+                <navLabel><text>Physique générale</text></navLabel>
+                <content src="prospectus.xhtml#prospectus-h9" />
+            </navPoint>
+            <navPoint id="pt80" playOrder="80">
+                <navLabel><text>Botanique</text></navLabel>
+                <content src="prospectus.xhtml#prospectus-h10" />
+            </navPoint>
+            <navPoint id="pt81" playOrder="81">
+                <navLabel><text>État de la publication et prix en juin 1817</text></navLabel>
+                <content src="prospectus.xhtml#prospectus-h13" />
+            </navPoint>
+        </navPoint>
+        <navPoint id="pt82" playOrder="82">
+            <navLabel><text>Notes de bas de page</text></navLabel>
+            <content src="notes.xhtml" />
+            <navPoint id="pt83" playOrder="83">
+                <navLabel><text>Chapitre X</text></navLabel>
+                <content src="notes.xhtml#notes-chapitre10" />
+            </navPoint>
+            <navPoint id="pt84" playOrder="84">
+                <navLabel><text>Chapitre XI</text></navLabel>
+                <content src="notes.xhtml#notes-chapitre11" />
+            </navPoint>
+            <navPoint id="pt85" playOrder="85">
+                <navLabel><text>Chapitre XII</text></navLabel>
+                <content src="notes.xhtml#notes-chapitre12" />
+            </navPoint>
+            <navPoint id="pt86" playOrder="86">
+                <navLabel><text>Chapitre XIII</text></navLabel>
+                <content src="notes.xhtml#notes-chapitre13" />
+            </navPoint>
+            <navPoint id="pt87" playOrder="87">
+                <navLabel><text>Notes du livre IV</text></navLabel>
+                <content src="notes.xhtml#notes-appendice" />
+            </navPoint>
+            <navPoint id="pt88" playOrder="88">
+                <navLabel><text>Atlas géographique et physique</text></navLabel>
+                <content src="notes.xhtml#notes-atlas" />
+            </navPoint>
+            <navPoint id="pt89" playOrder="89">
+                <navLabel><text>Le Voyage dans l’Amérique espagnole</text></navLabel>
+                <content src="notes.xhtml#notes-prospectus" />
+            </navPoint>
+        </navPoint>
+    </navMap>
+</ncx>
