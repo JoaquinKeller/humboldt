@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="fr">
+    <head>
+        <meta name="dtb:uid" content="urn:uuid:bb8a4c0d-e8b7-4bed-b7a1-5575f389f1bf" />
+        <meta name="dtb:depth" content="2" />
+        <meta name="dtb:totalPageCount" content="0" />
+        <meta name="dtb:maxPageNumber" content="0" />
+    </head>
+    <docTitle><text>Voyage aux régions équinoxiales du Nouveau Continent — Tome cinquième</text></docTitle>
+    <navMap>
+        <navPoint id="pt1" playOrder="1">
+            <navLabel><text>Sommaire</text></navLabel>
+            <content src="sommaire.xhtml" />
+        </navPoint>
+        <navPoint id="pt2" playOrder="2">
+            <navLabel><text>Chapitre XIV</text></navLabel>
+            <content src="chapitre14.xhtml" />
+            <navPoint id="pt3" playOrder="3">
+                <navLabel><text>Les secousses antérieures à 1812</text></navLabel>
+                <content src="chapitre14.xhtml#chapitre14-s2" />
+            </navPoint>
+            <navPoint id="pt4" playOrder="4">
+                <navLabel><text>Des Açores à la vallée de l’Ohio</text></navLabel>
+                <content src="chapitre14.xhtml#chapitre14-s4" />
+            </navPoint>
+            <navPoint id="pt5" playOrder="5">
+                <navLabel><text>Le tremblement de terre du 26 mars 1812</text></navLabel>
+                <content src="chapitre14.xhtml#chapitre14-s8" />
+            </navPoint>
+            <navPoint id="pt6" playOrder="6">
+                <navLabel><text>Les victimes et les secours</text></navLabel>
+                <content src="chapitre14.xhtml#chapitre14-s9" />
+            </navPoint>
+            <navPoint id="pt7" playOrder="7">
+                <navLabel><text>Les effets de la secousse hors de Caracas</text></navLabel>
+                <content src="chapitre14.xhtml#chapitre14-s13" />
+            </navPoint>
+            <navPoint id="pt8" playOrder="8">
+                <navLabel><text>L’éruption du volcan de Saint-Vincent</text></navLabel>
+                <content src="chapitre14.xhtml#chapitre14-s18" />
+            </navPoint>
+            <navPoint id="pt9" playOrder="9">
+                <navLabel><text>Les réactions volcaniques</text></navLabel>
+                <content src="chapitre14.xhtml#chapitre14-s22" />
+            </navPoint>
+            <navPoint id="pt10" playOrder="10">
+                <navLabel><text>Chronologie des secousses et des éruptions</text></navLabel>
+                <content src="chapitre14.xhtml#chapitre14-s25" />
+            </navPoint>
+            <navPoint id="pt11" playOrder="11">
+                <navLabel><text>Les détonations souterraines</text></navLabel>
+                <content src="chapitre14.xhtml#chapitre14-s28" />
+            </navPoint>
+            <navPoint id="pt12" playOrder="12">
+                <navLabel><text>Les sources chaudes et les sources de pétrole</text></navLabel>
+                <content src="chapitre14.xhtml#chapitre14-s31" />
+            </navPoint>
+        </navPoint>
+        <navPoint id="pt13" playOrder="13">
+            <navLabel><text>Chapitre XV</text></navLabel>
+            <content src="chapitre15.xhtml" />
+            <navPoint id="pt14" playOrder="14">
+                <navLabel><text>De Caracas à Antimano</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s2" />
+            </navPoint>
+            <navPoint id="pt15" playOrder="15">
+                <navLabel><text>La culture du cafier</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s6" />
+            </navPoint>
+            <navPoint id="pt16" playOrder="16">
+                <navLabel><text>Le commerce du café</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s8" />
+            </navPoint>
+            <navPoint id="pt17" playOrder="17">
+                <navLabel><text>La montagne de l’Higuerote</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s10" />
+            </navPoint>
+            <navPoint id="pt18" playOrder="18">
+                <navLabel><text>Le vallon de San-Pedro</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s12" />
+            </navPoint>
+            <navPoint id="pt19" playOrder="19">
+                <navLabel><text>La vallée du Tuy</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s14" />
+            </navPoint>
+            <navPoint id="pt20" playOrder="20">
+                <navLabel><text>Les trois espèces de canne à sucre</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s17" />
+            </navPoint>
+            <navPoint id="pt21" playOrder="21">
+                <navLabel><text>La Quebrada seca</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s19" />
+            </navPoint>
+            <navPoint id="pt22" playOrder="22">
+                <navLabel><text>Les satellites de Jupiter et la lumière zodiacale</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s23" />
+            </navPoint>
+            <navPoint id="pt23" playOrder="23">
+                <navLabel><text>En route pour la Victoria</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s28" />
+            </navPoint>
+            <navPoint id="pt24" playOrder="24">
+                <navLabel><text>Le froment sous les tropiques</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s32" />
+            </navPoint>
+            <navPoint id="pt25" playOrder="25">
+                <navLabel><text>San-Matheo, Turmero et Maracay</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s35" />
+            </navPoint>
+            <navPoint id="pt26" playOrder="26">
+                <navLabel><text>Le Zamang del Guayre</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s40" />
+            </navPoint>
+            <navPoint id="pt27" playOrder="27">
+                <navLabel><text>La population des vallées et la culture de l’indigo</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s41" />
+            </navPoint>
+            <navPoint id="pt28" playOrder="28">
+                <navLabel><text>L’Hacienda de Cura</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s45" />
+            </navPoint>
+            <navPoint id="pt29" playOrder="29">
+                <navLabel><text>La culture du coton</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s47" />
+            </navPoint>
+            <navPoint id="pt30" playOrder="30">
+                <navLabel><text>Le Cucurucho de Coco et le travail libre</text></navLabel>
+                <content src="chapitre15.xhtml#chapitre15-s48" />
+            </navPoint>
+        </navPoint>
+        <navPoint id="pt31" playOrder="31">
+            <navLabel><text>Chapitre XVI</text></navLabel>
+            <content src="chapitre16.xhtml" />
+            <navPoint id="pt32" playOrder="32">
+                <navLabel><text>Le lac de Valencia ou de Tacarigua</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s1" />
+            </navPoint>
+            <navPoint id="pt33" playOrder="33">
+                <navLabel><text>Les dimensions du lac</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s4" />
+            </navPoint>
+            <navPoint id="pt34" playOrder="34">
+                <navLabel><text>La diminution des eaux</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s5" />
+            </navPoint>
+            <navPoint id="pt35" playOrder="35">
+                <navLabel><text>La destruction des forêts</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s7" />
+            </navPoint>
+            <navPoint id="pt36" playOrder="36">
+                <navLabel><text>Le Rio Pao</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s11" />
+            </navPoint>
+            <navPoint id="pt37" playOrder="37">
+                <navLabel><text>La température du lac</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s16" />
+            </navPoint>
+            <navPoint id="pt38" playOrder="38">
+                <navLabel><text>Les îles de Tacarigua</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s17" />
+            </navPoint>
+            <navPoint id="pt39" playOrder="39">
+                <navLabel><text>Les affluens du lac</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s24" />
+            </navPoint>
+            <navPoint id="pt40" playOrder="40">
+                <navLabel><text>Les eaux chaudes de Mariara</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s25" />
+            </navPoint>
+            <navPoint id="pt41" playOrder="41">
+                <navLabel><text>Le départ de Cura</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s30" />
+            </navPoint>
+            <navPoint id="pt42" playOrder="42">
+                <navLabel><text>La canne à sucre et sa culture</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s32" />
+            </navPoint>
+            <navPoint id="pt43" playOrder="43">
+                <navLabel><text>Les chameaux de Mocundo</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s34" />
+            </navPoint>
+            <navPoint id="pt44" playOrder="44">
+                <navLabel><text>Nueva Valencia</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s36" />
+            </navPoint>
+            <navPoint id="pt45" playOrder="45">
+                <navLabel><text>Lopez de Aguirre</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s39" />
+            </navPoint>
+            <navPoint id="pt46" playOrder="46">
+                <navLabel><text>Les sources de la Trinchera</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s43" />
+            </navPoint>
+            <navPoint id="pt47" playOrder="47">
+                <navLabel><text>Arrivée à Porto-Cabello</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s47" />
+            </navPoint>
+            <navPoint id="pt48" playOrder="48">
+                <navLabel><text>Le climat du port</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s49" />
+            </navPoint>
+            <navPoint id="pt49" playOrder="49">
+                <navLabel><text>Les salines et les courans</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s50" />
+            </navPoint>
+            <navPoint id="pt50" playOrder="50">
+                <navLabel><text>La défense de la côte</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s52" />
+            </navPoint>
+            <navPoint id="pt51" playOrder="51">
+                <navLabel><text>L’arbre de la vache</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s55" />
+            </navPoint>
+            <navPoint id="pt52" playOrder="52">
+                <navLabel><text>Les plantes lactescentes</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s60" />
+            </navPoint>
+            <navPoint id="pt53" playOrder="53">
+                <navLabel><text>Le coton de Barbula</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s66" />
+            </navPoint>
+            <navPoint id="pt54" playOrder="54">
+                <navLabel><text>Les jours gras à Guacara</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s67" />
+            </navPoint>
+            <navPoint id="pt55" playOrder="55">
+                <navLabel><text>La culture du cacao</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s69" />
+            </navPoint>
+            <navPoint id="pt56" playOrder="56">
+                <navLabel><text>Les plantations et le commerce du cacao</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s73" />
+            </navPoint>
+            <navPoint id="pt57" playOrder="57">
+                <navLabel><text>Le cacao, le thé, le café et le sucre</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s78" />
+            </navPoint>
+            <navPoint id="pt58" playOrder="58">
+                <navLabel><text>La vanille</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s83" />
+            </navPoint>
+            <navPoint id="pt59" playOrder="59">
+                <navLabel><text>Les mines de cuivre d’Aroa</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s87" />
+            </navPoint>
+            <navPoint id="pt60" playOrder="60">
+                <navLabel><text>Les mines de Buria et les Zambos de Nirgua</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s88" />
+            </navPoint>
+            <navPoint id="pt61" playOrder="61">
+                <navLabel><text>Les fièvres de Carora</text></navLabel>
+                <content src="chapitre16.xhtml#chapitre16-s89" />
+            </navPoint>
+        </navPoint>
+        <navPoint id="pt62" playOrder="62">
+            <navLabel><text>Notes du livre V</text></navLabel>
+            <content src="appendice.xhtml" />
+            <navPoint id="pt63" playOrder="63">
+                <navLabel><text>Note A · Lettre d’Aguirre au roi d’Espagne</text></navLabel>
+                <content src="appendice.xhtml#note-A" />
+            </navPoint>
+            <navPoint id="pt64" playOrder="64">
+                <navLabel><text>Note B · Le lait des agarics et l’arbre de la vache</text></navLabel>
+                <content src="appendice.xhtml#note-B" />
+            </navPoint>
+        </navPoint>
+        <navPoint id="pt65" playOrder="65">
+            <navLabel><text>Notes de bas de page</text></navLabel>
+            <content src="notes.xhtml" />
+            <navPoint id="pt66" playOrder="66">
+                <navLabel><text>Chapitre XIV</text></navLabel>
+                <content src="notes.xhtml#notes-chapitre14" />
+            </navPoint>
+            <navPoint id="pt67" playOrder="67">
+                <navLabel><text>Chapitre XV</text></navLabel>
+                <content src="notes.xhtml#notes-chapitre15" />
+            </navPoint>
+            <navPoint id="pt68" playOrder="68">
+                <navLabel><text>Chapitre XVI</text></navLabel>
+                <content src="notes.xhtml#notes-chapitre16" />
+            </navPoint>
+        </navPoint>
+    </navMap>
+</ncx>
